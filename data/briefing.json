@@ -1,7 +1,7 @@
 {
  "date": "2026-11-29",
- "slot": "afternoon",
- "updatedAt": "2026-11-29T11:44:17.301Z",
+ "slot": "night",
+ "updatedAt": "2026-11-29T17:40:19.255Z",
  "slots": {
   "morning": {
    "at": "2026-11-29T02:57:05.879Z",
@@ -236,82 +236,199 @@
      "d": "2026-11-29T07:13:02.000Z"
     }
    ]
+  },
+  "night": {
+   "at": "2026-11-29T17:40:19.255Z",
+   "economy": [
+    {
+     "t": "이 대통령 “핵심지 집값 수십억씩 떨어져…폭락 대비 공공 매입 검토”",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lTlZtVFpsMFRkZTRoeXJaY29BZGttbVI5Y3ZubE1VcDZXREY4YWYyMVh2cVQ3RWN3ZlN2cG45eDlLWm9ndHdjOHB2NjdaNDZXYXZNX0tQckN5TDZxYV9qS0lEdUpGNEp2Wlc4?oc=5",
+     "d": "2026-11-29T16:27:00.000Z"
+    },
+    {
+     "t": "‘시흥 거모 아테라’ 신혼희망 타운 480가구 공공분양",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56eFhPM24zSm5kcDlzTmxMN1Z1SVhlaWtOejJUb2xlWC03d1ZsQ2pjUjFjNDV6WEFmcXFWTVhxTDE2VjRMdVYyTlh5bTEtWUZHckNXaE96ekQwUdIBX0FVX3lxTE1UVFI5SVpKVWlTdEJlNHZVdEcydkZ5anM4T0J2LTMtRS14b1B1RHRFbzJwNzBBQVlkV2Y0Y3U5eWNlWkVvbGVhY2xNVTJ5RXltaTh5V1hRYnRfZ3dpZEJV?oc=5",
+     "d": "2026-11-29T11:14:00.000Z"
+    },
+    {
+     "t": "40대는 후드티에 아이폰도 금지?…'영포티 금지 목록' 확산 논란",
+     "src": "주간조선",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oOHRjU2YyYjJGSnEyeDlHaUlfUFJIdTY3NDRZSVFyM2xGd3owUHRQVGlRd0U2NjQ1MmltTXJqNlVySVNiRUtUV1RndWE0VFFFclEzUmI4bWd5bVVoS2FrTFlZQm5RcWpiR0xF?oc=5",
+     "d": "2026-11-29T13:50:00.000Z"
+    },
+    {
+     "t": "최태원 9천440억원 지급 제안에도 화해 거부…노소영 속내는",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvZ1VtbU9vM3pqQ05FVkpIV3MyQU5yWHNuZzY1bGpRclNZU1hBVDRKYm43YkpZVnMwQkR0ZEdla2J5Rm94LXdUNFFadGQ0M3Y3WkZuS3ltOVYyeEnSAWBBVV95cUxQUENoVlBudWtpM0xMd3NVZ2l5SEpfY3l4b2p0aUUydmVscjdpVGFUaFhrbVpkbm5JZG9DbXlveHQxLW9IanNXWmZvNVRiLUZOZGhjbGVjUmNycHFOMXRpLVE?oc=5",
+     "d": "2026-11-29T04:14:45.000Z"
+    },
+    {
+     "t": "젠슨 황 청문회 '생중계'...두둔한 트럼프도 '정조준'",
+     "src": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnV1psRk1hVHpPcTBqWXFfeEZ3TEF3V0Q0UF8ya1NiMGZuSW1sdlNkaDJ3ejdua2dhVUl0clk1eHVzVFNsMXF6VTNuYnhYelN0SXNfdnowMTJjQmtTUlE?oc=5",
+     "d": "2026-11-29T13:10:00.000Z"
+    },
+    {
+     "t": "시총 미달해도 이익 충족하면 상폐 면해‥퇴출 기준 완화",
+     "src": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pODN1Y3U4VC1xUGIxRlRsR0hGblhDRE9WNGZ5YTF6cTNERl95MnBCRkRWYmZWbThyWDZuSXZNLTJtSlBvS2Y4c2JldFNnWXNhcU5ZRkl0UE5ZZHd4UDg1VmJlZndYSTRBNURLS0JxampTbzl00gF0QVVfeXFMUGM0X3QtRHNvQllqVnB2UG1XMklrQVlZQkxsakR3VkxyMW1nOGp4eldlRTRHcmtIMTZ1STNzaEdJOU1kd0FLSThfd0NRWWYwV1pzOUVJWDZaMXgyeE9nMFNkRmtEUkJhYzBHY1VEeEJBakZDWW4?oc=5",
+     "d": "2026-11-29T08:35:21.000Z"
+    }
+   ],
+   "stock": [
+    {
+     "t": "증시안정펀드 가동 채비…규모도 2배로 키우나?",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FeEdEUS1ZNi1yOTZBVXJOTjhtRGwzVVRldThIejZuNmVqeThsYXhaRmlUWElFaUxlMWxkZGhseHFUbkFrZ3BxOXdTSWVDY0tfT1JxaXgtUThHOUE?oc=5",
+     "d": "2026-11-29T12:11:00.000Z"
+    },
+    {
+     "t": "[횡설수설/박희창]‘증시 구원투수’ 증안펀드",
+     "src": "동아일보",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NcWdyN1hVTnFyRWZzbDdXV1JvbnZwdk96RW11LWtZNHZTWmd1UXdnS3pRNDRNNWkwa3QwRkI1UEkwVmlfUGd5N0RzaFRUQllYa2Z3azNzMFBCeGc1YTdEcUszUlYyODRRdHotRENmeUIzV1luM2fSAWZBVV95cUxQN0VDbUI5MjVVM1d0UzFJazhfcFdmWUdOMXhySnV1UUQ3YVAtczJfSDlmVVIzV1duZ3E1Q18tVzBfckJSMUk2ek85anRlTjIxbDlYX1dUejZ2VlpkS1BrRmRaeWw1LVE?oc=5",
+     "d": "2026-11-29T14:18:00.000Z"
+    },
+    {
+     "t": "’널뛰기 코스피’ 잡아라…증안펀드 덩치 커지나",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VOWQ3SHJMNGdFajRDd0lFY3dEQ0l6NUNxUWpQbmpjRzYtd0lOTE95bVFPOG5meVpnS3k0a2xZTFU4NXJyZFhYa1VkbGhoc0pJQ1BmaXdVWHZuZ1M5UGJ1V0lsTU5tMjA?oc=5",
+     "d": "2026-11-29T11:55:00.000Z"
+    },
+    {
+     "t": "[중국증시 주간 포인트] 美 고용지표, 中 제조업 PMI, 美 폴리실리콘 수입규제, 젠슨황 청문회∙엔비디아 GTC, 테슬라 주주총회, AWS 콘퍼런스, 화웨이 어센드950 등",
+     "src": "네이버 프리미엄콘텐츠",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjRUNYeVFkTDBSSGhsSGltYm1XRmEyVUg1UmZiaThfXzdXRjVGOWJPcTFPT21vR05VLTZpMzZVX1ppMXlHVHdNNE9qZ0R2T1FQQ1hST2hWalQwSnRIdjVpU0pBU1hfVklGTktiLU5CQUNmYzg0ZHoxUk1wcw?oc=5",
+     "d": "2026-11-29T12:19:00.000Z"
+    },
+    {
+     "t": "\"바닥 맞히려 말고 긴 호흡 투자를… 로봇·바이오 주목\"",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX1JlV0RsVzUwRElQQU9LYkk1V2QzeWtVcGxvSzh6dEhQZGFrdFE5VzA5bUROSW8tWHZJTXl2TlhDNmJXSk5tX3U4UUJOMmJPaDFkYU9lXzNIYUdHY05mdW44V3gtanVsX3BDOVVWb2MyaUQxSGtySUllSG5ZVHh5NmZLdnJCTVpGVmQ0WEVB?oc=5",
+     "d": "2026-11-29T15:37:00.000Z"
+    },
+    {
+     "t": "증시 변동성 확대에…금감원, 국내주식 ELS 손실위험 집중점검",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBiWWc4TDdlRGlCVThSemxPS0dSaTg0YjdmaVZHbzZ1MmhnTlJKZ19uVVJtZVVsVWVNdzFyWmZ2YXZzN2wyeVR5Y0V3V2o0dVJzMTBPZkFud0RGMTDSAWBBVV95cUxNYUJ0U2FzVm40RTBGRFJVZlIxWVpKTWN5TkMtTFBEMTIybE0xSkdvcnFwNEtfRVo5X1VYeVhWNElIcWpDU1hUWGlSeWstOGdrSk5wSlNBSUx4NTNRRVVxbTY?oc=5",
+     "d": "2026-11-29T03:00:06.000Z"
+    }
+   ],
+   "news": [
+    {
+     "t": "‘조희대 탄핵’ 추진 중 오늘 법관대표회의…‘사법 독립’ 입장 나올까",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Eb3J1Z1VvSXZDUExLZ0YxaVFNQnVPbkFfSlBXcDFHYVlfbmthUVV2dGJwQnNiNzlfZ1BTcG0tSkVsWldIX1lQV0pvNHhaRElaSDRBODFnUHY5TXZFWjBycFFxdVFTYjNfTUtVdTAxeUdGUQ?oc=5",
+     "d": "2026-11-29T16:28:00.000Z"
+    },
+    {
+     "t": "李 \"지지율 하락, 두렵긴 하다\"... 조희대 탄핵 묻자 \"노 코멘트\"",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNEl5ZmJmWGtDNU1RUHN3WWg3am15RV85RzdKRHU4NmRGRjIwdHJYN1lJUWljS0hfRHdaX1M2b0o1NUxQbk9pUVZydl9fTGtQcElQWTAwQjhpdHdEaE41ZUtKZ3dZNDBBMnZJYVBZMDdPUmwwblR5SnMtZngxaTVYaW95cVRRWVVjQjg4eEpWS2M?oc=5",
+     "d": "2026-11-29T11:38:00.000Z"
+    },
+    {
+     "t": "한동훈 “당게에 가입한 적도 글 쓴 적도 없다” 제명 10개월만에 법적 대응",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkRHpISjYyaUFObEFsczlVRkl6b25Tb0NwRFFIemd4VnNOd2dobWxsMFd2Y05LdERQZ3ZiVkJrVk44UzFEX3VtbDFIT1BnVVpNeWdHcjhpeWJ1Z9IBX0FVX3lxTFBLQ1VKUnZ5MjJTMjVoZXBPNkxMTzREeGVpOE5aQUViN2FJUGZTa3FZYzZveUVWMUhJdE0yVWM5dkxVOERZRk1FakcxWWtIQ1BDa2pNcUVwSEE4bUxCZ1pj?oc=5",
+     "d": "2026-11-29T08:13:00.000Z"
+    },
+    {
+     "t": "김민석·정청래 빠진 채…민주 의원 152명 “민생 전념” 공동성명",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80VUw4N1VHZ3A5RWx6UGs4b1l6WGJmQ2RLQWdJODhIYldkemVBUkVTaDA1czFHSURIeXdRN21tazBHWnlWNV9HV3ZMN083QW8zZVJ6TGk0b25rbVltLUJ4Sm1mWjdFTTNwUlE?oc=5",
+     "d": "2026-11-29T09:11:00.000Z"
+    },
+    {
+     "t": "김정은, 시진핑 만나나…단둥 철길엔 가림막·숙박 제한 등 ‘방중’ 신호",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zMVpJRGdyVkU4YXctcW1TUEpQM1V0ME9Fa3UzWG45cHVNbldaYUVucWFDTVFuZHBLUmNYSEpKVUNFdEVXTTFKb21hX0c2SjNKX0puaFBFbDZoVUJTNzBuZFNEektEODRvaGZYcnM0T19OOTRZ?oc=5",
+     "d": "2026-11-29T16:28:00.000Z"
+    },
+    {
+     "t": "‘건조주의보’ 동해안에 강풍…산불 주의",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MTUdJRktZOXg5VnhnYTViUkYtaG00TmdORUQzUEVISnBrQWtNeHVyWWRVRF9PN05OS255U2R3TlBnQjRYNEw3VHdvd2xoTlMzbFhBVGUyMDNUS1k?oc=5",
+     "d": "2026-11-29T15:01:53.000Z"
+    }
+   ]
   }
  },
  "economy": [
   {
-   "t": "李 \"난 백돌이... 트럼프와 골프, 쉬운 일정 아냐\"",
-   "src": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcGtqY0s0cndMemJneGRBN2xRakdCYy1jbXBQcU5PV25CWmIwcS15OXRRZXV4Mnd1ZVpvUWNNNVpOUjJpQ2FLSFR4RjdsV1BQTnNlWDZCemJjU2JuV0RaeVVJT1ZvNmhZUHlScEtDNzNYbnFJMHJwbHgzU0lLS1o2ZEhxUlRkU2g5?oc=5",
-   "d": "2026-11-29T08:36:00.000Z"
+   "t": "이 대통령 “핵심지 집값 수십억씩 떨어져…폭락 대비 공공 매입 검토”",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lTlZtVFpsMFRkZTRoeXJaY29BZGttbVI5Y3ZubE1VcDZXREY4YWYyMVh2cVQ3RWN3ZlN2cG45eDlLWm9ndHdjOHB2NjdaNDZXYXZNX0tQckN5TDZxYV9qS0lEdUpGNEp2Wlc4?oc=5",
+   "d": "2026-11-29T16:27:00.000Z"
   },
   {
-   "t": "李대통령 \"증안펀드, 웬만한 규모론 실효성 의문…시장 체질 개선 중요\"",
-   "src": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1OSHpnZzY0VVl1OWRaS3RwdlU5Si1HNi1pR1JXMmxVQzgyM3FYeGtzYWtLajBSSlMtdHprMWtCbWZRRHdTN081aUFSWnZWTy10RlF6V2NLS0NzN21tYWY0eU9TSFRNMUowQm1uc01rRHA?oc=5",
-   "d": "2026-11-29T08:13:12.000Z"
+   "t": "‘시흥 거모 아테라’ 신혼희망 타운 480가구 공공분양",
+   "src": "경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56eFhPM24zSm5kcDlzTmxMN1Z1SVhlaWtOejJUb2xlWC03d1ZsQ2pjUjFjNDV6WEFmcXFWTVhxTDE2VjRMdVYyTlh5bTEtWUZHckNXaE96ekQwUdIBX0FVX3lxTE1UVFI5SVpKVWlTdEJlNHZVdEcydkZ5anM4T0J2LTMtRS14b1B1RHRFbzJwNzBBQVlkV2Y0Y3U5eWNlWkVvbGVhY2xNVTJ5RXltaTh5V1hRYnRfZ3dpZEJV?oc=5",
+   "d": "2026-11-29T11:14:00.000Z"
   },
   {
-   "t": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
+   "t": "40대는 후드티에 아이폰도 금지?…'영포티 금지 목록' 확산 논란",
+   "src": "주간조선",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oOHRjU2YyYjJGSnEyeDlHaUlfUFJIdTY3NDRZSVFyM2xGd3owUHRQVGlRd0U2NjQ1MmltTXJqNlVySVNiRUtUV1RndWE0VFFFclEzUmI4bWd5bVVoS2FrTFlZQm5RcWpiR0xF?oc=5",
+   "d": "2026-11-29T13:50:00.000Z"
+  },
+  {
+   "t": "최태원 9천440억원 지급 제안에도 화해 거부…노소영 속내는",
    "src": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rN0RxZmowZkRfTzhIVG5MR2VDTmVtdXNRVlljRGs5VmRPY1c4MERJV01qWWdPaUZvV3pTdFpFSWh5bW90UnN5aGFsWWZZWGVvTk1RNGZqWmx3X0HSAWBBVV95cUxQRmFOanJvWFo2UnljZHVib3BrV1VQWHplVVNKLXEyODFHOE0wWXd1OFdFU1JQQm5Yd2tvbUZNcHVCUkNqWWIxRTV6NlE5R2VwcllvZ3NxVDRVY0tobU9JOUg?oc=5",
-   "d": "2026-11-28T20:31:20.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvZ1VtbU9vM3pqQ05FVkpIV3MyQU5yWHNuZzY1bGpRclNZU1hBVDRKYm43YkpZVnMwQkR0ZEdla2J5Rm94LXdUNFFadGQ0M3Y3WkZuS3ltOVYyeEnSAWBBVV95cUxQUENoVlBudWtpM0xMd3NVZ2l5SEpfY3l4b2p0aUUydmVscjdpVGFUaFhrbVpkbm5JZG9DbXlveHQxLW9IanNXWmZvNVRiLUZOZGhjbGVjUmNycHFOMXRpLVE?oc=5",
+   "d": "2026-11-29T04:14:45.000Z"
   },
   {
-   "t": "코스피 5000 회복 갈림길…젠슨황·증안펀드 겹변수 - 머니투데이",
-   "src": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45VFZSOHk1TWZnWUdEYkVWRXpZMFNiUEhsUE9JeTd6UWZySXZsYlZQSzNPY1lGUVptbF9TWTRTWXY4NXFQX2tQcm5CZDFQOTRMcENMT2tlZzQ5cFU4ZE8wN1oyb0VPUVByREwxUVVMdTZqWFpLbWfSAXtBVV95cUxOLU5aT3F2a3BBX2dRZXFIYzNydFd3S044dmxXTnBkRXdYM3RMM08xVXZCX1lTRmM0SlBDRW1jNmx3Yjg2Mm1XM3hpMWJVQlVIV2hPd3ZjR3ppbGtHSFdESFpnWXZ0R3Q2bTYxcEwtaTFyZFQ3S21vZXlQNjg?oc=5",
-   "d": "2026-11-29T07:01:35.000Z"
+   "t": "젠슨 황 청문회 '생중계'...두둔한 트럼프도 '정조준'",
+   "src": "YTN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnV1psRk1hVHpPcTBqWXFfeEZ3TEF3V0Q0UF8ya1NiMGZuSW1sdlNkaDJ3ejdua2dhVUl0clk1eHVzVFNsMXF6VTNuYnhYelN0SXNfdnowMTJjQmtTUlE?oc=5",
+   "d": "2026-11-29T13:10:00.000Z"
   },
   {
-   "t": "현대글로비스, 초대형 자동차운반선 ‘글로비스 나비스’호로 중남미 시장 공략",
-   "src": "동아일보",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qb3M2aFZ3SnhmNG9QeXZwOWxXYm80amkzYlRWQTM2VlRrWVdmN2NmeGdOZ3I4NVNLMXo5SURSV2xUb3lNMXdJc1lBZ3cybHV0U05qQUtpYzBGOXpaQVUxTGVLeTN2V0dmeXlKWWotSkdXLTQ3eUHSAWZBVV95cUxPcGhxZ3d3WGdFa0p2VjdDNk5KS3dObFBYM0tBZ2poQmVvR09NaXVQcGdlQ3FxZVZrTW1sRU80dmFJMFp1dzZVV3J3dnk2MTNMMnpESFF4UEN2NHJNVXpUbEwtN09VYnc?oc=5",
-   "d": "2026-11-29T07:32:00.000Z"
-  },
-  {
-   "t": "금융당국, '10년 고정' 주담대 출시 유도…은행권 규제 완화 검토",
-   "src": "KBC광주방송",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZSEhxdklwd2tjYlpCeU5QTXd4WnJ2TGNlYm13Q0pJYUJSWVk3UE9UWDg4cXFLdDZMdzIzZ0tla3dRS3JfZWtYYW0tclRhYXUxVFRIT2NtSjJEc25sN0tKMw?oc=5",
-   "d": "2026-11-29T06:43:13.000Z"
+   "t": "시총 미달해도 이익 충족하면 상폐 면해‥퇴출 기준 완화",
+   "src": "MBC 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pODN1Y3U4VC1xUGIxRlRsR0hGblhDRE9WNGZ5YTF6cTNERl95MnBCRkRWYmZWbThyWDZuSXZNLTJtSlBvS2Y4c2JldFNnWXNhcU5ZRkl0UE5ZZHd4UDg1VmJlZndYSTRBNURLS0JxampTbzl00gF0QVVfeXFMUGM0X3QtRHNvQllqVnB2UG1XMklrQVlZQkxsakR3VkxyMW1nOGp4eldlRTRHcmtIMTZ1STNzaEdJOU1kd0FLSThfd0NRWWYwV1pzOUVJWDZaMXgyeE9nMFNkRmtEUkJhYzBHY1VEeEJBakZDWW4?oc=5",
+   "d": "2026-11-29T08:35:21.000Z"
   }
  ],
  "news": [
   {
-   "t": "한동훈 “내 제명은 십자가 처형…내주 무효소송·효력정지 가처분”",
+   "t": "‘조희대 탄핵’ 추진 중 오늘 법관대표회의…‘사법 독립’ 입장 나올까",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9JSC1kcTRIX1JKM3FsblNMcTdPaUVZM011ckhCTk9Id0RyV1MtalVjWXlQemZVVWlaeXVvQ1h6V2U4QUE4RWJYOFJVR29fdHZWSkI4T3dpR2RKNldYc3JXZjJmS1ZhOVZwdDVnaG1ycS1YaUtZ?oc=5",
-   "d": "2026-11-29T10:18:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Eb3J1Z1VvSXZDUExLZ0YxaVFNQnVPbkFfSlBXcDFHYVlfbmthUVV2dGJwQnNiNzlfZ1BTcG0tSkVsWldIX1lQV0pvNHhaRElaSDRBODFnUHY5TXZFWjBycFFxdVFTYjNfTUtVdTAxeUdGUQ?oc=5",
+   "d": "2026-11-29T16:28:00.000Z"
   },
   {
-   "t": "대만 지방선거서 국민당 가까스로 승리····‘반중’ 민진당 약진에 중국 “통일 대세 막을 수 없다”",
+   "t": "李 \"지지율 하락, 두렵긴 하다\"... 조희대 탄핵 묻자 \"노 코멘트\"",
+   "src": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNEl5ZmJmWGtDNU1RUHN3WWg3am15RV85RzdKRHU4NmRGRjIwdHJYN1lJUWljS0hfRHdaX1M2b0o1NUxQbk9pUVZydl9fTGtQcElQWTAwQjhpdHdEaE41ZUtKZ3dZNDBBMnZJYVBZMDdPUmwwblR5SnMtZngxaTVYaW95cVRRWVVjQjg4eEpWS2M?oc=5",
+   "d": "2026-11-29T11:38:00.000Z"
+  },
+  {
+   "t": "한동훈 “당게에 가입한 적도 글 쓴 적도 없다” 제명 10개월만에 법적 대응",
    "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JZVpuMWdnS3JIZlNsRWlmZ1pKVFBxbC1YTi1PUm1VdmlMVmFoTWRhQ2lJbnA3cjBVRi1uR2dGVzJaWWc5Qzc1WV92NWl2UVU5MjdYYWpLNV96QdIBX0FVX3lxTE9sLVpxb2sta1RBNy13VjBVYUdkZUQyUnczeEUwYkRQUW1GWVM1dEhKTXJ3dWFPTlRhT3hrRl9kWUVOeUt3MEI1aElMYU1BMXRVdVotZ2lPNEJLQ0ZnMzZ3?oc=5",
-   "d": "2026-11-29T06:49:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkRHpISjYyaUFObEFsczlVRkl6b25Tb0NwRFFIemd4VnNOd2dobWxsMFd2Y05LdERQZ3ZiVkJrVk44UzFEX3VtbDFIT1BnVVpNeWdHcjhpeWJ1Z9IBX0FVX3lxTFBLQ1VKUnZ5MjJTMjVoZXBPNkxMTzREeGVpOE5aQUViN2FJUGZTa3FZYzZveUVWMUhJdE0yVWM5dkxVOERZRk1FakcxWWtIQ1BDa2pNcUVwSEE4bUxCZ1pj?oc=5",
+   "d": "2026-11-29T08:13:00.000Z"
   },
   {
-   "t": "민주당 의원 152명 “내부 갈등·분열로 시간 허비해선 안 돼···하나 돼 민생 전념” 공동성명",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FQ3hKamZSS0Q0eEZPV2swMEJ1UEt6SnpJOWZRZWxLOGRpckpfVGxxeEhpTDhjMndNWDRqNGc1c2N6WW5YelNXb2RUMndrdG1BMzhYcEZFWGk3Z9IBX0FVX3lxTFBJakZCNDJybUxXRTFMQ1pGbVYxS3hfNnU5Q0lKTWFJclY3eXpJejI0S3Z6MDRhRERpM1JLTGktX3VRN08tR0dlS3JKV08xRXMtR0VHRlg4dF9FT1BwdTcw?oc=5",
-   "d": "2026-11-29T07:11:00.000Z"
+   "t": "김민석·정청래 빠진 채…민주 의원 152명 “민생 전념” 공동성명",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80VUw4N1VHZ3A5RWx6UGs4b1l6WGJmQ2RLQWdJODhIYldkemVBUkVTaDA1czFHSURIeXdRN21tazBHWnlWNV9HV3ZMN083QW8zZVJ6TGk0b25rbVltLUJ4Sm1mWjdFTTNwUlE?oc=5",
+   "d": "2026-11-29T09:11:00.000Z"
   },
   {
-   "t": "'창당 1천일' 조국혁신당 \"민주당과 경쟁‥국민의힘은 심판\"",
-   "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZOVR4QU5Nc08yTWp4Qnp4ZWo1dm16U0M3N3VMYmQxM0V4VEVOUHZOZHlFV0pEelVFWklpMnl1R05wZ2F5UEtKQ3RyaGdqSk43Qk1sTVVzX2tPOWlvQnJMNml5TGRYejUySTItZkhmSDRWWDFKSFdQVtIBeEFVX3lxTFBSbEFnd3pKdmIxR0tNSGpIYlItc09yLTRyaHNxUDJEdXM5NHIyRlpzUE81OUhmRXZCd0ZEUmlBMHJmUVprRkw0LTNBbGZVQXNjYlhISng5cnRReURUY0RNcG5QVkNxRXZXVHI0Rk0wOU1EYW41M0p5QQ?oc=5",
-   "d": "2026-11-29T10:40:56.000Z"
+   "t": "김정은, 시진핑 만나나…단둥 철길엔 가림막·숙박 제한 등 ‘방중’ 신호",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zMVpJRGdyVkU4YXctcW1TUEpQM1V0ME9Fa3UzWG45cHVNbldaYUVucWFDTVFuZHBLUmNYSEpKVUNFdEVXTTFKb21hX0c2SjNKX0puaFBFbDZoVUJTNzBuZFNEektEODRvaGZYcnM0T19OOTRZ?oc=5",
+   "d": "2026-11-29T16:28:00.000Z"
   },
   {
-   "t": "최민희 ‘당원 정지 2년’ 중징계로 여당 갈등 ‘내전’ 수준…친청계 강력 반발",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IdDVVd1lHQWw5RVl6djIxRll0dnMxbFZEX1haMzluN01JWmZKRE9rbkNjeGZYb1hSamRjZTVobFB0V2lPNndpODZabTJRazluV3VfVVpKdi1EUdIBX0FVX3lxTE51SlctVnY3VUFjZmJaRjFqVF9EdlgyRXVpM1pHX1dKbGdiVGVzSk1lRjlWX193OEpQWnFDUW00VXZIUThWZGtjSnJodGFzVlJLbUhTT2dEbUt2VmZXZVFB?oc=5",
-   "d": "2026-11-29T08:02:00.000Z"
-  },
-  {
-   "t": "여야, 전국법관대표회의 바라보는 시선 대조",
-   "src": "경기신문",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFByZ2xFZ0oxaVZFQmtXZW9PbzZWMWp5ZUlQdmtMb3JWQ3FsV0dPQnpnZmljeHExLVdaZEI1R0JHelhsTDFLUHdjU0FVN2pxZUJ2YlhXbTNlNnpTOUF1WldEX2p3?oc=5",
-   "d": "2026-11-29T07:13:02.000Z"
+   "t": "‘건조주의보’ 동해안에 강풍…산불 주의",
+   "src": "KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MTUdJRktZOXg5VnhnYTViUkYtaG00TmdORUQzUEVISnBrQWtNeHVyWWRVRF9PN05OS255U2R3TlBnQjRYNEw3VHdvd2xoTlMzbFhBVGUyMDNUS1k?oc=5",
+   "d": "2026-11-29T15:01:53.000Z"
   }
  ],
  "week": [
