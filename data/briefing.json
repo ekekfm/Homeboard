@@ -1,7 +1,7 @@
 {
  "date": "2026-11-30",
- "slot": "morning",
- "updatedAt": "2026-11-30T03:18:19.760Z",
+ "slot": "afternoon",
+ "updatedAt": "2026-11-30T13:16:24.213Z",
  "slots": {
   "morning": {
    "at": "2026-11-30T03:18:19.760Z",
@@ -119,82 +119,125 @@
      "d": "2026-11-29T22:52:00.000Z"
     }
    ]
+  },
+  "afternoon": {
+   "at": "2026-11-30T13:16:24.213Z",
+   "stock": [
+    {
+     "t": "\"장 막판 무슨 일\" 외인 폭풍매수, 코스피 6% 급등...뭐 샀나 보니",
+     "src": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fcExNMklfZHNfWEZlN19hQ3NMN3oyWG1UbXpNOXVWb2Fta3J6WjhZUkpXRldaR205azg1ZDRQTEE2M1VvQ09sclRsSExJMlVCTWRHeV9SUXN6dkNlVUpkdUNnU3VxbGlB0gFuQVVfeXFMUFVpd3paenhGOUJ2aTNmaFlSTmFoVEtHMkhrb0xDZVMzZ2k1dzIxQkpHTG1wWmNjZlp4VmNMSEltWkxETDdHeG1Gazc0eVRDZFBCTmhxYXRSaFhCazFpSXFKeUNqRnVKZHE3Y3UzM2c?oc=5",
+     "d": "2026-11-30T07:18:14.000Z"
+    },
+    {
+     "t": "코스피 6% 넘게 급등…증안펀드 규모 키운다",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oN0Jvb2wyTlNZVTZLazRGMDNDQVdQa2p5ckZxZ2luS0huX2VjR0RHZUFLaUtVSE9GN1hXX0dzdFE3U252c3c4NVZIQjd2Zkw0YVJNUzBqdWh0X0wxWE9EOUFoZUo3Zw?oc=5",
+     "d": "2026-11-30T12:36:00.000Z"
+    },
+    {
+     "t": "코스피 5200선 회복... 삼전 7%·하이닉스 11% 폭등",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQXBzcnZPZHNCbDBYem1YNnhPUGtaSEZzOGM1RnlOS0wwVTJmN2I1b3lJRG5HM2M5SC01UVdkVU8wZ2tNcXdoXzZXcDF4Uml6Wm9rY1JEeURDY2NUajdCYjhKUUhxS3NMSHZQSmZtbGd4cWp4SE9oNWhVcnV4MzU4eQ?oc=5",
+     "d": "2026-11-30T07:02:26.000Z"
+    },
+    {
+     "t": "[亞증시-종합] AI·반도체주 매수세 속 일제히 상승",
+     "src": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OWjdlT2N4OTVHak4zczFPeHVtUFowUnVGSER6QUw3clB1WEM3UE83RzdjY2EzZWFrWDR4T0hFU1I2TEc2R1lnMVk1NEJuckpVNVZaYmJxNUd6X3lBT0lxLXhjLXJPemh3MTdwY1c2eHI?oc=5",
+     "d": "2026-11-30T10:12:39.000Z"
+    },
+    {
+     "t": "[속보]'증안펀드 기대감' 코스피 5,200선 가뿐 6%대 급등…외인 2조 순매수",
+     "src": "KBC광주방송",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE56SG1SLWg5WDllcG4tM3R2LUJzQ1pNc3Q4Zkg1RDRpNnZrakI0T0xDblV6eW1ldEJlczM0d3FkbFNhR0RCSHlacHZab1RvcUlIMk11cG9GMFEtNTNqQkF1eA?oc=5",
+     "d": "2026-11-30T08:33:15.000Z"
+    },
+    {
+     "t": "모건스탠리, 내년 코스피 목표치 9,000→7,000 하향",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKTzAwZzlwMXhJaFRnd1dvM2g0bEJsRE9BcktwVEg3VFItV2xodGZqR1JYajdScVpNSlBFdHVub2prQmg1N25FVmd6NlNxZVBkY3B0cmlEZ0tQUUnSAWBBVV95cUxOVW5YY0NJLWwxWGk2c1M4Wl9HOVdmRlVqVklnZl9HRGctYTI0dXRVMUVubm83bzdyUm53czVUZ1RmZmV5Q0U1Tk44QVJjTW42Tjc2MnpzYkYyY1lFQ0hhclU?oc=5",
+     "d": "2026-11-30T10:47:22.000Z"
+    }
+   ],
+   "news": [
+    {
+     "t": "‘조희대 탄핵 5당 연대’ 공식화…“사법정의 바로 세우고자 뜻 모아”",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VYUJmeFFYaEpBTkZjZkQteWt1aTdtSV9uM1VvTVZlSk5pcDRuWXBfMHhHd3NBaElFbElJUXg2LUt2ZDItWlNPaTd0cjhQUlBfV2REb3ppcEVlRExIc3FYdjZwZHBObUpjUmgzLTd0b0pJdU1H?oc=5",
+     "d": "2026-11-30T08:26:00.000Z"
+    },
+    {
+     "t": "‘헌법재판관 임명 거부’ 한덕수, 1심서 징역 3년",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoM21yTzVnZm5rTEVob1VhOTA4RFFTVHlXSkhlQUFXMk1BWmp5TVBsZndRVG9zOFpDWWlmSEFLOGN4amlnaUx5dklOZGJiVm1Vb3h4SDhsRFdiUdIBX0FVX3lxTE5LZGlKSVhoeDRtc19hWERoRTYycm51cnlPd1pVTkdxWW9NVEp1V3dvUHRDLXoxcndWRzdObUtCNnpYbWFybHE4bG1aS3lwNHRueWNid2tKa3dlU2xpNWdV?oc=5",
+     "d": "2026-11-30T12:08:00.000Z"
+    },
+    {
+     "t": "\"연서에 개인 옷까지…\" 세종 중학교 흉기 난동범, 스토킹 행적은?",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmQ0hwdGtfUlNQX2FYLWUyQnd6NWlYNWNmWTdWUEhlUDktUU9STE9wNjZUaXBYWHFOZXVSalpmc2JzdTI5ZktBMktoZFZTWmxzNGFWZU5RRGhRQQ?oc=5",
+     "d": "2026-11-30T09:24:15.000Z"
+    },
+    {
+     "t": "북, 미-중 경쟁 속 ‘중국편 서겠다’ 과시…경협 강화도 예고",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QTGVJTURwR3FQcFBhMmx5UTgxMnU5RFF5QlQ0T2pvMEVEdzJSNHdlWUhLNHBDZFBqek9JMThpQkVSNWN5S1FQblNaV3l3X0lJaUJDMDVIUmtFNElNUzBGaWRxbnhncjZnQjQxejc1bGVCclRt?oc=5",
+     "d": "2026-11-30T11:44:00.000Z"
+    },
+    {
+     "t": "李, 본인 사건 수사할 특검에 경기 고문변호사였던 이임성 임명",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeDY5QmRDYnhhLUdRUHRXckdXLWVTQTVubkstQmQtVGRYWVZsMjBGWUtYdERxdDlORmhsVDktNkhjSFZMMjkzZVlUWElVeTk4X3ZiSVgzSXNiaWsydFBtbnItd3l2YXJDelRZSkl6X05sLVV5bGI1aTBDQ2l2ZEF0OWRrN2ZTdnJmYXVzeU1jQ0E?oc=5",
+     "d": "2026-11-30T12:29:00.000Z"
+    },
+    {
+     "t": "李 “부동산 고평가 돼, 영끌-공포 나오면 끝물”",
+     "src": "동아일보",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1acjNUX0gyN0RIMngwakNaZEhXOUZTdUlBQWJCMFVJdzd3bjNJd01wR0dWVEw5NFJyQzlXZk5VMEhFRktkamNRMTFwSlBlZmtsaFVmaGdOVngwamRteHdtWlRfaDI1ZU9mRjFGdkRFaWZ0cTl4TFFF0gFmQVVfeXFMT2tTdUZKdnNLWDF5dGhFVDZhZVQ2bWRvM2tpMW9xTmtkSW44a1NET0FkY3JZUDlCeGRfakRoY0FVb3RZdEY4RE1lYXRWRWNQdE14bXN5YkViaHpfenhWaHp4QThFYjBn?oc=5",
+     "d": "2026-11-29T19:30:00.000Z"
+    }
+   ],
+   "economy": []
   }
  },
- "economy": [
-  {
-   "t": "증권·은행 같이 돈대는 증안펀드…증권주 뛰고 은행주 주춤한 이유는",
-   "src": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RY1l1VngxWmlTUTFqcnExZmNEeGtiZy1UVHlPQVQxOG9NbzVERFVfTTJnMm16YXZuanhuZE4yZmMtWmxrZGtuRmNZdU5GMk1fVVFsOFJiT0s2U2FQVFh5bkpCc2hmMEZlNVFMcF9nb1Y?oc=5",
-   "d": "2026-11-30T00:02:00.000Z"
-  },
-  {
-   "t": "트럼프 “젠슨 황, 양키스 베이브 루스 같은 인물···우리의 천재 보호해야”",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzMU5qZkZoNkZOOUpWSFdaQ0RjQ0I1OG1hOVN0aXVkNlExZDMtNHZObnpUVEpSeXMzNUsyVmNWanZ2M3Q1d2dfTXlTc0I2YV9WNXJjOVJOZVh0Z9IBX0FVX3lxTFBZeFItYVdqbjBSalFKWnVwTmVrYlFXSVFOdUJJZGE4X05YaG5mTmdnRkFocHRscVdxcjBaaFh5X2w4T0lPa3kwekh0NmFqQmhtRTM5Y3BZOHVGSlRxeGhZ?oc=5",
-   "d": "2026-11-29T23:57:00.000Z"
-  },
-  {
-   "t": "산업생산 1년 만에 최대폭 하락‥소비·투자까지 트리플 감소",
-   "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xZDVmUDVsUXBCVkRvQ0FObGJyWm0xdW5RUWVXRWN2Q1JBUGlBb1oteGhwTjhLSUNiRUVPSXBmU1lBYmhBTllzQy1UVE5qR2R2TlZZaUxrLTVvc2xDUmxVSDNxV0VBcFE3YkNJakQzbzVHMmsz0gF0QVVfeXFMUE9Nbk9wUUhYclYwaVNObklLRldBQkN5R3oydUkzeDRfdGhzN1J2VjZJV29TZnNkQXNFeC1oNkhkOFpkQzdMbmdkUjZ0N2hXUktPTFJiZ29KMEdRSmg0RU54bTd0dklCRDFJVl9LVDA3bFp0czE?oc=5",
-   "d": "2026-11-30T00:12:46.000Z"
-  },
-  {
-   "t": "코스피 장중 3%대 상승…5,000선 회복 출발",
-   "src": "KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pTmNxN3JTRWdDV2NwaGV1bzFkc2V0MDRRZHdxMnpJRFVuM3I0Q0VWSEpzWU5EaTRFdkotdm5tWWROU2lGbEQyUGZWdVlzMXZ1Q3dMNF9tZlZuYUk?oc=5",
-   "d": "2026-11-30T00:49:00.000Z"
-  },
-  {
-   "t": "한국거래소 상장공시시스템 악성코드로 138명 정보 유출",
-   "src": "YTN",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBXeGRfVHk2WHE2ZV93ZHJPY2lfUUdMX3JIU0NaaUlsVnhKX2trclhwU2pZd0ZkZ2s3V1AwdkZuVGxxQlFhWC1VREFqbjE3YUNweVprd2hBSTdybGM0NERSd1M1UHN5bXdGcWRrSGkyZFVOVG1kdlE?oc=5",
-   "d": "2026-11-30T01:02:00.000Z"
-  },
-  {
-   "t": "116%→17%...롤러코스터 코스피에 외국인도 등 돌린다",
-   "src": "서울경제",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1LRGhvb0JQT0xlYjY1MkpmcFhfMDVENUx4NTVadVR5dEF6WElneE1IQ3hibTlVa0dqakk5eXB6cGlsaEFQRmRLZmVHMDdJQjMtd0HSAVNBVV95cUxOTnBsM1hnY0x6c25GeFJXVzNOVGdhNF9XY0xyQVg1NGVVR1pvaTVZb0RBQjdTdThYOXJOZ0k1cnhwcnZqSkctNmhYVWlxNlE0WlRYNA?oc=5",
-   "d": "2026-11-29T21:30:00.000Z"
-  }
- ],
+ "economy": [],
  "news": [
   {
-   "t": "[속보] 세종시 중학교에 외부인 침입해 흉기 난동…3명 부상",
+   "t": "‘조희대 탄핵 5당 연대’ 공식화…“사법정의 바로 세우고자 뜻 모아”",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14MUNmN1dlczR6Y05aUnFwZGFqeHdNVGZNeWRHVzVpaktrS2ZrLWwyS084ZG9Pd19kUlAzdlNJdm9IRWktSjk5d3V6X3JUa01DVzBCRnBmbmExMm90OEl0M0VNY0tFQXRm?oc=5",
-   "d": "2026-11-30T02:08:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VYUJmeFFYaEpBTkZjZkQteWt1aTdtSV9uM1VvTVZlSk5pcDRuWXBfMHhHd3NBaElFbElJUXg2LUt2ZDItWlNPaTd0cjhQUlBfV2REb3ppcEVlRExIc3FYdjZwZHBObUpjUmgzLTd0b0pJdU1H?oc=5",
+   "d": "2026-11-30T08:26:00.000Z"
   },
   {
-   "t": "‘당원권 정지 2년’ 최민희 “정치적 사망선고…할 수 있는 모든 것 하겠다”",
-   "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuWTk1MXVXSlpwNVJnSVloVnlYb2lDVjVzTnRGVEJwOXp4eUhOY1lLVEp3SktxaG5NMDJRSDJuSFRHR3pmSVZYT1p5S1ZxcnQxT3VGSzliUkt2NlJ1WktEWnVzWGlDX01UREE?oc=5",
-   "d": "2026-11-30T01:21:00.000Z"
-  },
-  {
-   "t": "[속보] 북·중 “김정은 곧 중국 국빈방문” 공식 발표",
-   "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoRllfWGlVWXlXVDZPT1kzVm5tNHZSWFgtVkp6dzhaUGdsT1VacXVOTlJGcFJrVmZpUTBzTnFPeWtWaXlKR3ctNTN6UDVTbWI3dFNSUEQzVUVLbS1tcm5wc1NwRHI5UXBrV083ZVlMQTVwaHBy?oc=5",
-   "d": "2026-11-30T02:55:00.000Z"
-  },
-  {
-   "t": "\"신입사원 2년에 한 번 뽑을 수도\"…취준생들 어쩌나 '술렁' [곽용희의 일자리노트]",
-   "src": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VZU9FakdkMW9Gd2RBczRiN1dCeTZodk43enAxWG5SRnpxUzZOTS1lSEMtN3hfSWwtSnpEa3MyOWV2N2hUQlVvTGxPSS1DLVQ2eERDN3V5SEl6UQ?oc=5",
-   "d": "2026-11-29T21:00:22.000Z"
-  },
-  {
-   "t": "전국법관대표회의, 정기회의 개의...130명 중 111명 참석",
-   "src": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnBvcDdtQUV3SWVsbkJkd1RJeHFoNDZ2aWRsOXRMaWFyek1XVWg1cEdDR1A5U0Nwc3h3SGNPVzVCMXJ0MTlDaTZMbXhfMlVrMThkTzZBbE9tTlhfbFZGbktjNDNnU1QxYjNsUEQ2WmphVWE4WGl6dGdyTHNCSTRVVmNObnZhSFk?oc=5",
-   "d": "2026-11-30T01:03:00.000Z"
-  },
-  {
-   "t": "민주당 지지율, 국힘에 10%포인트 뒤져…4년 10개월 만에 최저치",
+   "t": "‘헌법재판관 임명 거부’ 한덕수, 1심서 징역 3년",
    "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0td29NY2IyMjZqMXlpeHJuVWZTNWNtMUs1ZjB4UWNYZGpXNTR4TlNrU1hfV2ZoVjRPdkNYLVU0VnlSbU1GLS16azAzcE5hOGlZcnljd0dKU3Fad9IBX0FVX3lxTE5VMmVJV2FfdGVNaS1DVnQ4cDNvT3k4SkgzVkljQW95RXZiNUY1akZvY0pTOHNobjBRMURqMWY2djZ3VktVMUp5YV9aUUJ1M3ZLdHFubk5LbjVXQWkzLVJv?oc=5",
-   "d": "2026-11-29T22:52:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoM21yTzVnZm5rTEVob1VhOTA4RFFTVHlXSkhlQUFXMk1BWmp5TVBsZndRVG9zOFpDWWlmSEFLOGN4amlnaUx5dklOZGJiVm1Vb3h4SDhsRFdiUdIBX0FVX3lxTE5LZGlKSVhoeDRtc19hWERoRTYycm51cnlPd1pVTkdxWW9NVEp1V3dvUHRDLXoxcndWRzdObUtCNnpYbWFybHE4bG1aS3lwNHRueWNid2tKa3dlU2xpNWdV?oc=5",
+   "d": "2026-11-30T12:08:00.000Z"
+  },
+  {
+   "t": "\"연서에 개인 옷까지…\" 세종 중학교 흉기 난동범, 스토킹 행적은?",
+   "src": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmQ0hwdGtfUlNQX2FYLWUyQnd6NWlYNWNmWTdWUEhlUDktUU9STE9wNjZUaXBYWHFOZXVSalpmc2JzdTI5ZktBMktoZFZTWmxzNGFWZU5RRGhRQQ?oc=5",
+   "d": "2026-11-30T09:24:15.000Z"
+  },
+  {
+   "t": "북, 미-중 경쟁 속 ‘중국편 서겠다’ 과시…경협 강화도 예고",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QTGVJTURwR3FQcFBhMmx5UTgxMnU5RFF5QlQ0T2pvMEVEdzJSNHdlWUhLNHBDZFBqek9JMThpQkVSNWN5S1FQblNaV3l3X0lJaUJDMDVIUmtFNElNUzBGaWRxbnhncjZnQjQxejc1bGVCclRt?oc=5",
+   "d": "2026-11-30T11:44:00.000Z"
+  },
+  {
+   "t": "李, 본인 사건 수사할 특검에 경기 고문변호사였던 이임성 임명",
+   "src": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPeDY5QmRDYnhhLUdRUHRXckdXLWVTQTVubkstQmQtVGRYWVZsMjBGWUtYdERxdDlORmhsVDktNkhjSFZMMjkzZVlUWElVeTk4X3ZiSVgzSXNiaWsydFBtbnItd3l2YXJDelRZSkl6X05sLVV5bGI1aTBDQ2l2ZEF0OWRrN2ZTdnJmYXVzeU1jQ0E?oc=5",
+   "d": "2026-11-30T12:29:00.000Z"
+  },
+  {
+   "t": "李 “부동산 고평가 돼, 영끌-공포 나오면 끝물”",
+   "src": "동아일보",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1acjNUX0gyN0RIMngwakNaZEhXOUZTdUlBQWJCMFVJdzd3bjNJd01wR0dWVEw5NFJyQzlXZk5VMEhFRktkamNRMTFwSlBlZmtsaFVmaGdOVngwamRteHdtWlRfaDI1ZU9mRjFGdkRFaWZ0cTl4TFFF0gFmQVVfeXFMT2tTdUZKdnNLWDF5dGhFVDZhZVQ2bWRvM2tpMW9xTmtkSW44a1NET0FkY3JZUDlCeGRfakRoY0FVb3RZdEY4RE1lYXRWRWNQdE14bXN5YkViaHpfenhWaHp4QThFYjBn?oc=5",
+   "d": "2026-11-29T19:30:00.000Z"
   }
  ],
  "week": [
