@@ -1,343 +1,203 @@
 {
- "date": "2026-12-03",
- "slot": "morning",
- "updatedAt": "2026-12-03T21:27:33.996Z",
+ "date": "2026-12-04",
+ "slot": "afternoon",
+ "updatedAt": "2026-12-04T04:03:25.342Z",
  "slots": {
-  "night": {
-   "at": "2026-12-03T11:18:56.626Z",
+  "afternoon": {
+   "at": "2026-12-04T04:03:25.342Z",
    "economy": [
     {
-     "t": "서울 아파트값 1년9개월만에 상승세 멈춰…본격 하락장은 미지수",
+     "t": "젠슨 황, 엔비디아칩 중국 밀반입 첫 인정…앨리스 황 ‘구명’ 시도까지",
      "src": "한겨레",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rWmZhS3lhRlFjLWkwWGhVN3FVMDlJRzdBYXFTeDN2c2FNU2hsZHN3alJWWnAtQVZLMWR0Q2RiZmdJb0lEY1lkZFpIQmZjbFNNVk9GemI5djZKN0dxZHljdlRrenVOTjlf?oc=5",
-     "d": "2026-12-03T09:03:00.000Z"
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jYVBaV1ZUQTFHRnkwb3J6aDBTOC1KZFNGYjQ0UjY5MlZaTm5LcXRVVHl3bTZ2clEwT2ZTSEVDVjd2TkNYYmZoaEtmdE04cXJDNDQ3NFBsMzdvSWV4bjVpRHFUOFRkVnFCR3k3UTIzQQ?oc=5",
+     "d": "2026-12-04T01:02:00.000Z"
     },
     {
-     "t": "[사설]역대 최악으로 벌어진 자산 격차, 양극화 심화 막을 ‘공정과세’ 시급하다",
-     "src": "경향신문",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lazB3VWM2MGllVlF1SmpmLXJCOG5aS2JoVkw1Z0U2MUl1RU9zeTZ5bGQ5MGJxTnY3Uno2ZkYxR3JzVDJieUlQLVVmcVpyOUowOW5ldEI2TldaUdIBX0FVX3lxTE5UdnFLdUtsMUoyNDA2cUY3OEJiVGRkUWhGTml6bGExQVpUSDNqSTZMVGZtdUV4SUx6RHlPRzdKR2ZFSFpaMjNkczJNMXp3ckE0Q1FQSUVLbVNQNTYxMENB?oc=5",
-     "d": "2026-12-03T09:48:00.000Z"
+     "t": "이 대통령 “수출 1조 달러 넘어 세계 수출 4강 눈앞…실용적 국익외교 이어갈 것”",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90ZDNPT1BuMTBsam55TXZmcWNQTDZrZ2UyTkh1Q20zcmNqc0hvWkZFZXJxY0YtQVdBM0lZTFdVWGFmRFNHNk91X3ZfNlR5YXF4Qy1fN1NrTVExTzg?oc=5",
+     "d": "2026-12-04T01:46:00.000Z"
     },
     {
-     "t": "코스피, 한 달 만에 5500 탈환…젠슨 황 청문회에 '촉각'",
-     "src": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qci1GVUV0VmRrUzFaUExCT1pnLVhNN21PODRiNnpXYi1WdjRoLVAtUzBEWU1ZOUVEbWZwbUp2X1Q2ZUVJV3Nnc0tidkV2R2NCWDFUT0ctUnRYUVgyWUVUSFhGQWJzMmtY0gFuQVVfeXFMTlA2S2QxM3hYamdQVEZFR0d4WDIzLVR3TDd0anJIX28zcWVnaXlsRF9mbWVkNjdTYzV0WjBtS3FEZEltM1BkY1EtWk5ZOW1kSlljektnc2wxT3RDcTlWSm02ZmZZQXJwYVo4aVlZVHc?oc=5",
-     "d": "2026-12-03T08:02:40.000Z"
+     "t": "비만치료제 국내 재판매 불법 게시물 92건 적발",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnRFZ0Yi14ZGNVVUpsbzNIZGdlWjktRDlZaTBENmxhYnBWQTlDS2V4NGlpUkw4ZXJfaUFvclZhaFBkNEhrNzM0VEM4aXh4SDR6Zm43Z2dsQmxoRWc?oc=5",
+     "d": "2026-12-04T00:10:00.000Z"
     },
     {
-     "t": "SK그룹, 반도체·AI·에너지에 조직 역량 집중…장녀 최윤정 수펙스행",
-     "src": "지디넷코리아",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03S1JjX09RVWRVcmhNeEVydzRscWZhX2RhdjVsYW8tTVNSRS0yMnEzRW5ZaFJUNnJaUmZqeWliZ0d6OWc4dW50X3lsQ1ctOUI3QjJ1MGZ3?oc=5",
-     "d": "2026-12-03T04:45:32.000Z"
+     "t": "[속보] 코스피, 상승분 반납하고 2% 하락 전환...코스닥은 3% 넘게 급락",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcVpTNFVHdFJzSkJnRVVuTnM3TEc1ZVpqX3JaamMtUHp1SlZJUkZRcU1DLTAzUTBla183RmhZaXZIbzNqWUg2NFRBSnV2V01YSXk1WXVYLTI5QlEzNlRBV05veTRyMEc0VUdIWGRVdjdVX3ZJZzdhbFFxd3IxTmVHbg?oc=5",
+     "d": "2026-12-04T00:02:00.000Z"
     },
     {
-     "t": "\"대기업 이익 느는데 중소기업은 떨어져\" 이 대통령 대책 주문",
-     "src": "MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0taXVVTjExbFd0NFdXajFjR0tuNmtaLVRmRzZsZ1RKbEw4TUZVZjNEVlpCSTJfX3diMHFvU3JRVWpFcllDcVRySXlYUlFFelF4RnZWT1ZIU0NGWXlQVkJQUjhPZkJQOUxHcjZ4R0JkZnhtZ0Y4cWx0M9IBeEFVX3lxTE85MEVrY2x1bGsycXV1M0tHdExlN0FKZ0N6TG5udjNxd2FfdHBuTXlSX3BvWTFLZ29CUGp4V3V0QWdzTkx1dmFLTW9pTjRsRU1vNG53SDRJdmtZX3hQcm1WTnZ2ZlVUOElvMHBZQ0FaemI3MjJZT3ZOaA?oc=5",
-     "d": "2026-12-03T09:19:04.000Z"
+     "t": "AI 보안 경고에 엇갈린 뉴욕증시… 비트코인 2년 만에 최저",
+     "src": "네이버페이 머니스토리",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXbjJ5YXpvdG9HcXMwUGItWEpNdXVxYkNBNUdEcDR4d0c2UlY1dGhTRkVKMklYT18xR19wR2ZLMTk4S21OV2lpdC1VVmwtZjROZTBsMHg5U2c?oc=5",
+     "d": "2026-12-04T00:07:51.000Z"
     },
     {
-     "t": "“수출 1조 달러는 딴 세상” 국민 10명 중 8명 “체감 못해” [여론 뒤집기]",
-     "src": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbjBMcXdTQm5hVHVLNC13cXFQSk1VazBDMF9wblVLZG9vUndJd1QyNFZIWkhkWnBFNENiR1dqZFVTRUlQdUpZSHhFTUZuRFphcDk2c25QVk9GV2ZqYVpmWWNQTjBBemIzdTZsT0pZbTV0UUJaRm5PZHpyM0V3d0V1bA?oc=5",
-     "d": "2026-12-03T07:16:50.000Z"
-    }
-   ],
-   "stock": [
-    {
-     "t": "코스피 5,518.27 마감…6거래일 연속 상승",
-     "src": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SZk1fcFdFcUxyRzVCTU03TTYtV2tISzlYRDZZTXpXSFowQW9pZmJYNmltZV9ZYzNyaDRxdTdvclBqNmRsaXJfekNYc1ZDU2FucWx1UDh2aGhpbDdZQmVJNGY3S3c3QU0?oc=5",
-     "d": "2026-12-03T09:51:00.000Z"
-    },
-    {
-     "t": "'주가누르기 방지법' 통과…저PBR 311개사 주주환원 늘릴까",
-     "src": "머니투데이",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SRUk3V01KczRzaG96aWo0cG54MWNyMWIxYm55YnRHWHFhcnhUNFlaZ3VQMmZjSzBtZjVEalQzWUV5Y3JKcGFPWFJIczNVU0tWcUFvTTNTVm1oQjhTQjRIc2N1WF9xNGx20gFuQVVfeXFMTlQzM0hoWTFjM0VxbHJZV3A5UnlqUlNmRGpRaEFJR1AtRmE0ZVlPYlJhcldaVDZpa0gyZUNwZVhoY1A1aUNhSzhsU1RNMGxXUUpxbUtnMXhqS2NsY0x2TGJZZjlkTXZJMnl4ZkNpOFE?oc=5",
-     "d": "2026-12-03T05:40:38.000Z"
-    },
-    {
-     "t": "코스피, 6거래일 연속 상승하며 5천5백선 탈환",
+     "t": "상·하위 20% 자산 불평등 역대 최고...소득 격차도 4년 만에 가장 커",
      "src": "YTN",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aQmZPczBFNGdsYm9jLTNLR0RrUGUwNTc5V2dLcHVIODVLbFhnVFlWUG0wYmJIWnM2MUgxb0tvVUJJSVdiU1pseWF1NjZtU2VQUDM0VW5VTGt4MHVjelE?oc=5",
-     "d": "2026-12-03T07:31:00.000Z"
-    },
-    {
-     "t": "코스피 6거래일 연속 상승…5,500선 회복",
-     "src": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qcDZsN1VXdTc1bE9tUWNtQmUwc2s0UndvcjVLVE93d1JUQ0VLZWg0TjZpY2hRQTQzZFJDcnBmN1lzck9rLVY2QzZYLTQ2T01HY3hyRXVEanFKX1U?oc=5",
-     "d": "2026-12-03T07:27:00.000Z"
-    },
-    {
-     "t": "[다시 뛰는 K증시-上] 실적·환원 확대에 금리·환율 ‘꿈틀’···삼전·닉스 중심 K증시 딜레마",
-     "src": "시사저널e",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkMWNxbzg0WlltOWxkbVZxdWxnYVBaUjBBNEdoVWlHeEg0ZGJuR1BWVl85bFQybFVTMjNHaGNPV2IxSDRKSHlaUkZ5UTJhWS13UWtJRTZWbUxUX2NsMDdtZ3l6Tk5tQ24zbDFFRGJtQmlPVEtFZHfSAXZBVV95cUxQZDFjcW84NFpZbTlsZG1WcXVsZ2FQWlIwQTRHaFVpR3hINGRibkdQVlZfOWxUMmxVUzIzR2hjT1diMUg0Skh5WlJGeVEyYVktd1FrSUU2Vm1MVF9jbDA3bWd5ek5ObUNuM2wxRURibUJpT1RLRWR3?oc=5",
-     "d": "2026-12-03T09:35:05.000Z"
-    },
-    {
-     "t": "[IB토마토](경제톺아보기)코스피 반토막…공매도 막으면 주가 오를까",
-     "src": "뉴스토마토",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PYklGMzhEUkNCU3lGY0RyRE9XS1RQaVNwWW84bFJuQjNNN1hsU0NGLVhOWEtScm9vNWZtNFFrZGhqc1diV3JTM2VzODRXMXR6Si14U2ZZRlBhaTVaV0hPdQ?oc=5",
-     "d": "2026-12-03T10:35:00.000Z"
-    }
-   ],
-   "news": [
-    {
-     "t": "[속보] 이 대통령 “내란 이겨낸 동지들, 차별·배제 않고 존중·연대해야”…첫 ‘국민주권의날’ 기념식",
-     "src": "경향신문",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pbWhUTGRVMmpxczgxYjkwOWdkbVIyQmtwLWVpcFNGV1Z6LWY0ZFB2VzRsMFVoNEhVU0lnQ0hxajBkZllBSEt5WjI0czZNMkUyNXNNa2pCS2lfUdIBX0FVX3lxTE95Vzg4X1dDc2lZYUhTMS1XQXVOaUpHdmVDV0tPaWxYOEZZXzZmNHFBQ1FJSHhnSnFnTmNxQUlZczVJaWZPN2t0R1VCOGQ4VkpGWS1qcmZHYldLbkY5M1BZ?oc=5",
-     "d": "2026-12-03T10:43:00.000Z"
-    },
-    {
-     "t": "김정은, 톈진서 요구르트 맛 본 까닭은…\"톈진 경험, 北 관광지 개발에 참고할 듯\"",
-     "src": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYjdPLVBJNzRob20wekM1aWtxR3ZnTmFCY19tZS1sRTdnQlh2dWY4UTlNTmFtdDFQYjVnYkRCZXJLeThlVzI3dUdBbmNnM1czYXFVVWgtMnFEVjFSaG5IWWotMUhrMUlldEZfb1NCbEVHQ1ZpcEtXY01LZFF5cUZjV3hZa2d1T0tNWmc?oc=5",
-     "d": "2026-12-03T08:43:28.000Z"
-    },
-    {
-     "t": "“동료들, 위험 느껴 송곳 치웠다고”…세종 중학교 피습 유족 증언",
-     "src": "한겨레",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiV1piZlB3QWdZSkZzeGoyM0cybUxqcGkwZnFYMVlMTFZ6by1VeVJrZXVLazVKWUdWQzd0WGFGbjJPQnZpZTdBLW5oWWg3eW9LbFA3SkxUak1OYnJCV3BhMEpLNHFaMi1B?oc=5",
-     "d": "2026-12-03T09:55:00.000Z"
-    },
-    {
-     "t": "2027년 예산 825조 원 확정…양극화 해소·민생안정 대폭 보강",
-     "src": "대한민국 정책브리핑",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5SjRVekxuM3ZadEdLdXhRdldrTW1JTlJQSnFHZlg4ZF85MTRVRkRlX1dKam9jM3dxaDg1RnhwT2k3MHNxRnAzaTNIZ2RKenZUZG1xOFU3MHltSzI1Y3BpV3FmNnBwdjk5REp6QQ?oc=5",
-     "d": "2026-12-03T10:30:30.000Z"
-    },
-    {
-     "t": "사과 없는 장동혁 \"진짜 내란 벌이는 자는 누구냐\"",
-     "src": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQWJGSEVJa2hKVXZXNWs4NjFuWHZETl9nMUt1MUpTR0pydnVOQUp6UTR4cS1xeG1jT0MxS01vM2haUEJrNURUT2l1NXVrZGFXQnBkdDBGb25OSmlXVFIydk1xX3RzU0RPX0x3Wm9UZDI1Zk5fNnBsQ1FvT3dyb1dqaE5ybnlHUQ?oc=5",
-     "d": "2026-12-03T06:53:05.000Z"
-    },
-    {
-     "t": "대법, 김건희 ‘매관매직’ 징역 5년 확정…총 형량 9년",
-     "src": "경향신문",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMMmNIcnktbFQ2LWViZl9nd1hxQmItbFZtZ3c5dU9Bem1CQ0tSSEJwOS1CaVhYUGZfR25BZ2VYQmxCVHgxU0hMV01BVFNxeG1EeFZZTGg3OTJRQdIBX0FVX3lxTE5GZW8xNEpOZkt4NG01TmlXM19fLVozUnpxbmtzbEJKODNrbDQ2SEw2Qm45TGdDRGIzNU1xcVVUV2tjVUtibV9ULU51Y1BfYzFGbF8tNnBUb3FEa3FBWGNN?oc=5",
-     "d": "2026-12-03T02:14:00.000Z"
-    }
-   ]
-  },
-  "morning": {
-   "at": "2026-12-03T21:27:33.996Z",
-   "economy": [
-    {
-     "t": "젠슨 황, 불법행위 거듭 부인‥\"엔비디아 지정학적 위치 몰랐다\"",
-     "src": "MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDeWJIQ0VDbmozV3ZlaEpRS0hGdmxQQmtLSnlnbGdjeW5OOWtwYUJOc2d3VzhDWVJPWU1tZm9VemtmV2piVFgxUWFTbGJ1M3NrWkUydS0tbUowUWp5MGJ1VF9xZVRFZmp4YjVMOXlhQ0prVEdZ0gF0QVVfeXFMTlBjZ0lLS1dGNHB0eDR1WEljdFhwVUFrRUs3LThPODdMTks5M0RVenNJbWFaSHM4YUJtSE9INjF4RnRWM3YtMGdFNldBMTh6NmRLMTJnM1RKZHZFTXZVTEtoUHVpMW5yYWNSUHNtTDJucUs0U1M?oc=5",
-     "d": "2026-12-03T14:58:56.000Z"
-    },
-    {
-     "t": "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝'",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xNmIyTUwzV1pfMXVYYmwySHRURGJ2Xy1nS2o3NklwR0Q1ZkZ6QmhPcmxvcXpJUURWUm9ubTNucl9VN2xuU0R6ODVtaDJOcDU2dFM5MjFxN3dxTUXSAWBBVV95cUxOR2NpV2FXdHh0TG5MVG1nXzZIM29zMzN5dzFodHBnT1JneHRWOUVHajdoSmNzcDBKQ3NwNG1vak9XUGNrREUwOFJITllRV2hLRUpkTUlPNU9DVVgzQl82UW0?oc=5",
-     "d": "2026-12-03T11:45:20.000Z"
-    },
-    {
-     "t": "추락하던 코스피의 대반전…증권가가 주목한 '운명의 숫자' [분석+]",
-     "src": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qWktqVTUtMnZDQUlCLVRWTXQyRmlINUVRYm9qNDhobVo5LWVpUjI5UnlSM1dBVVhpZDR0MnZlYUQ1V2tHZFRmQkZjWXdqdGRHZEJDUnJjTjFPdw?oc=5",
-     "d": "2026-12-03T11:00:01.000Z"
-    },
-    {
-     "t": "강남 이어 ‘한강벨트’까지…서울 아파트 값 ‘하락 전환’",
-     "src": "JTBC",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTNzlrenpiS1k5dy1yTnZOUk9qVUx0N1FERGVucHFjTUN3a3cydjdqNERYd0w0SVVNYU1RRXI4OF9jN1dWX2Z4WF8yUFhmQUtFQW0tRg?oc=5",
-     "d": "2026-12-03T11:20:00.000Z"
-    },
-    {
-     "t": "한 총리 “2030년 국내 전기차 생산 2백만 대 목표…선도국 수준 자율주행차 상용화 2028년까지”",
-     "src": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kU29MNXZhOGdyZmgybjJlVjRZZDA5b0pRdDg4ajQ0Ymk5QTBVTHJ2N2l6cE5xYmotaklEal81cnFOc3FQV2xxWTZER2RCSjlhdV81bFhlM3JkdHc?oc=5",
-     "d": "2026-12-03T07:34:00.000Z"
-    },
-    {
-     "t": "S&P \"韓 명목 GDP 성장률 21% 육박할 수도\"…반도체 호황에 재정 확대",
-     "src": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FNEYyMTNpVUR3ak1NbDlfOFVzSU4xSDhrMHJpRDFNUHYweTVSWVJINVlTV2hwWm9FSFBKR3J6VzA1ZDRQdC1XT0NZVExyU1A1LVRJWUF2bmpKVU50bWpKbVJreDhfR2QxTUkzTzlxbTc?oc=5",
-     "d": "2026-12-03T08:36:02.000Z"
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xcEVjQ1poOU11NnJlTlYtbVQzdmxmUmw2UXViMUlaZF90WHRMSGM2WXdJMkFvQWxGMFJwU1kxd0tuTExnOXB0ME90UjN6bW91bVMyaDBsNmcxdFowb3c?oc=5",
+     "d": "2026-12-03T14:13:00.000Z"
     }
    ],
    "stock": [
     {
-     "t": "[김영익의 이코노믹스] 경기, 주가, 대출 모두 아파트값 하락 요인으로 작용할 듯",
-     "src": "중앙일보",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMSDc1ek9XdHJuZnprYXo4Ymlvd2lVbmhvbDlQd2UzMDZQRkxyZkRCaDhob2pST3RRRVgzSTMwSmNUMXlxenhXOVlMaGwxU2hlVVg1bUF3?oc=5",
-     "d": "2026-12-03T15:12:00.000Z"
-    },
-    {
-     "t": "'증시 혹한기' 증권사도 울었다…3분기 순익 60% 급감",
+     "t": "코스피 1% 넘게 급락 전환…나스닥 선물도 음전(상보)",
      "src": "연합인포맥스",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE53RFhnaUNRV2FzR1NYb2Y4Z1VRQmFjdGJNWG5JQzFIdDl5RTVPdFJxT1VZZ3JzaTNyS0V1eklrOTZXQ0VtLWxJX1lKWnlxUDRLOUdYYkcxTnFZNmplbGxEQUUzSUtnV1A4dFhoREJLenI?oc=5",
-     "d": "2026-12-03T21:00:10.000Z"
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xNlo0bVhmRFN5Z3hvR0hkUUUyek5zOU1qX1dTMEdKelc0emUwY2o5RlRrdzlCZGplWVE1ckVBUklFbFVMNVY5c1ZQYVdFZXVUUF90bmVvTFYtNElCOVkwekgxQUpoQzRrWUVIbjVJSHk?oc=5",
+     "d": "2026-12-04T03:00:54.000Z"
     },
     {
-     "t": "코스피, 6거래일 연속 올라 5,500선 탈환",
+     "t": "코스피, 장 초반 오르다 상승폭 반납",
      "src": "연합뉴스TV",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsREpIalU3MnJBWTAweXVmSkQ5aElCSm0tVDY1ZzVia3daQjVWR1hKczlDTmU5djk5blpVOHQ1SXlKa01ycTFsbURDcWJ0bTNLMkxCVUhQczJVXzFuUU9ycW5Sdnlqa3M?oc=5",
-     "d": "2026-12-03T14:07:00.000Z"
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIbkYzeVdjYnJxZFRHUk4yclNsMDFjZU5lY1FvQWRhS091TlVYQlNacllpUG5xZVZTRmMzcmRlN0tva3otQklTRHo0TXkxcWltTkljS0JSYkhyNFU4ckhuMUtYQmNHa3M?oc=5",
+     "d": "2026-12-04T03:06:00.000Z"
     },
     {
-     "t": "뉴욕증시, 엔비디아 청문회·가상화폐 불안에 하락 출발",
-     "src": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JbFJqU1R4d19oS1JCbEFtWGNBZDcxMGRQbGNYMkVtYnZHR2Fhb25BY2x6OC1Val9aWTBSMHhLVlB1dFkyZngtbm42d1ZJQnJLeFlYTWhVZXotTWM?oc=5",
-     "d": "2026-12-03T15:33:00.000Z"
+     "t": "코스피, 美 반도체주 강세에 장 초반 5600 돌파",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE52dWlPR0QwRElOZExZTEREcEFaMDhoSTA3VG9oWnIwTkJNck01Z2VNYjMzcHFwa1VuSVJiUldIdHZRbXVPWFk3QXFwdzdzZw?oc=5",
+     "d": "2026-12-04T00:33:34.000Z"
     },
     {
-     "t": "증시 급락에 증권사 3분기 순익 60% 급감…3.1조원 줄어",
-     "src": "연합뉴스 한민족센터",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nNG9SdWp4NlZQbkZPWXpwdl9rQTJUZDZnblBMQTdseGxDS09IclZCb1FMc2c1Tk5nTUdXbGRjYUVNSWtlUnFieUktRDVTZ1BBcy10TnFITVFYdVhiaXBBWDNFSGpKX2dtM3Y4cE9yMXcxeGdh?oc=5",
-     "d": "2026-12-03T21:00:02.000Z"
+     "t": "코스피, 상승세 주춤...5천5백 선에서 보합세",
+     "src": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xQlBKRTFBTG9nUDFVSmJYNC1xT1IxM0FUd01RM1hNV2h2NkY2c1gzSzVmNFdJZURyNDZHd3JvdnJvVEQ3Vmh2N05BSkNLZks3YURUNUF1djk2QlRmc2c?oc=5",
+     "d": "2026-12-04T03:16:00.000Z"
     },
     {
-     "t": "외국인 5일째 코스피 ‘사자’…“추세적 반등” vs “약세장 일시 반등” 엇갈려",
-     "src": "한겨레",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qU1pyNVhWblZzZ3IzZFlMOW5jbE9sRVl0anA3YWFZMHN3WWc2VGFKOUZlNXNnbEE2VzJ6X251RlBhU0ZuTmNWQ3JmemdtNzdldFdEZ0RMM1hMRWNrNjVsUFZKdTRjdFU?oc=5",
-     "d": "2026-12-03T15:59:00.000Z"
+     "t": "코스피, 7거래일째 오르며 5,600선 안착 시도…상승탄력 다소 둔화",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GUkUtcHFJbG1hNDRCT1BrSDdxTHV4RGxNczVmM09GQ0s4Z1k2YVhkUXRRSVQ0NjZXLThGSW5McEZnTTI4VXREYkRicWVqM1VTUi1URFRSR0Z4MllzNGNrSNIBYEFVX3lxTE9GUkUtcHFJbG1hNDRCT1BrSDdxTHV4RGxNczVmM09GQ0s4Z1k2YVhkUXRRSVQ0NjZXLThGSW5McEZnTTI4VXREYkRicWVqM1VTUi1URFRSR0Z4MllzNGNrSA?oc=5",
+     "d": "2026-12-04T02:28:20.000Z"
+    },
+    {
+     "t": "코스피 장중 5400 반납…'오픈AI 매출부진'에 하락 전환",
+     "src": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9sN1lKN1g3TVpKcXFyLVZLdlc4UmFDNHl0UUpXb08yU1RwWTJBVmdDUERZbmtJUzhpWldyaHh0MXZuWU1qaDhPMHllcGFlYjE3WTNnTzRHZ1E3a0kwbHZjTnA0cW9hVS0w0gFuQVVfeXFMUFVidm5mbm8wUFBpZ0hlZEhhc3dKc1FMSmdKbHNTWHRyMHFMVDJsVnZYZXZIbDBNRVpTMm1fcEhrNGQ3VU5BOTFpWEtTd21NN25OTVRIUURWbWdQYWVtcWlQb2ZsYVUxU0N6R0F4TWc?oc=5",
+     "d": "2026-12-04T03:50:20.000Z"
     }
    ],
    "news": [
     {
-     "t": "내후년 총선, 벌써 준비하나…한마음된 여야 '예산 나눠먹기'",
-     "src": "한국경제",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lTWFXZ1hyNWlMM1NudGRTZ2ZJQl9JQld3VUw1c3NySl95YTRvTUp2czB2NEJOZV83TGp4YVlJSWpyT1hKeEtNc1RFdFotZ0FVZzNLbFlFSHlmZw?oc=5",
-     "d": "2026-12-03T08:39:20.000Z"
+     "t": "전국 법원장들 오늘 한자리에…‘조희대 탄핵 반대’ 목소리 내나",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXamFuMnEtOHF5SWtUenZ2YXhMMlRzclJGUGY1b19FbHdTT0gwWXVSVzhPMk1LYm1HblZTQlJXZmZOUVBlVllYR2ZUd2tHdUlhVC1tNW92SGxXNGNrdUl5QzduakxrTmJzNk4zS2UyWXVodw?oc=5",
+     "d": "2026-12-04T01:03:00.000Z"
     },
     {
-     "t": "[12·3 내란 2년]내란 핵심 인물 확정 판결 ‘0’…지난한 ‘단죄’의 시간, 사법 불신만 키웠다",
-     "src": "경향신문",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JQjJNWVFCeURKV2tnMExlUExjYktlcURMSEUxaVc1dkE3OXlHUW9wVkhnblJoWTFWZFRvellDT1NkUk9sNkdVanRCV1dJV0VCX3R3RVp3VHdUd9IBX0FVX3lxTE1aa1RJYXFNZkszUVk5b1FEWDVMdmFsUDZsUkN0VTlPamxVUlpRT0FsVFdKeVU5LXZJcHBZOTdZYmliRENQVDBBLWlqcG1mVV9HLW5CTnBUS0ZYV3JhZ2p3?oc=5",
-     "d": "2026-12-03T12:36:00.000Z"
-    },
-    {
-     "t": "미래기금 합의 하루만에… 與 “국민배당 활용 검토”",
-     "src": "동아일보",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TYzA5MG1WUlZ5djJrT2hLZ0YzLVB0WlA1UUxPVTJCQVdsUG9lSFg5c0Vxbmh4U3VadnFHbVg5QVotNWhfUGQ2Y1pGUFVZSE1YY1phcjhVekdjQnAxLTI5RVRKa2RsNXFFbkxTWHZFTFR1ejE1VGE00gFmQVVfeXFMUGFqRzNNVnpBbGU2emhlek11aDN0VkZ1cTc0T1dFNHJia1FnU21yUWdadmtMcS1XQjNnbGRTMVc1ZElyNVJNTVVPdTQ5Szl1bzJ6aGVRamJVVlB6eF9XeXdfbEozUmFn?oc=5",
-     "d": "2026-12-03T19:30:00.000Z"
-    },
-    {
-     "t": "中 톈진 찾은 김정은… 요구르트 맛 본 까닭은",
-     "src": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYjdPLVBJNzRob20wekM1aWtxR3ZnTmFCY19tZS1sRTdnQlh2dWY4UTlNTmFtdDFQYjVnYkRCZXJLeThlVzI3dUdBbmNnM1czYXFVVWgtMnFEVjFSaG5IWWotMUhrMUlldEZfb1NCbEVHQ1ZpcEtXY01LZFF5cUZjV3hZa2d1T0tNWmc?oc=5",
-     "d": "2026-12-03T08:43:28.000Z"
-    },
-    {
-     "t": "尹 ‘평양 무인기 투입’ 오늘 2심 선고…1심 징역 30년",
-     "src": "KBS 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ldzNIZVBaQnk5ZGpWSnhOSnRSV09YbGZ2NnlwcDJXeVl3LXpZcWFBTEI0MWJhenVqTWRReENkTnNNcVZ3SDVWemV3d0VPN19VQmNzUmdBMGt1bEU?oc=5",
-     "d": "2026-12-03T16:00:00.000Z"
-    },
-    {
-     "t": "브런슨 \"중·러 한반도 분쟁 개입시 어떻게 차단할지 논의 중\"",
+     "t": "보수 야권 \"허언증 학력 세탁‥의원직 상실 사유\" 한준호 맹폭",
      "src": "MBC 뉴스",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JQWxyR25PTVNmd09lOWNoLTltR0ZwWDF3RnlrdmhHaGlKaWZPOElzZ0RrTDJEMkVyWmUzWHBJeWRzeDJlZEl0VnAzZnBieVZzVkRsMWxFc3VWYWZ6Q192R3BxaEpDczFtTk5qVzg1VW5SME1x?oc=5",
-     "d": "2026-12-03T21:00:48.000Z"
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5aW1IbHlKeE5pclhfMUI1ZE12MzAzdnJRTVVpcTFWRk1hUFNFYmJsQi1zcGdXQU9tNzVQU2FwSzhFS3UxMVY0dEZYQndONDNwejJMSXNXLTNqaGJ0Yi1ZZ25BQVZmMGNnbmxJaXBOMFJkR05XN1hoM9IBeEFVX3lxTE5Qbk8zdFprbjR2b0hpYUx2OEQ3N3pwN3pid2FQem1MWXRzdm9sVDc4M1c5MDRKczg1LW9EekZBQkRWbXRqSHhjZlZmaVI4WjkxUHMycEo2dTIzWEFBOVEyem1GUkVuSjZ1T1c1LWthRzB0ZkNuelVvbw?oc=5",
+     "d": "2026-12-04T02:44:47.000Z"
+    },
+    {
+     "t": "국민주권의 날 ‘찬성’ 윤석열의 황당 이유…“계엄이 국민주권 위한 선언”",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWOUJHZl9uMVl0akFsS1BfdFVLX1JhYUVwcDdkTzJNX2tWTVRUaDBRdXoyRC1DclZyUGI1TjlxSDVIcmJtZGpSZEtSYXdHUWlPa2VaTUVxcnN6ay14ZWgwR01EM2wwTTZUa3pUS3Y1WF9LdGd0?oc=5",
+     "d": "2026-12-04T02:11:00.000Z"
+    },
+    {
+     "t": "정점식 “조희대 탄핵 기각시…민주당 전원 사퇴 및 정당 자진해산하라”",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OX0NzUnBXVlhKOGhCUVRTd3lfMVlndkJ4UklILWFoYlYxQUhTd3RqWHRlS28wLW0yWDNfazdkcmxaZDAtR29ZQ05tamIwYWczWWpkSGFXOUhFQdIBX0FVX3lxTE5Kd3JMWXRNa2VLUDl1VE9fckR3Q1JuaGpkUzRZUWhVc29Pa3hueXJBUUJSeTVONXZrbmY1bzNFOWJDM1Jwak1tSXIwOHE4d2poTm1lbnFsWmNUZ1VQVUMw?oc=5",
+     "d": "2026-12-04T02:18:00.000Z"
+    },
+    {
+     "t": "퇴임 앞둔 윤호중 \"유시민은 진보적 지성의 몰락\"",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUFdpOThJelVwZlZGV3c0R3UzejI5MkFocnNXTEx4ZFlhbmJuaXkybE1ubl9GZ0YyZ2xKckRZd1NzZVdGanVtSHFVUGhlWExJcnVvSjFhaTZrczZkQ0pyMmJ6RmxBWGlmSTlObXBDcS1JSjZ4TWhBU0tOdGlEejJ1Ml9ob05XTVJwa19SbnB1Vlg?oc=5",
+     "d": "2026-12-04T00:01:00.000Z"
+    },
+    {
+     "t": "제1회 국민주권의 날 기념식 - 사진 | 멀티미디어",
+     "src": "대한민국 정책브리핑",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZYW5OQWNiaGE5UFY3c2tqSXlSZGF3Rmg3ZmJ4SnR0WC1HcnVsVFBvc1dKZUdodzJSdm12a0VGekhVTG4xZnJ2a01PUkx2VjV6Z3FueVZhQnUyT0JpMXo2R0RTUWZPYXlMamFyYmxIX3QxLUt2ejVNNjFR?oc=5",
+     "d": "2026-12-03T23:53:08.000Z"
     }
    ]
   }
  },
  "economy": [
   {
-   "t": "젠슨 황, 불법행위 거듭 부인‥\"엔비디아 지정학적 위치 몰랐다\"",
-   "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBDeWJIQ0VDbmozV3ZlaEpRS0hGdmxQQmtLSnlnbGdjeW5OOWtwYUJOc2d3VzhDWVJPWU1tZm9VemtmV2piVFgxUWFTbGJ1M3NrWkUydS0tbUowUWp5MGJ1VF9xZVRFZmp4YjVMOXlhQ0prVEdZ0gF0QVVfeXFMTlBjZ0lLS1dGNHB0eDR1WEljdFhwVUFrRUs3LThPODdMTks5M0RVenNJbWFaSHM4YUJtSE9INjF4RnRWM3YtMGdFNldBMTh6NmRLMTJnM1RKZHZFTXZVTEtoUHVpMW5yYWNSUHNtTDJucUs0U1M?oc=5",
-   "d": "2026-12-03T14:58:56.000Z"
+   "t": "젠슨 황, 엔비디아칩 중국 밀반입 첫 인정…앨리스 황 ‘구명’ 시도까지",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jYVBaV1ZUQTFHRnkwb3J6aDBTOC1KZFNGYjQ0UjY5MlZaTm5LcXRVVHl3bTZ2clEwT2ZTSEVDVjd2TkNYYmZoaEtmdE04cXJDNDQ3NFBsMzdvSWV4bjVpRHFUOFRkVnFCR3k3UTIzQQ?oc=5",
+   "d": "2026-12-04T01:02:00.000Z"
   },
   {
-   "t": "비트코인, 빅테크 성명에 11%대 급락…5만2천달러대로 '뚝'",
-   "src": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xNmIyTUwzV1pfMXVYYmwySHRURGJ2Xy1nS2o3NklwR0Q1ZkZ6QmhPcmxvcXpJUURWUm9ubTNucl9VN2xuU0R6ODVtaDJOcDU2dFM5MjFxN3dxTUXSAWBBVV95cUxOR2NpV2FXdHh0TG5MVG1nXzZIM29zMzN5dzFodHBnT1JneHRWOUVHajdoSmNzcDBKQ3NwNG1vak9XUGNrREUwOFJITllRV2hLRUpkTUlPNU9DVVgzQl82UW0?oc=5",
-   "d": "2026-12-03T11:45:20.000Z"
-  },
-  {
-   "t": "추락하던 코스피의 대반전…증권가가 주목한 '운명의 숫자' [분석+]",
-   "src": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qWktqVTUtMnZDQUlCLVRWTXQyRmlINUVRYm9qNDhobVo5LWVpUjI5UnlSM1dBVVhpZDR0MnZlYUQ1V2tHZFRmQkZjWXdqdGRHZEJDUnJjTjFPdw?oc=5",
-   "d": "2026-12-03T11:00:01.000Z"
-  },
-  {
-   "t": "강남 이어 ‘한강벨트’까지…서울 아파트 값 ‘하락 전환’",
-   "src": "JTBC",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBTNzlrenpiS1k5dy1yTnZOUk9qVUx0N1FERGVucHFjTUN3a3cydjdqNERYd0w0SVVNYU1RRXI4OF9jN1dWX2Z4WF8yUFhmQUtFQW0tRg?oc=5",
-   "d": "2026-12-03T11:20:00.000Z"
-  },
-  {
-   "t": "한 총리 “2030년 국내 전기차 생산 2백만 대 목표…선도국 수준 자율주행차 상용화 2028년까지”",
+   "t": "이 대통령 “수출 1조 달러 넘어 세계 수출 4강 눈앞…실용적 국익외교 이어갈 것”",
    "src": "KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kU29MNXZhOGdyZmgybjJlVjRZZDA5b0pRdDg4ajQ0Ymk5QTBVTHJ2N2l6cE5xYmotaklEal81cnFOc3FQV2xxWTZER2RCSjlhdV81bFhlM3JkdHc?oc=5",
-   "d": "2026-12-03T07:34:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90ZDNPT1BuMTBsam55TXZmcWNQTDZrZ2UyTkh1Q20zcmNqc0hvWkZFZXJxY0YtQVdBM0lZTFdVWGFmRFNHNk91X3ZfNlR5YXF4Qy1fN1NrTVExTzg?oc=5",
+   "d": "2026-12-04T01:46:00.000Z"
   },
   {
-   "t": "S&P \"韓 명목 GDP 성장률 21% 육박할 수도\"…반도체 호황에 재정 확대",
-   "src": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FNEYyMTNpVUR3ak1NbDlfOFVzSU4xSDhrMHJpRDFNUHYweTVSWVJINVlTV2hwWm9FSFBKR3J6VzA1ZDRQdC1XT0NZVExyU1A1LVRJWUF2bmpKVU50bWpKbVJreDhfR2QxTUkzTzlxbTc?oc=5",
-   "d": "2026-12-03T08:36:02.000Z"
+   "t": "비만치료제 국내 재판매 불법 게시물 92건 적발",
+   "src": "KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnRFZ0Yi14ZGNVVUpsbzNIZGdlWjktRDlZaTBENmxhYnBWQTlDS2V4NGlpUkw4ZXJfaUFvclZhaFBkNEhrNzM0VEM4aXh4SDR6Zm43Z2dsQmxoRWc?oc=5",
+   "d": "2026-12-04T00:10:00.000Z"
+  },
+  {
+   "t": "[속보] 코스피, 상승분 반납하고 2% 하락 전환...코스닥은 3% 넘게 급락",
+   "src": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcVpTNFVHdFJzSkJnRVVuTnM3TEc1ZVpqX3JaamMtUHp1SlZJUkZRcU1DLTAzUTBla183RmhZaXZIbzNqWUg2NFRBSnV2V01YSXk1WXVYLTI5QlEzNlRBV05veTRyMEc0VUdIWGRVdjdVX3ZJZzdhbFFxd3IxTmVHbg?oc=5",
+   "d": "2026-12-04T00:02:00.000Z"
+  },
+  {
+   "t": "AI 보안 경고에 엇갈린 뉴욕증시… 비트코인 2년 만에 최저",
+   "src": "네이버페이 머니스토리",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXbjJ5YXpvdG9HcXMwUGItWEpNdXVxYkNBNUdEcDR4d0c2UlY1dGhTRkVKMklYT18xR19wR2ZLMTk4S21OV2lpdC1VVmwtZjROZTBsMHg5U2c?oc=5",
+   "d": "2026-12-04T00:07:51.000Z"
+  },
+  {
+   "t": "상·하위 20% 자산 불평등 역대 최고...소득 격차도 4년 만에 가장 커",
+   "src": "YTN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xcEVjQ1poOU11NnJlTlYtbVQzdmxmUmw2UXViMUlaZF90WHRMSGM2WXdJMkFvQWxGMFJwU1kxd0tuTExnOXB0ME90UjN6bW91bVMyaDBsNmcxdFowb3c?oc=5",
+   "d": "2026-12-03T14:13:00.000Z"
   }
  ],
  "news": [
   {
-   "t": "내후년 총선, 벌써 준비하나…한마음된 여야 '예산 나눠먹기'",
-   "src": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lTWFXZ1hyNWlMM1NudGRTZ2ZJQl9JQld3VUw1c3NySl95YTRvTUp2czB2NEJOZV83TGp4YVlJSWpyT1hKeEtNc1RFdFotZ0FVZzNLbFlFSHlmZw?oc=5",
-   "d": "2026-12-03T08:39:20.000Z"
+   "t": "전국 법원장들 오늘 한자리에…‘조희대 탄핵 반대’ 목소리 내나",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXamFuMnEtOHF5SWtUenZ2YXhMMlRzclJGUGY1b19FbHdTT0gwWXVSVzhPMk1LYm1HblZTQlJXZmZOUVBlVllYR2ZUd2tHdUlhVC1tNW92SGxXNGNrdUl5QzduakxrTmJzNk4zS2UyWXVodw?oc=5",
+   "d": "2026-12-04T01:03:00.000Z"
   },
   {
-   "t": "[12·3 내란 2년]내란 핵심 인물 확정 판결 ‘0’…지난한 ‘단죄’의 시간, 사법 불신만 키웠다",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JQjJNWVFCeURKV2tnMExlUExjYktlcURMSEUxaVc1dkE3OXlHUW9wVkhnblJoWTFWZFRvellDT1NkUk9sNkdVanRCV1dJV0VCX3R3RVp3VHdUd9IBX0FVX3lxTE1aa1RJYXFNZkszUVk5b1FEWDVMdmFsUDZsUkN0VTlPamxVUlpRT0FsVFdKeVU5LXZJcHBZOTdZYmliRENQVDBBLWlqcG1mVV9HLW5CTnBUS0ZYV3JhZ2p3?oc=5",
-   "d": "2026-12-03T12:36:00.000Z"
-  },
-  {
-   "t": "미래기금 합의 하루만에… 與 “국민배당 활용 검토”",
-   "src": "동아일보",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TYzA5MG1WUlZ5djJrT2hLZ0YzLVB0WlA1UUxPVTJCQVdsUG9lSFg5c0Vxbmh4U3VadnFHbVg5QVotNWhfUGQ2Y1pGUFVZSE1YY1phcjhVekdjQnAxLTI5RVRKa2RsNXFFbkxTWHZFTFR1ejE1VGE00gFmQVVfeXFMUGFqRzNNVnpBbGU2emhlek11aDN0VkZ1cTc0T1dFNHJia1FnU21yUWdadmtMcS1XQjNnbGRTMVc1ZElyNVJNTVVPdTQ5Szl1bzJ6aGVRamJVVlB6eF9XeXdfbEozUmFn?oc=5",
-   "d": "2026-12-03T19:30:00.000Z"
-  },
-  {
-   "t": "中 톈진 찾은 김정은… 요구르트 맛 본 까닭은",
-   "src": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYjdPLVBJNzRob20wekM1aWtxR3ZnTmFCY19tZS1sRTdnQlh2dWY4UTlNTmFtdDFQYjVnYkRCZXJLeThlVzI3dUdBbmNnM1czYXFVVWgtMnFEVjFSaG5IWWotMUhrMUlldEZfb1NCbEVHQ1ZpcEtXY01LZFF5cUZjV3hZa2d1T0tNWmc?oc=5",
-   "d": "2026-12-03T08:43:28.000Z"
-  },
-  {
-   "t": "尹 ‘평양 무인기 투입’ 오늘 2심 선고…1심 징역 30년",
-   "src": "KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ldzNIZVBaQnk5ZGpWSnhOSnRSV09YbGZ2NnlwcDJXeVl3LXpZcWFBTEI0MWJhenVqTWRReENkTnNNcVZ3SDVWemV3d0VPN19VQmNzUmdBMGt1bEU?oc=5",
-   "d": "2026-12-03T16:00:00.000Z"
-  },
-  {
-   "t": "브런슨 \"중·러 한반도 분쟁 개입시 어떻게 차단할지 논의 중\"",
+   "t": "보수 야권 \"허언증 학력 세탁‥의원직 상실 사유\" 한준호 맹폭",
    "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1JQWxyR25PTVNmd09lOWNoLTltR0ZwWDF3RnlrdmhHaGlKaWZPOElzZ0RrTDJEMkVyWmUzWHBJeWRzeDJlZEl0VnAzZnBieVZzVkRsMWxFc3VWYWZ6Q192R3BxaEpDczFtTk5qVzg1VW5SME1x?oc=5",
-   "d": "2026-12-03T21:00:48.000Z"
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB5aW1IbHlKeE5pclhfMUI1ZE12MzAzdnJRTVVpcTFWRk1hUFNFYmJsQi1zcGdXQU9tNzVQU2FwSzhFS3UxMVY0dEZYQndONDNwejJMSXNXLTNqaGJ0Yi1ZZ25BQVZmMGNnbmxJaXBOMFJkR05XN1hoM9IBeEFVX3lxTE5Qbk8zdFprbjR2b0hpYUx2OEQ3N3pwN3pid2FQem1MWXRzdm9sVDc4M1c5MDRKczg1LW9EekZBQkRWbXRqSHhjZlZmaVI4WjkxUHMycEo2dTIzWEFBOVEyem1GUkVuSjZ1T1c1LWthRzB0ZkNuelVvbw?oc=5",
+   "d": "2026-12-04T02:44:47.000Z"
+  },
+  {
+   "t": "국민주권의 날 ‘찬성’ 윤석열의 황당 이유…“계엄이 국민주권 위한 선언”",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWOUJHZl9uMVl0akFsS1BfdFVLX1JhYUVwcDdkTzJNX2tWTVRUaDBRdXoyRC1DclZyUGI1TjlxSDVIcmJtZGpSZEtSYXdHUWlPa2VaTUVxcnN6ay14ZWgwR01EM2wwTTZUa3pUS3Y1WF9LdGd0?oc=5",
+   "d": "2026-12-04T02:11:00.000Z"
+  },
+  {
+   "t": "정점식 “조희대 탄핵 기각시…민주당 전원 사퇴 및 정당 자진해산하라”",
+   "src": "경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OX0NzUnBXVlhKOGhCUVRTd3lfMVlndkJ4UklILWFoYlYxQUhTd3RqWHRlS28wLW0yWDNfazdkcmxaZDAtR29ZQ05tamIwYWczWWpkSGFXOUhFQdIBX0FVX3lxTE5Kd3JMWXRNa2VLUDl1VE9fckR3Q1JuaGpkUzRZUWhVc29Pa3hueXJBUUJSeTVONXZrbmY1bzNFOWJDM1Jwak1tSXIwOHE4d2poTm1lbnFsWmNUZ1VQVUMw?oc=5",
+   "d": "2026-12-04T02:18:00.000Z"
+  },
+  {
+   "t": "퇴임 앞둔 윤호중 \"유시민은 진보적 지성의 몰락\"",
+   "src": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUFdpOThJelVwZlZGV3c0R3UzejI5MkFocnNXTEx4ZFlhbmJuaXkybE1ubl9GZ0YyZ2xKckRZd1NzZVdGanVtSHFVUGhlWExJcnVvSjFhaTZrczZkQ0pyMmJ6RmxBWGlmSTlObXBDcS1JSjZ4TWhBU0tOdGlEejJ1Ml9ob05XTVJwa19SbnB1Vlg?oc=5",
+   "d": "2026-12-04T00:01:00.000Z"
+  },
+  {
+   "t": "제1회 국민주권의 날 기념식 - 사진 | 멀티미디어",
+   "src": "대한민국 정책브리핑",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZYW5OQWNiaGE5UFY3c2tqSXlSZGF3Rmg3ZmJ4SnR0WC1HcnVsVFBvc1dKZUdodzJSdm12a0VGekhVTG4xZnJ2a01PUkx2VjV6Z3FueVZhQnUyT0JpMXo2R0RTUWZPYXlMamFyYmxIX3QxLUt2ejVNNjFR?oc=5",
+   "d": "2026-12-03T23:53:08.000Z"
   }
  ],
  "week": [
-  {
-   "date": "2026-11-27",
-   "items": [
-    {
-     "t": "성장률 전망치 올랐지만…가계 실질소득은 뒷걸음",
-     "src": "JTBC",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BSW16X3FNTmlGTjhjQzYtcl91VFE4Uk8wRWVNU190M3cxVTNZaVd3a3BnakRNc0dHTnpIU1l6QU01LUNqU1dkU3Z4QnVtTjBLZ1d2OQ?oc=5",
-     "d": "2026-11-26T22:44:00.000Z"
-    },
-    {
-     "t": "코스닥 급등 ‘매수 사이드카’…반도체 ‘주춤’, 로봇·바이오 ‘껑충’",
-     "src": "한겨레",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41QWI5R29NM0FVZmJDOElsWXdZVUIyd1k5bU40cXRnQlNLSmVtMHB3Ti1LYXRxZTVFUkFZSnBpaXlHYnNuNlJFLWJDemRabUQxMXVsX18yNDRiUy1MWTdweWNjZjh2dzQ?oc=5",
-     "d": "2026-11-27T02:08:00.000Z"
-    },
-    {
-     "t": "엔비디아칩 대량구매 실리콘밸리 업체 2곳…알고 보니 中 소유",
-     "src": "연합뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52VjQwMjl1Uk02cHBFczItU0hpWXhMdFM0dXZ2cVo1NDUwUmNUZnh2dVNIcllXb25sZzBJOFg2bkozLW5qdzZYRHZEQ1dTOUpOR2RGVXlhZkRkaEHSAWBBVV95cUxPVW94N1RQbUJCQ0o0QkRDNWdVazhIUkRlWUhvZlR2bVdqblI5Q0l2Z09yRGppOU84dVUxR1loR1QxR05saktDSVptWEFUbXV4MVRnR0ZmbVJpcDNEMy14c0o?oc=5",
-     "d": "2026-11-26T21:23:33.000Z"
-    }
-   ]
-  },
   {
    "date": "2026-11-28",
    "items": [
@@ -473,6 +333,29 @@
      "src": "한국경제",
      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qWktqVTUtMnZDQUlCLVRWTXQyRmlINUVRYm9qNDhobVo5LWVpUjI5UnlSM1dBVVhpZDR0MnZlYUQ1V2tHZFRmQkZjWXdqdGRHZEJDUnJjTjFPdw?oc=5",
      "d": "2026-12-03T11:00:01.000Z"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "items": [
+    {
+     "t": "젠슨 황, 엔비디아칩 중국 밀반입 첫 인정…앨리스 황 ‘구명’ 시도까지",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jYVBaV1ZUQTFHRnkwb3J6aDBTOC1KZFNGYjQ0UjY5MlZaTm5LcXRVVHl3bTZ2clEwT2ZTSEVDVjd2TkNYYmZoaEtmdE04cXJDNDQ3NFBsMzdvSWV4bjVpRHFUOFRkVnFCR3k3UTIzQQ?oc=5",
+     "d": "2026-12-04T01:02:00.000Z"
+    },
+    {
+     "t": "이 대통령 “수출 1조 달러 넘어 세계 수출 4강 눈앞…실용적 국익외교 이어갈 것”",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90ZDNPT1BuMTBsam55TXZmcWNQTDZrZ2UyTkh1Q20zcmNqc0hvWkZFZXJxY0YtQVdBM0lZTFdVWGFmRFNHNk91X3ZfNlR5YXF4Qy1fN1NrTVExTzg?oc=5",
+     "d": "2026-12-04T01:46:00.000Z"
+    },
+    {
+     "t": "비만치료제 국내 재판매 불법 게시물 92건 적발",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnRFZ0Yi14ZGNVVUpsbzNIZGdlWjktRDlZaTBENmxhYnBWQTlDS2V4NGlpUkw4ZXJfaUFvclZhaFBkNEhrNzM0VEM4aXh4SDR6Zm43Z2dsQmxoRWc?oc=5",
+     "d": "2026-12-04T00:10:00.000Z"
     }
    ]
   }
