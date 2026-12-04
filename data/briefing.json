@@ -1,7 +1,7 @@
 {
  "date": "2026-12-04",
- "slot": "morning",
- "updatedAt": "2026-12-04T10:59:22.019Z",
+ "slot": "night",
+ "updatedAt": "2026-12-04T17:52:36.827Z",
  "slots": {
   "afternoon": {
    "at": "2026-12-04T04:03:25.342Z",
@@ -236,82 +236,199 @@
      "d": "2026-12-04T04:39:00.000Z"
     }
    ]
+  },
+  "night": {
+   "at": "2026-12-04T17:52:36.827Z",
+   "economy": [
+    {
+     "t": "코인베이스 CEO, 양자컴퓨터 위협에 \"코드 레드\" 위기감 고조",
+     "src": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSb2h1eE9pMkNqUkxWZk43QVM4Vi00Y21rWlk0cEpsRVl1dUF5dkY5QkZ4bTg5ZVY3bE9tV2FyQXJ5SWExVmRrMU1YUWVGY1Z0VUNncXltVE5wc1loNGNBQjFwZ0JYZzdl0gFuQVVfeXFMTndGbmxmeDk2ek5MTHZodzJvNVZDY09qUTcyc0Z3X0FsRWFTektmY2pCZHRlc3hBS1lkTmJTd3B3b2tiblNQZVJjZTdJM29sSnZQakVSZGdJWDlKUUpvRHJSY3Y2dTZQbGxyT2dJaFE?oc=5",
+     "d": "2026-12-04T07:02:15.000Z"
+    },
+    {
+     "t": "\"SK하이닉스, 미 뉴욕주 60조 원 규모 낸드 공장 계획 철회\"",
+     "src": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sUVpPVmZCM2lhZS1OTFB3SlZpWUQ0T3RvbUxuekNPNUIwNkdhbHdycjJiR2tpRG5DQ2pxQnY0YW1qZF9XdHVuOWVqdGVFTTc0eG0zamZYU015UVNPOXJHMFhBaGFfY1BCYUVnSEVtT2RNYk5w0gF0QVVfeXFMUEktZFgwTm5XT2JiMElBV0pmb3RwRmYtZjc0MFJlOEllM1BMOW83VXpmbjhrLVhqMDVzcTh6alltYi1NYWRjSjhEOVBSTWt0ZU84VjI1cURRek1LUGttMU1PX2xVb1lsYTdRcTEzb0dJYWEtVlg?oc=5",
+     "d": "2026-12-04T17:12:18.000Z"
+    },
+    {
+     "t": "트럼프도 젠슨 황 지지 철회?...정보위도 청문회 예고",
+     "src": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85NXZmVGE4ME9QNzQ1bzd6OHhVZU5xVGxSdE9VbFFtTU5heG9FdTdCYVU1aXA3S0lUcnVDRmh4Qk1SNDBaX3I3eDFwcHRDdXhkNlJSTW9kNFpiR2FKaFE?oc=5",
+     "d": "2026-12-04T04:31:00.000Z"
+    },
+    {
+     "t": "미 국채가, 11월 고용 '쇼크'·AI 불안에 강세",
+     "src": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93RkUwYnpRYnNzUjJ5aHlaQkxpT0pqQ3VCWkRiRkJDMFlkeC1CX3BhSVA3Um5kWlZndGowcUdNNWlXb0ZjTU14M0ZxdUJOdF92YUpGYjhPRzJrVGhmUmk5S2dwZkNFckRXcEZ2WGo5SVDSAXRBVV95cUxQNjhFSGtwemM2azJIOE5oMjFtampodXZUeHl0UG40bXVaME1NaW9vYjZyOUdlWFBET1JNczFFOW45d3RkY2hjN1JQTlJJVUdjenpzR1lNZG41bFFCYTBGMHJsMm10cXFfUFpGbTFnY2lmcDd4Sg?oc=5",
+     "d": "2026-12-04T16:22:31.000Z"
+    },
+    {
+     "t": "산업부, 무역의 날 맞아 수출 1조弗 주역 628명 포상",
+     "src": "한국무역협회-KITA.NET",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUzNEaHB0LVJLekI0Sk1XTVV1WTlSVktfSEFmbUh3eHF3aXhSc1FuN3FOeHprRS1yVDhKbklMWFRFdk1kSTQ5a2g4Zkt4NVFla1dvMmVvcDR4TU1KX1Q4YzItRDZlZDhhLXBBOUVJMXVtSnFCMk9BWVBsaGJaMV9USkFFYlc2TUdFV3AwR3FJSUtOUnd1ZHRsS21yc2lXdVZvbDN3c1VURTg5MkdwakV3NHl4NlQwN3BXQnJHT1U4TG5hZHZMNFRleWVBMFpoT1VCUmM5a3lR?oc=5",
+     "d": "2026-12-04T05:11:41.000Z"
+    },
+    {
+     "t": "[르포] 신작 게임에 13시간 밤샘 대기… 서브컬처 축제 ‘AGF 2026′ 가보니",
+     "src": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYmtPMnVvOVR1S040REs4akl3YXp0Zm44eTdXaFQxYVZnZnJyak5PWVVjNFo3Q3ZBbjhKdXRIVFBTRDhrY3NBU09zMHdaUy1Ec2R5UTNfaHE5bFJNYUdkTElvTWZ2WGxteURoMzl4NXp1UVU4SmphTzk1OE54NWs1SldB0gGWAUFVX3lxTE5ac21TejdKaEZSb1hqY2lRZkNHZGhyd3RJWkh5NHJDOUUtQVpaRHpLZG56RDYxMnNFb1pRQThja0lOWE1uQ1cycWxGWDF3LWRtbGJ0LWJrV29Pa0U5ajZWZ2M5Um5xTk1lOEtUalFWTWM1Nk1tbURyaTBweFNZN241VFpMVXhqc2w4Z3hDWXFpNzFDN1VhZw?oc=5",
+     "d": "2026-12-04T08:04:00.000Z"
+    }
+   ],
+   "stock": [
+    {
+     "t": "美 매체 \"엔비디아, 분기보고서 제출 연기 전망\"…주가 7% 급락(상보)",
+     "src": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTaC1ETUE0Y01lQ3ZkdHNHeXBWZkRydzBxbTE2dHVtRVI2WkYtU1R5d1VoTjd5OXBrRENEaXlmVW9vU2RvNGg2ek5qZ3lPbXpEdWZSREVEeE1kLWFZam9WcDJUZU1YQTd0YkN6OWtwNmU?oc=5",
+     "d": "2026-12-04T14:20:19.000Z"
+    },
+    {
+     "t": "코스피보다 더 뜨겁다는 인도 증시…AI 없는 국가라서?",
+     "src": "더구루",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5VQzBQQm1sYThrMkNyZDRTUVUyMDZvbFhBLTROckRrNVBtSGs4MmhrS3dmY3VrMTE0WXItM0tmMWE0cXJlLWFhQTNudGhQb1RqN3JTSTJvRGstRXhzYXJZS3NLTQ?oc=5",
+     "d": "2026-12-04T15:00:18.000Z"
+    },
+    {
+     "t": "‘오픈AI 충격’ 韓증시 덮쳤다… 코스피-코스닥 매도 사이드카",
+     "src": "동아일보",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DaDFlc2NERk1DTzNLWERNS3hLVF9xeVZYcGtWbThOcTF4MzZhVGNwYkFZbHg1X2pHTkxJcFVVOHQzQVVFQ2EzVTlPaWUtdmtmQ0RPdkxiWFBaQXF0eThqZ0szdEljWno1Z0NNTUgybEhVWmk2QkHSAWZBVV95cUxOYmZDak5aeEJKXzRQTTVvM2JIa190R2VkSkx1dTBrakMxRmRqSXBPRzFWaFhqRWxBTzlKcXFhWkpKWVdRSk12aGNaQ3VHaHpOQnF4SGd3bFJrTGtLNzc2d01nVWpfV1E?oc=5",
+     "d": "2026-12-04T16:40:00.000Z"
+    },
+    {
+     "t": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카",
+     "src": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MMW1sWjNEeUNRZzZmb2FPZmtFOXZmMjdxSFpndzlpbnlLNnV0bk9ic19scmxIb3lyUy1WTWhhRVlLS3NTTEpuQ2pSNDVtM2ZfMEVUbDNPRm9tcHNpbTB1WHdteEt2NjJ60gFuQVVfeXFMUEZ5OF9FcG1TVUFwN3c0SnNCeklLeV81bzkyM2VQOVc3d0hsbW1uel9VNkp1Q21WMDlBaEItamJLR3VCbHBDcjVEbjBsRnJsd1lGbF9oNU5fWGNkRVl5QTNQMUdDQ2xuMEU1cUJjbWc?oc=5",
+     "d": "2026-12-04T05:28:22.000Z"
+    },
+    {
+     "t": "뉴욕증시, 오픈AI 매출 우려·비농업 고용 소화하며 혼조 출발",
+     "src": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93RzlEOVd3MkdZbmFkS1dVV3FaaGV0QVVhcER4SVlxQnRldE1lTDkyS3hsb005MllyeTlHd2hHT2U5Y0ltNFFxMHpKWjlEdEFSeWc?oc=5",
+     "d": "2026-12-04T14:58:35.000Z"
+    },
+    {
+     "t": "장중 3% 올랐다가 ‘오픈AI 쇼크’에 5% 급락 마감한 ‘롤러코스피’",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcVpTNFVHdFJzSkJnRVVuTnM3TEc1ZVpqX3JaamMtUHp1SlZJUkZRcU1DLTAzUTBla183RmhZaXZIbzNqWUg2NFRBSnV2V01YSXk1WXVYLTI5QlEzNlRBV05veTRyMEc0VUdIWGRVdjdVX3ZJZzdhbFFxd3IxTmVHbg?oc=5",
+     "d": "2026-12-04T11:33:48.000Z"
+    }
+   ],
+   "news": [
+    {
+     "t": "전국 법원장 \"재판 독립 침해하는 부당한 탄핵에 반대\"",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxRjlqZ25iOVdpVlEzVHlWUXkyV0dZcDZPLTJSRkN5TUdIQ1RpVnhWYmhtbTZ6eW9ncFMyNXMxeWI4aURqY0J6UmdfRi0zYWIxRV9EZ29oZHVNQQ?oc=5",
+     "d": "2026-12-04T10:55:13.000Z"
+    },
+    {
+     "t": "정청래 “김민석 징계 청원, 기각·경고로 끝나면 납득할 당원 있겠나”",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ldjlzam9sS1pULVJWUWsta3FheXFnSmRpak1saTBfYk5IZHdFLWlhdUp4dXRWR0hpTzJGeTRFN2FZLXkydXdOQmpRSEYxWjZxanktTWxHSDZwVV93RU5mSU04ckZFZnRLSUE?oc=5",
+     "d": "2026-12-04T09:42:00.000Z"
+    },
+    {
+     "t": "윤석열 ‘평양 무인기’ 항소심 징역 23년…“북한 도발 유도하려 한 것”",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXZG9GZVFfaWpaT3RlM2wxaFFWZHNLREtxTTdtVEpDVk1JTkhKS0hScDN6b2xNSUF2Q0ZfUkhXX2RhZ1FsaHhGTFV1NjJEbGZXbHhrOTJ0NGtlT1p5cHYxNmw5bXM4OEJBVXAtY1ViT1VGUQ?oc=5",
+     "d": "2026-12-04T11:12:00.000Z"
+    },
+    {
+     "t": "野 “스펙냥이 한준호…IQ-멘사 거짓말 탐지기 도입해야”",
+     "src": "동아일보",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hVVZkTy1HcWlNQXpnRXRTZkNhVGpHMUowbDhiazJuWklhbHdXNDAzWTl6blBKdVQtU3VYU0wwX3F3bjNUOHc0RHhXUUNuQTZPTWhEY3pyTmhhcTlLZmtCcFo0ZThralZPeWx3bXdFbWJSMDRzZ3lB0gFmQVVfeXFMUGRfRzRGeVFrZjlRRzViMTQwUmN1YkxTRGZETFNqU2VqeUs1dGFacFFWcV9FeUVLOW5wT19ZdVhLUWROOFBzZVdKX19iTUs3NXlkeENxQzhlOUVTQ0pTYlRWdXN2Y21B?oc=5",
+     "d": "2026-12-04T08:36:00.000Z"
+    },
+    {
+     "t": "김정은 방중 수행단 탔나…고려항공 비정기 노선 ‘톈진-평양’ 운항 포착",
+     "src": "VOA 한국어 홈페이지",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NOEt5dmNQN3ZBMElZTHBvQzNpYThBY3pzYVFTZWc0dTgyNy13UzNsbVFhc3JJNlRxc2k1V0YxZ2w5eDBXSFhCVURSa0lmcmJi0gFTQVVfeXFMUGZGdEdocG03ajJKRVdhWmxOSG9zQ2N0WVM2NWZkZnVOS1VuRFdwZjZGQmNzcm40MFU1TVRTVWRfTm80Z3J0aWJfYlFBZ3hINUhIbE0?oc=5",
+     "d": "2026-12-04T16:16:54.000Z"
+    },
+    {
+     "t": "\"선생님이 늘 그리워요\" 세종 흉기 난동범, 2년간 49차례 스토킹",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUjJSZ3lFX2xwN1psMWZRQmNiWXlhVUduOUdubEo2NkY1OFJZVzVTaU8zU25LZV9QTUt5UVpiR3hnaHpWZWtHUElGUEJRdEZXb3ZlbkY0SzFodHBQenk1NUdJcVl6MzRFM3FrMEpZYVhRVUJuU2pGQmlxVlVEdVpQb2Zjay1tUQ?oc=5",
+     "d": "2026-12-04T13:08:36.000Z"
+    }
+   ]
   }
  },
  "economy": [
   {
-   "t": "‘오픈AI발 충격’에 코스피·코스닥 동시 매도 사이드카",
-   "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wN20xUkkzUzYtc0xOMjhWbERjNGFFS0t6MXNWYlVmS0lUOXFOdHBEaFZGUzUtS2dncjVjU09NajRGS1UycEZzLVhDMVZ6a3NFajM5VHdmZ2JXQTNaRU13M1RsRHVGVVU?oc=5",
-   "d": "2026-12-04T06:11:00.000Z"
-  },
-  {
-   "t": "백악관 아니라는데…\"비트코인 다 털린다고?\" 가상자산주 '패닉셀'",
+   "t": "코인베이스 CEO, 양자컴퓨터 위협에 \"코드 레드\" 위기감 고조",
    "src": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qVW9sM0VhRW1oRnRvZ1BlQlZpX3NiNjRfcVhUWlJBak01Y01uOEU5Q3NDWWlIc1liWGdGNjRQLTVhU05qaFNTSGxLSndFM1JUbUxqZXdCaE1CalBqMXMxMUFsYUhDTzRZ0gFuQVVfeXFMTm94OHduSHdzVUIzNk41T092YVNPUlpkQkJfRFVMVC1wQkxwZ21KOV9WS0Y1TEwxVXl3SVNSZEM3aWVBSXpzQ05mWjJaY1BvUG5iVklReHVzRUMtbUs0V1ZVX1RaQ3BMbW9DVEEtN0E?oc=5",
-   "d": "2026-12-04T05:52:26.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSb2h1eE9pMkNqUkxWZk43QVM4Vi00Y21rWlk0cEpsRVl1dUF5dkY5QkZ4bTg5ZVY3bE9tV2FyQXJ5SWExVmRrMU1YUWVGY1Z0VUNncXltVE5wc1loNGNBQjFwZ0JYZzdl0gFuQVVfeXFMTndGbmxmeDk2ek5MTHZodzJvNVZDY09qUTcyc0Z3X0FsRWFTektmY2pCZHRlc3hBS1lkTmJTd3B3b2tiblNQZVJjZTdJM29sSnZQakVSZGdJWDlKUUpvRHJSY3Y2dTZQbGxyT2dJaFE?oc=5",
+   "d": "2026-12-04T07:02:15.000Z"
   },
   {
-   "t": "청문회 출석 젠슨 황, '사임 요구' 의원들 질타에도 \"후계자 지명 안 해\"",
+   "t": "\"SK하이닉스, 미 뉴욕주 60조 원 규모 낸드 공장 계획 철회\"",
    "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UNnFseFc5bWVVdEl2czAyeGxseEdaNm5WVVBGaTJxd0JCOElyTHF5YUlINVF3N0JUb05SOWo4RmlYRnZSc0JaWWE1bV9sbTF6UDBZX2hVMFhiMVZ0Q28tbmtscjdPdlQ2YnBVQmVITGVpRVZZ0gF0QVVfeXFMTXdYd2VBd3N4ODFyNFFnekNmNFFoakQ3QTBnY2tQYmNjQWtacE13WVh3MDZCckJiRGNsTko3Rl9mVEdZSzVsRExfY1VfT0pEdmltaDhRM1c3WmdkamtJQlk5RkQwN0ZwM0Ffai02QzhoY3J0UXA?oc=5",
-   "d": "2026-12-04T05:38:11.000Z"
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sUVpPVmZCM2lhZS1OTFB3SlZpWUQ0T3RvbUxuekNPNUIwNkdhbHdycjJiR2tpRG5DQ2pxQnY0YW1qZF9XdHVuOWVqdGVFTTc0eG0zamZYU015UVNPOXJHMFhBaGFfY1BCYUVnSEVtT2RNYk5w0gF0QVVfeXFMUEktZFgwTm5XT2JiMElBV0pmb3RwRmYtZjc0MFJlOEllM1BMOW83VXpmbjhrLVhqMDVzcTh6alltYi1NYWRjSjhEOVBSTWt0ZU84VjI1cURRek1LUGttMU1PX2xVb1lsYTdRcTEzb0dJYWEtVlg?oc=5",
+   "d": "2026-12-04T17:12:18.000Z"
   },
   {
-   "t": "‘평양 무인기’ 윤석열·김용현 나란히 30년→23년…여인형·김용대도 감형",
-   "src": "JTBC",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBoVV8tSW9Xd2RyNTEtUmdSSmVDMWNBQ3o5MU94Y2NnT3V4MFlIZ214aElDRzdSOWFLbzhqYkRpUmw1QjBRcnQzQUJhZWRqSFVzSjhQRw?oc=5",
-   "d": "2026-12-04T06:22:00.000Z"
+   "t": "트럼프도 젠슨 황 지지 철회?...정보위도 청문회 예고",
+   "src": "YTN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85NXZmVGE4ME9QNzQ1bzd6OHhVZU5xVGxSdE9VbFFtTU5heG9FdTdCYVU1aXA3S0lUcnVDRmh4Qk1SNDBaX3I3eDFwcHRDdXhkNlJSTW9kNFpiR2FKaFE?oc=5",
+   "d": "2026-12-04T04:31:00.000Z"
   },
   {
-   "t": "경찰, '심야소집 갑질 논란' DL그룹 회장 수사 착수‥고발인 조사",
-   "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IdWFyY2lqTlZPOWotR1VyNG1oejlQeEJDeG40Znd6bXMzeTNocWUtZjBLQWJQVGVmVHRydG1aWUpjVkxPZnBOUC1yMjhtQ0xOZDNJdlpPVnNIOVNXc0xJSUVSSWRxTjZSQnVvMlNvczRaa3lha2JR0gF3QVVfeXFMTTM2dmp4ZHdmTTI1MnVvYm9KQXI3WEdBeUZhbWFtVFIxTnViblJydEM5bjcyRjdocWFya0ZJUUVyS2luSTNqRDcyY2lsa3gxRWF5QVo0Zzc0S0RpRXVrdk5GYmstRG9PQnFxMGxzcDZLUEJQYVJuX2s?oc=5",
-   "d": "2026-12-04T06:34:56.000Z"
+   "t": "미 국채가, 11월 고용 '쇼크'·AI 불안에 강세",
+   "src": "연합인포맥스",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93RkUwYnpRYnNzUjJ5aHlaQkxpT0pqQ3VCWkRiRkJDMFlkeC1CX3BhSVA3Um5kWlZndGowcUdNNWlXb0ZjTU14M0ZxdUJOdF92YUpGYjhPRzJrVGhmUmk5S2dwZkNFckRXcEZ2WGo5SVDSAXRBVV95cUxQNjhFSGtwemM2azJIOE5oMjFtampodXZUeHl0UG40bXVaME1NaW9vYjZyOUdlWFBET1JNczFFOW45d3RkY2hjN1JQTlJJVUdjenpzR1lNZG41bFFCYTBGMHJsMm10cXFfUFpGbTFnY2lmcDd4Sg?oc=5",
+   "d": "2026-12-04T16:22:31.000Z"
   },
   {
-   "t": "‘스시자로’ 되팔았다간…징역 5년 또는 벌금 5천만 원",
-   "src": "KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52WnhGNF9xaWV4TmhOOGNobjJfVDF2cU0yRjBfcTA1T2NmcGc5bUF5MHRYN2tkc0xOQnBPWWd1MVRhRjlvQ290NWxkcEk1bElhY2d1U1RDQjNTRVU3SDFJdjdxcTI4UQ?oc=5",
-   "d": "2026-12-04T10:25:00.000Z"
+   "t": "산업부, 무역의 날 맞아 수출 1조弗 주역 628명 포상",
+   "src": "한국무역협회-KITA.NET",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUzNEaHB0LVJLekI0Sk1XTVV1WTlSVktfSEFmbUh3eHF3aXhSc1FuN3FOeHprRS1yVDhKbklMWFRFdk1kSTQ5a2g4Zkt4NVFla1dvMmVvcDR4TU1KX1Q4YzItRDZlZDhhLXBBOUVJMXVtSnFCMk9BWVBsaGJaMV9USkFFYlc2TUdFV3AwR3FJSUtOUnd1ZHRsS21yc2lXdVZvbDN3c1VURTg5MkdwakV3NHl4NlQwN3BXQnJHT1U4TG5hZHZMNFRleWVBMFpoT1VCUmM5a3lR?oc=5",
+   "d": "2026-12-04T05:11:41.000Z"
+  },
+  {
+   "t": "[르포] 신작 게임에 13시간 밤샘 대기… 서브컬처 축제 ‘AGF 2026′ 가보니",
+   "src": "Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQYmtPMnVvOVR1S040REs4akl3YXp0Zm44eTdXaFQxYVZnZnJyak5PWVVjNFo3Q3ZBbjhKdXRIVFBTRDhrY3NBU09zMHdaUy1Ec2R5UTNfaHE5bFJNYUdkTElvTWZ2WGxteURoMzl4NXp1UVU4SmphTzk1OE54NWs1SldB0gGWAUFVX3lxTE5ac21TejdKaEZSb1hqY2lRZkNHZGhyd3RJWkh5NHJDOUUtQVpaRHpLZG56RDYxMnNFb1pRQThja0lOWE1uQ1cycWxGWDF3LWRtbGJ0LWJrV29Pa0U5ajZWZ2M5Um5xTk1lOEtUalFWTWM1Nk1tbURyaTBweFNZN241VFpMVXhqc2w4Z3hDWXFpNzFDN1VhZw?oc=5",
+   "d": "2026-12-04T08:04:00.000Z"
   }
  ],
  "news": [
   {
-   "t": "[속보] 전국 법원장들 \"재판 독립 침해하는 부당한 탄핵에 단호히 반대\"",
-   "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtM0F6OGJUczc0MlR6Wm5UNGtLSktNamd3UUNQWktoeFlOaEhZSVJHWndYMG1waENIM0dOUlhUb3JlQzlpZ1hDa2QwaTZTNGJNS3ZZcG4wRFdtTXpEZEhCOE0zTTFKdFB0QTRXX0RKYmdhdGNubUpF0gF3QVVfeXFMTk5yOWF1R2l1cHQzczl2Q0hiVlMyOHdmVzBzRkszdkJ4WUxrcmpVU2hwMGpvcjZNMktoOWxYTlBCUnYyR3lWeG9hUDYxd3BmOUdxdFBLZXkyZF8tSUJHdFVKT0RadEg2d2NkaUtSRzhtX2t5Mlp6bjQ?oc=5",
-   "d": "2026-12-04T09:33:09.000Z"
+   "t": "전국 법원장 \"재판 독립 침해하는 부당한 탄핵에 반대\"",
+   "src": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxRjlqZ25iOVdpVlEzVHlWUXkyV0dZcDZPLTJSRkN5TUdIQ1RpVnhWYmhtbTZ6eW9ncFMyNXMxeWI4aURqY0J6UmdfRi0zYWIxRV9EZ29oZHVNQQ?oc=5",
+   "d": "2026-12-04T10:55:13.000Z"
   },
   {
-   "t": "한준호 ‘대학 입학, 취업 경력’ 오락가락…“학력 기재 미흡” 사과",
+   "t": "정청래 “김민석 징계 청원, 기각·경고로 끝나면 납득할 당원 있겠나”",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wdXd1YmpPLWJxci1aRkNWb0JIeG5reFgwVGVPNHM5Um9rWHczY2QtSThwaUEtTHd5VGk5cUZ5VTlDNXd2VHdva3NBOE1KWlpWWkd3Nm54cEdmWlduNGpvSW5kZmNRWnRaNHB5V3RtcHQ5WWJy?oc=5",
-   "d": "2026-12-04T09:59:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ldjlzam9sS1pULVJWUWsta3FheXFnSmRpak1saTBfYk5IZHdFLWlhdUp4dXRWR0hpTzJGeTRFN2FZLXkydXdOQmpRSEYxWjZxanktTWxHSDZwVV93RU5mSU04ckZFZnRLSUE?oc=5",
+   "d": "2026-12-04T09:42:00.000Z"
   },
   {
-   "t": "尹 ‘평양 무인기’ 2심도 유죄…징역 30년→23년 감형",
+   "t": "윤석열 ‘평양 무인기’ 항소심 징역 23년…“북한 도발 유도하려 한 것”",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXZG9GZVFfaWpaT3RlM2wxaFFWZHNLREtxTTdtVEpDVk1JTkhKS0hScDN6b2xNSUF2Q0ZfUkhXX2RhZ1FsaHhGTFV1NjJEbGZXbHhrOTJ0NGtlT1p5cHYxNmw5bXM4OEJBVXAtY1ViT1VGUQ?oc=5",
+   "d": "2026-12-04T11:12:00.000Z"
+  },
+  {
+   "t": "野 “스펙냥이 한준호…IQ-멘사 거짓말 탐지기 도입해야”",
+   "src": "동아일보",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hVVZkTy1HcWlNQXpnRXRTZkNhVGpHMUowbDhiazJuWklhbHdXNDAzWTl6blBKdVQtU3VYU0wwX3F3bjNUOHc0RHhXUUNuQTZPTWhEY3pyTmhhcTlLZmtCcFo0ZThralZPeWx3bXdFbWJSMDRzZ3lB0gFmQVVfeXFMUGRfRzRGeVFrZjlRRzViMTQwUmN1YkxTRGZETFNqU2VqeUs1dGFacFFWcV9FeUVLOW5wT19ZdVhLUWROOFBzZVdKX19iTUs3NXlkeENxQzhlOUVTQ0pTYlRWdXN2Y21B?oc=5",
+   "d": "2026-12-04T08:36:00.000Z"
+  },
+  {
+   "t": "김정은 방중 수행단 탔나…고려항공 비정기 노선 ‘톈진-평양’ 운항 포착",
+   "src": "VOA 한국어 홈페이지",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5NOEt5dmNQN3ZBMElZTHBvQzNpYThBY3pzYVFTZWc0dTgyNy13UzNsbVFhc3JJNlRxc2k1V0YxZ2w5eDBXSFhCVURSa0lmcmJi0gFTQVVfeXFMUGZGdEdocG03ajJKRVdhWmxOSG9zQ2N0WVM2NWZkZnVOS1VuRFdwZjZGQmNzcm40MFU1TVRTVWRfTm80Z3J0aWJfYlFBZ3hINUhIbE0?oc=5",
+   "d": "2026-12-04T16:16:54.000Z"
+  },
+  {
+   "t": "\"선생님이 늘 그리워요\" 세종 흉기 난동범, 2년간 49차례 스토킹",
    "src": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSTJfT0swMlZXRS1GSkY0UVR1Rnd2UzRjbzlyak03Q2U2M3J3cWJVc3BILTQ2YXpndlNoNjBRREctdXhlU3dSU3RSNDRmTDdMbGcwdVdlaE4wM1RBVVVONVA2Y2N1am0wY3VTYkhEcnJaWEFfUHJ4QnQxYkgwSzRWTVd4djRRNmc?oc=5",
-   "d": "2026-12-04T08:49:00.000Z"
-  },
-  {
-   "t": "내란특수본 방문한 이 대통령 “누구도 다시는 내란 꿈꿀 수 없도록 철저히 수사하라”",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0SVA1elhNUm03S2hleUhhVjFOSzZHbFZvN1NoYkhfb1VINHIyOHZtRHJsZ0ZWcnhSUmIwZHpaNmtBNExkREtpSEVHQ05YRm1QUlNYa2VZVGJIUdIBX0FVX3lxTE9GdTJfbzA4T2tzVldiS1VmakhneDM5MEhJcW9UcjFsWUxPckYxQ2FvdE5PNjJrWndhcVdZV2h2SFJTYU9FLU5PRzk4b2M3TVpndHVwb2NBc01KTzhYSnJ3?oc=5",
-   "d": "2026-12-04T09:30:00.000Z"
-  },
-  {
-   "t": "내란 2년, 시민은 위기감…이 대통령 “사회 대개혁 속도 낼 것”",
-   "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yb244UU9pZTNJRXV1Q1NSMDVDTjJGWHFHdjRLbTd5X1ZkSElwYjd0TXBQSkNrc3VXTk9WZVlEdS1lRmc4c0dxLWRtblBDaUFlQ0lnWFdCd0JvOFk0ZkVseF8wbjdfcjc4Nmx2YVlOTUlsM05p?oc=5",
-   "d": "2026-12-04T00:31:00.000Z"
-  },
-  {
-   "t": "운구차 떠난 뒤에도 발길 못 뗐다···‘눈물 속 배웅’ 세종 학교 흉기 사건 피해자 발인",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IaENqX29kOXBGTHo4RlBRQ3RYUHJ0LU13N1ZXZFlibjJmOVRXbk5id0tOREZ3NzRSZW9YZnZzLXQ0V1U3amd3VTU3ZmFLN2wwLWRZcmw0amhyZ9IBX0FVX3lxTE9ERGtVZGMyWGNOT2hBbGNKYlhUVzZFNDRqa2hCUlNYazc0Y2Z4ekRpQ3djak1fQUtqYnNIdkZIbTJvODVTbkNoNERjNEQtZXdFN2xHa1FmbTZqQkZ2d0Ew?oc=5",
-   "d": "2026-12-04T04:39:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUjJSZ3lFX2xwN1psMWZRQmNiWXlhVUduOUdubEo2NkY1OFJZVzVTaU8zU25LZV9QTUt5UVpiR3hnaHpWZWtHUElGUEJRdEZXb3ZlbkY0SzFodHBQenk1NUdJcVl6MzRFM3FrMEpZYVhRVUJuU2pGQmlxVlVEdVpQb2Zjay1tUQ?oc=5",
+   "d": "2026-12-04T13:08:36.000Z"
   }
  ],
  "week": [
