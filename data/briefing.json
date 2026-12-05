@@ -1,7 +1,7 @@
 {
  "date": "2026-12-05",
- "slot": "morning",
- "updatedAt": "2026-12-05T03:31:41.210Z",
+ "slot": "afternoon",
+ "updatedAt": "2026-12-05T11:41:38.375Z",
  "slots": {
   "morning": {
    "at": "2026-12-05T03:31:41.210Z",
@@ -119,82 +119,199 @@
      "d": "2026-12-05T01:01:44.000Z"
     }
    ]
+  },
+  "afternoon": {
+   "at": "2026-12-05T11:41:38.375Z",
+   "economy": [
+    {
+     "t": "젠슨 황 \"내가 먼저 접근\"…중국 호텔서도 앨리스 황과 만나 엔비디아 정보 노출 가능성",
+     "src": "JTBC",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzbzBCd21qbjhUTkpNN0NpejlNYkQwNzFNUkN2b2NBeDFWVzh0V09iMWFjZ3FPdXE4VTRPXzZCbGNjQ3RkelVxUVMyMzU2T3dWT2lmUw?oc=5",
+     "d": "2026-12-05T06:24:00.000Z"
+    },
+    {
+     "t": "트럼프, 韓·中·日 거론하며 \"美 공장 안 지으면 300% 관세\"",
+     "src": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rQlZIby1uNmNQWnEyZlpSUm9lb1kzWnFGVkxDSXE0MmZlMlcxUzBDRm5KQkc0dGlMRTZxWThNUnpjV2dYLVcxZng0RWFiTkVZWWRtdExPVnVMbG0zVDRUUktlYkYyUFZrQk5CRnR1WjQ?oc=5",
+     "d": "2026-12-05T08:24:28.000Z"
+    },
+    {
+     "t": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5",
+     "d": "2026-12-05T05:54:00.000Z"
+    },
+    {
+     "t": "코스피 장중 5% 가까이 하락‥코스닥과 동반 '매도 사이드카'",
+     "src": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uZUVLZThoMmR3UzFUMThCaVJ1TUoyeVBRTFNMNEVyaXJtLU05REVCbDZBcWF6alJVTE5sMjVQcGlFa0FzbEJWOHRjcGRFV2RfbFp5aHJXc1NlNFh1VWFyc1VKTmRyZ2UtUTRyNnVZR2JGcHpo0gF0QVVfeXFMTUtsVnZFcWg0UGJyeXo3eGxDcFFINTZXdzJhV011RWNzMnpXMXlQYU1BdEZxc1Y3YXl2NW12bEowM3Nwa1NqUDkyUGFpOXVaeEhRd1FPOGlPVHo2bGtWREJsV0lxcVdlUnNpQlV3Znpub0NFWUQ?oc=5",
+     "d": "2026-12-04T05:45:51.000Z"
+    },
+    {
+     "t": "은퇴자마을·공공임대 확대 소식 속, 서울은 0.02%로 숨 고르기 (11월 5주 부동산)",
+     "src": "네이버페이 머니스토리",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GQmR6VjBZa1FQUUY3NzBwOXFqSlJrSG1kaVNBTU9DMG9ySE1YejhVeEhKSGRaeVJ6aklKS2MyVmpKZHZ2em85VTRKQktob1FRTlE?oc=5",
+     "d": "2026-12-05T04:23:24.000Z"
+    },
+    {
+     "t": "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수",
+     "src": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QUzg3QlJJVlp5S1ItdHNWNmtSaUFDNDFtalZrMmFaVllJNk1qc1lvelY3OHdiSV90c1VWSGpDcGw2MmhZNjVnNFpDaVhXRmxxenRJOEZSMjBHTVlHRWZzclZONlhaOE9ZNktsbNIBckFVX3lxTE83bEJRR05vazJ4ZGMxX0I0YzY0amNjYnJxdnpuaXh5SUY5WWRzOWxRcGdSSW4xbUFQbE9pMTVaYkxqbWQzWkwtNzFiUkJFVnYySGpOVU1Fck5sMlJrSS1SY3MtYVd4c0ZwaElYZEViTjBVQQ?oc=5",
+     "d": "2026-12-04T23:13:00.000Z"
+    }
+   ],
+   "stock": [
+    {
+     "t": "\"젠슨 황 없으면 엔비디아도 없어\"‥주가 급락",
+     "src": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SYzNYLTBrVkdFc2YwdTJVUlppNU00cXA5UVdkQ1dYNTE3VUgtOHMtVlVJWkU5bEhrdlc5RFBDdDQ5NW84RTRJVnJJVjFnQVNpYzItWllyb2Y0bDNLam1qTERydkZxdWhTa1ZMUHZ5dG10SnlJQXBYNDhB0gF6QVVfeXFMTXk4bWxWSHdQcDBhT0NrbDN3R2RvbTctTUFCVm1GXzlsRjdCeHVTU2IyMkJZTG41cUFSMVFLckt6djlKVmU0cHppZENTU0F5S19tVUd5V01TM09nNHVVbE82YXJWbE9KZW5zRmRPZldiRUNwbXNyaUlXSVE?oc=5",
+     "d": "2026-12-04T22:05:11.000Z"
+    },
+    {
+     "t": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+]",
+     "src": "에너지경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xQkhnalNyUkV0OWZGdlpDanFxc2VLMkQ0bjFTeDI1Vy1aUzFGblVGcFZCd0drRGlfb1FUQmQwXzBvb09tT2lYNEdjTV9HQnBSRC1feWtDbGRSUjg?oc=5",
+     "d": "2026-12-05T03:21:26.000Z"
+    },
+    {
+     "t": "주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠나는 이유",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUk84cHhBTGc0enZaR0tDdzlzcG9wbk9EblRVc3M1THBFc0JGbnFIRDY3WEROSkFSTnFqWkRQVjRDWnFGWVg3em1IWVF6QTh3R1F4NWJTbFl5NzQxUWxfXy1udHNwNGtzcG93NFVNVzdQbFJrNnlRVTBuSVdqSHN1RDVoS0NLMUVoNmxNd3h2MFR3OUk5blZYWnZZTUVUTFIyMUM0UElZTkpvbWQ2bDN4VC1pc1k5QldXUURmUWlKMW5YRkZRbXJfMkNXbmxWYXRuR1UtUU9rdw?oc=5",
+     "d": "2026-12-05T10:48:35.000Z"
+    },
+    {
+     "t": "7거래일 오르던 코스피, 갑자기 5% 급락한 이유는?",
+     "src": "네이버페이 머니스토리",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OT3oxTUQ5NXVoS2VtczdfOFdzWmd0ZXhURjZlMWJkZlNyZjNJdzI2MDJzZWZTWWRRWGZXMENybk1FYVh0ZXFaQXBzODQ3R1JIemc?oc=5",
+     "d": "2026-12-05T09:48:57.000Z"
+    },
+    {
+     "t": "美 증시, 하루 23시간 거래 시대 열린다…7일부터 한국 낮에도 매매",
+     "src": "https://www.moneystorm.kr/",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qUHFXYmVmRktwUzB0Sy16UUlybnlhUl9YanZrQXpUZXpmc29OZHFwbzBkOTNsOHFsOFdsYnYtMzBtSGJUdXk0MnNGYTRIejdnSW1BNGFnUUNCRTZ1bWUxRHJJMWNPSnRkWXc?oc=5",
+     "d": "2026-12-05T09:03:58.000Z"
+    },
+    {
+     "t": "뉴욕 증시 일제히 하락...트럼프 \"연준 금리 인하해야\"",
+     "src": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1Zzc0RVl5V3h2MEM4c0ppSURiZUdOd2l0ODgxajlVZ2ROazRpUkI1a3FCSU9mdVFWYUo5U0hfQ2lPaW5xX29kMUFrbnBiUHpaOG5ONjBMUHk4ZUE3RjdWLWpoZ1kyM29VSE1YMVF1X3NHWDdyd2c?oc=5",
+     "d": "2026-12-05T05:13:00.000Z"
+    }
+   ],
+   "news": [
+    {
+     "t": "태안 호우주의보·흑산도 강풍경보…전국에 강한 비바람, 밤엔 호우특보 확대",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nNUp2WUhiVWpKR2RxQ0RZUm12cmZsM1Z6TVBmVU9kbExNZVFMMmFYS3JITlpUWElJaXpPR2xXRjNoRnhyMk5NN29fSmc1dTlBekZqZkpjTndGQdIBX0FVX3lxTE1xbVVYQlZCU25YRV9QOWVzcUlEeHZiZkVBaTE3bDZ1WkFQbzd6MzB4dnE1dzdneUN1TmlSLTdaOTBNOHBLbmQxcjBfLXlRMlVzcm1oTzZRWGdKY0ZHWmZB?oc=5",
+     "d": "2026-12-05T05:49:00.000Z"
+    },
+    {
+     "t": "트럼프 “김정은과 조만간 만날 것…우리는 좋은 관계”",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UZlF5Q3d0OFNfOUJBRlkyT3BRZW9ZSW1pWjNrM09XUWhWN0ZjZDhrX29nUnBxN3Y4aXF2YmxxeUJrc1h6d0VSc3RDNUI4azFrUUNDcEZYc0p2Z9IBX0FVX3lxTE5GS29HRzlHOHowMGswWXRuU3JKcVc0elR2MVAtOFA0Nzcyalhhd3lKNDcweVBoWEdsQnVNcmtIangwSHpNUXUyZ2N6OEVGWDJNREdoanhqODBwMnQyMHh3?oc=5",
+     "d": "2026-12-05T06:14:00.000Z"
+    },
+    {
+     "t": "이 대통령 \"극좌·극우 '사익 연합' 시도가 가장 심각한 문제\"",
+     "src": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rZ0pnOWRNUTlsMFZsaEYzOWRPR3VNblVZWHMxRDhHLVV3N3pVRldqS3JIUXl6SEZ2eUs4UWZBOVhZMl9uc0toeWFSTG8ySG82SFU3ZUlZMlJGQjN6aWNWMTFaNzJvS3l1RkhiblpFVXM4aEJpYWJTVdIBeEFVX3lxTE1jUUFQNkhEWjBiOU93THdUczdnRnlLX3VyU1FTVTlNTWl3ZjREUFJsNHhVTnBlc3RQUlk0M214cmVRTmlfX2Y1Z2hZQkFXNDZBQ3haRlQ1eldPMS1GcF9CMXZxMkM3UlFVSGFZSmNtejVqMmlUR3dLNg?oc=5",
+     "d": "2026-12-05T03:01:59.000Z"
+    },
+    {
+     "t": "“통찰력 무뎌진 유시민, 그만하실 때 됐다”···‘친명’ 김영진 작심 비판",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBc09OWkZXdjh1blVtTVM1S2hqLU1yN0pNMUtuYm5MQWFDNmhXek5RUkd6MmNULUgtSl9za3BQUkc4MExLeVpGMjJVLUhES25vMXFDUGhXb2pDd9IBX0FVX3lxTE9PbXplbWJnNU5fMUdBcFBmYzgyVWFVM0NnTERoay0ySkNId1loUnliMVZKVnpmVEFNcjFKWFZpWWhUVll6ZldmTjZQNXo5a2d0ajZNV2x6aWdDM1BibjJn?oc=5",
+     "d": "2026-12-05T09:07:00.000Z"
+    },
+    {
+     "t": "호르무즈 근처서 美 F-16 추락.. \"이란 미사일에 격추됐을 수도\"",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEJMNFo0OFpEV2wyN1ZVNTFmSnhJbklaMDVlZ3pMX0Y4eVJWZy1KX2FnOGJlckxhVndtT0M2TmNzY1RlNTJ3bGFyMmUtVE5QM01vOGV6bzh5NjluYWZkc0JNTk45Y3VuMkJLNnU0X1JkNzBCa1dqVm5QeGdHNlRqWG9NU3BqVGtIVlota3ZDLWpfYlFubkRlejJfQ3d2QQ?oc=5",
+     "d": "2026-12-05T01:19:00.000Z"
+    },
+    {
+     "t": "뉴욕 지하철서 10대들이 집단폭행…40대 중국계 남성 사망",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WU0xjS0w0TWYzMkdfbE0tRDlLZGFuSE81MTgtWk92d3BvQXUtX3FFZk82eHdMWHpiZXNEUGllcXNJN0w3aW9xQnhwYWRYa1ZSVHVNN3Fael8wRHBQcVpvS012TWg5XzA?oc=5",
+     "d": "2026-12-05T07:31:00.000Z"
+    }
+   ]
   }
  },
  "economy": [
   {
-   "t": "또 마음 바꾼 트럼프 \"젠슨 황 물러나면 엔비디아도 없어\"...미중러 2차 회담 무산",
-   "src": "YTN",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnREpHUFVmOEk5RC12U3EtdUJWRWVjX3N3cFpHMWlhYW5nWUYyejhnbzlLbnFJYUlDNlk2Yk8yUHBsbGpSRW5kaDM3c1VBSFU3UDRETUxJNl9WYzFudEE?oc=5",
-   "d": "2026-12-04T23:50:00.000Z"
+   "t": "젠슨 황 \"내가 먼저 접근\"…중국 호텔서도 앨리스 황과 만나 엔비디아 정보 노출 가능성",
+   "src": "JTBC",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAzbzBCd21qbjhUTkpNN0NpejlNYkQwNzFNUkN2b2NBeDFWVzh0V09iMWFjZ3FPdXE4VTRPXzZCbGNjQ3RkelVxUVMyMzU2T3dWT2lmUw?oc=5",
+   "d": "2026-12-05T06:24:00.000Z"
   },
   {
-   "t": "비트코인이 급락한 이유, AI가 암호 뚫을 수도 있어서라고?",
-   "src": "네이버페이 머니스토리",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QNkJfT1oya0FGcVVmSVZMeDFNYnZHb0FCZG5YS2NIVGFTeEpZdHpsM0lXb0lXU0pHNTJFSk9tTVdoNS1PV2owVDVJakhyUVhsbjBSWFRjYTA?oc=5",
-   "d": "2026-12-05T00:53:30.000Z"
-  },
-  {
-   "t": "엔비디아, 분기보고서 제출 결국 연기…젠슨 황 의혹·수출통제 조사",
+   "t": "트럼프, 韓·中·日 거론하며 \"美 공장 안 지으면 300% 관세\"",
    "src": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UMlRhMGdkdHJEM1hBQkVWY2hnakJxaXZ6Yi1ib09uaUxfaXNTTS1sbGN2NkdxMTFrRXc2Sk1RNDhOTHRTbm5jNXpFRklVcENnUVR4Ym1sRERSYzRCRHFtekZNRWV4ZHM3SHI3YnNpNEE?oc=5",
-   "d": "2026-12-04T22:01:29.000Z"
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rQlZIby1uNmNQWnEyZlpSUm9lb1kzWnFGVkxDSXE0MmZlMlcxUzBDRm5KQkc0dGlMRTZxWThNUnpjV2dYLVcxZng0RWFiTkVZWWRtdExPVnVMbG0zVDRUUktlYkYyUFZrQk5CRnR1WjQ?oc=5",
+   "d": "2026-12-05T08:24:28.000Z"
   },
   {
-   "t": "“SK하이닉스, 뉴욕주 450억달러 낸드플래시 공장 계획 철회”",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ja0Q3WHFzWlJyMENoQllXOGhBeWg1WjJiOWk2N3BqWk16ZzdYMlp0TWI5T3JVZl84OGlxb1BnWFNPUWxLeFhWb0ZSc1dzOHFHZjVCWmV3amhEQdIBX0FVX3lxTE03Z3Z0OWtrbkFYNVVCVjhsSEc3em9pQndzNmk3TE1ENm0tLU9uUmFianZCaDNlN0F6bExWZ0dObjk3a2xqQXhQSW5BbXVMNzBoU2R2NnVEbjVTd2RFVmI4?oc=5",
-   "d": "2026-12-04T14:05:00.000Z"
+   "t": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래",
+   "src": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5",
+   "d": "2026-12-05T05:54:00.000Z"
   },
   {
-   "t": "오픈AI·젠슨황 쇼크, 코스피 5600→5200↓… 코스닥은 매도 사이드카",
-   "src": "머니투데이",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MMW1sWjNEeUNRZzZmb2FPZmtFOXZmMjdxSFpndzlpbnlLNnV0bk9ic19scmxIb3lyUy1WTWhhRVlLS3NTTEpuQ2pSNDVtM2ZfMEVUbDNPRm9tcHNpbTB1WHdteEt2NjJ60gFuQVVfeXFMUEZ5OF9FcG1TVUFwN3c0SnNCeklLeV81bzkyM2VQOVc3d0hsbW1uel9VNkp1Q21WMDlBaEItamJLR3VCbHBDcjVEbjBsRnJsd1lGbF9oNU5fWGNkRVl5QTNQMUdDQ2xuMEU1cUJjbWc?oc=5",
-   "d": "2026-12-04T05:28:22.000Z"
-  },
-  {
-   "t": "\"중국 연계 해커들, AI 활용해 미 CIA·FBI 등 잇따라 해킹\"",
+   "t": "코스피 장중 5% 가까이 하락‥코스닥과 동반 '매도 사이드카'",
    "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE16RHNUN25xTEk5UWI5dEJfY2ZmT21pa1lUUWY0WkpOaFB6bW90YXpDdUlqaEdaUV85TVJ3Z09BWWJOdEd2NUwtUkdScmhTb3Nsc2RWVE5jR0x4QlQ3T05GOTBQVlpQZDRSNTBhWlRWc21Dblpj0gF0QVVfeXFMTTVCclY2OHJxMk1qaDdvYV9hVVhpR2p6OEZrR21aa0RSLXhvV0loaWhBOG1TM1BTbHBPU1ZndTluTnJqa2JzVU9wdXJ1QnhKNUZtaXRGQ3FIak9RZjJCRF81RWpWc25SUkdLUEU0bi11cjJseUY?oc=5",
-   "d": "2026-12-05T02:25:42.000Z"
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uZUVLZThoMmR3UzFUMThCaVJ1TUoyeVBRTFNMNEVyaXJtLU05REVCbDZBcWF6alJVTE5sMjVQcGlFa0FzbEJWOHRjcGRFV2RfbFp5aHJXc1NlNFh1VWFyc1VKTmRyZ2UtUTRyNnVZR2JGcHpo0gF0QVVfeXFMTUtsVnZFcWg0UGJyeXo3eGxDcFFINTZXdzJhV011RWNzMnpXMXlQYU1BdEZxc1Y3YXl2NW12bEowM3Nwa1NqUDkyUGFpOXVaeEhRd1FPOGlPVHo2bGtWREJsV0lxcVdlUnNpQlV3Znpub0NFWUQ?oc=5",
+   "d": "2026-12-04T05:45:51.000Z"
+  },
+  {
+   "t": "은퇴자마을·공공임대 확대 소식 속, 서울은 0.02%로 숨 고르기 (11월 5주 부동산)",
+   "src": "네이버페이 머니스토리",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GQmR6VjBZa1FQUUY3NzBwOXFqSlJrSG1kaVNBTU9DMG9ySE1YejhVeEhKSGRaeVJ6aklKS2MyVmpKZHZ2em85VTRKQktob1FRTlE?oc=5",
+   "d": "2026-12-05T04:23:24.000Z"
+  },
+  {
+   "t": "삼성전자, 역대 최대 '빅딜' 임박…데이터센터 냉각업체 현금 인수",
+   "src": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QUzg3QlJJVlp5S1ItdHNWNmtSaUFDNDFtalZrMmFaVllJNk1qc1lvelY3OHdiSV90c1VWSGpDcGw2MmhZNjVnNFpDaVhXRmxxenRJOEZSMjBHTVlHRWZzclZONlhaOE9ZNktsbNIBckFVX3lxTE83bEJRR05vazJ4ZGMxX0I0YzY0amNjYnJxdnpuaXh5SUY5WWRzOWxRcGdSSW4xbUFQbE9pMTVaYkxqbWQzWkwtNzFiUkJFVnYySGpOVU1Fck5sMlJrSS1SY3MtYVd4c0ZwaElYZEViTjBVQQ?oc=5",
+   "d": "2026-12-04T23:13:00.000Z"
   }
  ],
  "news": [
   {
-   "t": "‘원광보건대 학력 누락’ 한준호, 공무집행방해 등으로 고발당해",
-   "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9HVUFiTTh5aFV1aU85OGJMMjlYMkJTQWllc29jWXlTajlPakdsenlYcDRKNHd2bzU1N1ZzdHVDMHRfSC0xN2pDdXEzNFNoZlMyNVgzMVlMWUpCdFBRWUs3VmY1V1l4UUlHUXphUEV5ZUlFa0tx?oc=5",
-   "d": "2026-12-05T01:57:00.000Z"
-  },
-  {
-   "t": "전국에 돌풍·천둥 동반 강한 비…주말 이틀간 최대 120㎜ 이상",
+   "t": "태안 호우주의보·흑산도 강풍경보…전국에 강한 비바람, 밤엔 호우특보 확대",
    "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DVm9QUUtGcE14bzlFeHFsS3ZISlRXek13bFVLV3VlV3BfWV9hM1BCeWlPSExTek14VHZxcWU3Ml9Pb2RXbEtqRklxU0RKckdCTHIwMVYtaVZCZ9IBX0FVX3lxTE91YV90bkRSbjZ4bTBlcFc2TzRFWHpDd2p4WjFhTDRDa0swdno0OE82RlBSN2w1aVRTREgzRm9tUEhWY2l2MUhkckhfOWpzeUhFMXh5OXVIZER5eWNOc0ow?oc=5",
-   "d": "2026-12-04T22:15:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nNUp2WUhiVWpKR2RxQ0RZUm12cmZsM1Z6TVBmVU9kbExNZVFMMmFYS3JITlpUWElJaXpPR2xXRjNoRnhyMk5NN29fSmc1dTlBekZqZkpjTndGQdIBX0FVX3lxTE1xbVVYQlZCU25YRV9QOWVzcUlEeHZiZkVBaTE3bDZ1WkFQbzd6MzB4dnE1dzdneUN1TmlSLTdaOTBNOHBLbmQxcjBfLXlRMlVzcm1oTzZRWGdKY0ZHWmZB?oc=5",
+   "d": "2026-12-05T05:49:00.000Z"
   },
   {
-   "t": "장동혁의 ‘회피 정치’…조작징계·내란 사과 이슈마다 국회 밖으로",
-   "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lenRnYzdKOUZxZm9SVmdHZ0lKTXIzVHFJTFU3RURpdGRlUDBNUnc0STJLVTBRY2phZDd3R1dvS2JSQjVjNUhNWk9rMS1WUVBvRU8wQkhZOVVzdlpnem1ZaW90RUlPMEtSdUhPUV9pNTNoTFdC?oc=5",
-   "d": "2026-12-04T22:01:00.000Z"
+   "t": "트럼프 “김정은과 조만간 만날 것…우리는 좋은 관계”",
+   "src": "경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UZlF5Q3d0OFNfOUJBRlkyT3BRZW9ZSW1pWjNrM09XUWhWN0ZjZDhrX29nUnBxN3Y4aXF2YmxxeUJrc1h6d0VSc3RDNUI4azFrUUNDcEZYc0p2Z9IBX0FVX3lxTE5GS29HRzlHOHowMGswWXRuU3JKcVc0elR2MVAtOFA0Nzcyalhhd3lKNDcweVBoWEdsQnVNcmtIangwSHpNUXUyZ2N6OEVGWDJNREdoanhqODBwMnQyMHh3?oc=5",
+   "d": "2026-12-05T06:14:00.000Z"
   },
   {
-   "t": "법원장들 이견 없이 “탄핵 반대”... 회의 막판에 ‘단호히’ 표현 추가",
-   "src": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb29mNHVZWmV5MVhab0ZEZDMtR294STl6cG9sUlRYTzNQXzRCaDQ4dUljODVmWW8yNnJxa3otZjZtRldqWlFudFhnbU8xNzJSNEF2dmdudmtsQU52a3ZDcms2Nmt3Mm1XTERsZUtnaU9aRVNKSHI4M0x2SEdPM2pkbGdUVEhKbG8?oc=5",
-   "d": "2026-12-04T15:38:00.000Z"
-  },
-  {
-   "t": "\"선생님이 늘 그리워요\" 세종 흉기 난동범, 2년간 49차례 스토킹",
-   "src": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUjJSZ3lFX2xwN1psMWZRQmNiWXlhVUduOUdubEo2NkY1OFJZVzVTaU8zU25LZV9QTUt5UVpiR3hnaHpWZWtHUElGUEJRdEZXb3ZlbkY0SzFodHBQenk1NUdJcVl6MzRFM3FrMEpZYVhRVUJuU2pGQmlxVlVEdVpQb2Zjay1tUQ?oc=5",
-   "d": "2026-12-04T13:05:00.000Z"
-  },
-  {
-   "t": "\"자 계량법!\" 마약 강의 남성 손에 '어린이 가위?' 체포했더니 '충격'",
+   "t": "이 대통령 \"극좌·극우 '사익 연합' 시도가 가장 심각한 문제\"",
    "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aM0duLWZhZ296Q2dqeEM3VUxiODBtVUVrNXhabzRSdEJWT0N3OXI0NjQySkp6MHBNV0FxdGlyX1lHd0w5MmM3V1E0TVVWdWNaZ1MySjlHZFBLanNQM2VMd215S3hMc2VLWkpON0tWVUt5Q0lWLWlN0gF3QVVfeXFMUEI4UUZHRDFHRnhHZk9qamp0QTd5bjNkQ2pZVTNSSjR4Y3JBcnFmdm9EMVdjTWRuU0RNUkFNVWxvdWpQRmY0a0VJem9XVTgyOEVWZ1ZORlpxMmlsQ0pYSF9KSFZ0cU12NzUzeXpCbGQ3aHNxQVJGVUU?oc=5",
-   "d": "2026-12-05T01:01:44.000Z"
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rZ0pnOWRNUTlsMFZsaEYzOWRPR3VNblVZWHMxRDhHLVV3N3pVRldqS3JIUXl6SEZ2eUs4UWZBOVhZMl9uc0toeWFSTG8ySG82SFU3ZUlZMlJGQjN6aWNWMTFaNzJvS3l1RkhiblpFVXM4aEJpYWJTVdIBeEFVX3lxTE1jUUFQNkhEWjBiOU93THdUczdnRnlLX3VyU1FTVTlNTWl3ZjREUFJsNHhVTnBlc3RQUlk0M214cmVRTmlfX2Y1Z2hZQkFXNDZBQ3haRlQ1eldPMS1GcF9CMXZxMkM3UlFVSGFZSmNtejVqMmlUR3dLNg?oc=5",
+   "d": "2026-12-05T03:01:59.000Z"
+  },
+  {
+   "t": "“통찰력 무뎌진 유시민, 그만하실 때 됐다”···‘친명’ 김영진 작심 비판",
+   "src": "경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBc09OWkZXdjh1blVtTVM1S2hqLU1yN0pNMUtuYm5MQWFDNmhXek5RUkd6MmNULUgtSl9za3BQUkc4MExLeVpGMjJVLUhES25vMXFDUGhXb2pDd9IBX0FVX3lxTE9PbXplbWJnNU5fMUdBcFBmYzgyVWFVM0NnTERoay0ySkNId1loUnliMVZKVnpmVEFNcjFKWFZpWWhUVll6ZldmTjZQNXo5a2d0ajZNV2x6aWdDM1BibjJn?oc=5",
+   "d": "2026-12-05T09:07:00.000Z"
+  },
+  {
+   "t": "호르무즈 근처서 美 F-16 추락.. \"이란 미사일에 격추됐을 수도\"",
+   "src": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEJMNFo0OFpEV2wyN1ZVNTFmSnhJbklaMDVlZ3pMX0Y4eVJWZy1KX2FnOGJlckxhVndtT0M2TmNzY1RlNTJ3bGFyMmUtVE5QM01vOGV6bzh5NjluYWZkc0JNTk45Y3VuMkJLNnU0X1JkNzBCa1dqVm5QeGdHNlRqWG9NU3BqVGtIVlota3ZDLWpfYlFubkRlejJfQ3d2QQ?oc=5",
+   "d": "2026-12-05T01:19:00.000Z"
+  },
+  {
+   "t": "뉴욕 지하철서 10대들이 집단폭행…40대 중국계 남성 사망",
+   "src": "연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WU0xjS0w0TWYzMkdfbE0tRDlLZGFuSE81MTgtWk92d3BvQXUtX3FFZk82eHdMWHpiZXNEUGllcXNJN0w3aW9xQnhwYWRYa1ZSVHVNN3Fael8wRHBQcVpvS012TWg5XzA?oc=5",
+   "d": "2026-12-05T07:31:00.000Z"
   }
  ],
  "week": [
