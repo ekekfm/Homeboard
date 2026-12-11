@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
- "slot": "afternoon",
- "updatedAt": "2026-12-10T17:54:52.547Z",
+ "slot": "night",
+ "updatedAt": "2026-12-11T02:31:42.592Z",
  "slots": {
   "morning": {
    "at": "2026-12-10T10:18:28.071Z",
@@ -236,82 +236,125 @@
      "d": "2026-12-10T12:02:55.000Z"
     }
    ]
+  },
+  "night": {
+   "at": "2026-12-11T02:31:42.592Z",
+   "stock": [
+    {
+     "t": "주가 부진과 새 먹거리 확보…바로팜, 상장 한 달 '명과 암'",
+     "src": "데일리팜",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ybXlmU0pHRWw3TU5fdWlYNFFEWllmV0drZ3ZkQjlPTDFwbnZ6T0VxbU43WkxHSVU2bjB2UGpQcWNGMGp3eUdlQ3hOMzBmN09RRmtTYjBR?oc=5",
+     "d": "2026-12-11T02:20:18.000Z"
+    },
+    {
+     "t": "코스피, 미국발 '삭풍'에 장초반 4%대 급락…5,100대로 밀려(종합)",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42WHB4QWpKYlpya205QzV1Z3BtQ1h2MGJhZlQwTFlSVUF4a3hlUWN1TGNpSi1Dc1A4N21scjF2dHVBaHVzV1lsbF9jd3drZG84dXVlQ2UzY1VucVHSAWBBVV95cUxOVVI3QVJxdzdwb3FWS3c5LW5DMm01bG1oaEczeHEtRHl5Z1FydDAxSkpBcHdPTFdMUWpRQV9qbkVOdDBEbHhLTWMtUm1rSnF5S1Q2SXo4ci1UQWxrem5yWko?oc=5",
+     "d": "2026-12-11T00:23:40.000Z"
+    },
+    {
+     "t": "코스피, 장중 매도 사이드카...반도체주 급락세",
+     "src": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DalVka2RWX3ZTLTIwaUVneFdvT2tBWHNvZFJkeU4xS3otN0thYmZoOVkzNWhqeWxrY1VfRTR4dmJ6RjdhclcybE9LS3NjN2RROFdQeXhUR3lhcURrb0ZGR1pxZDdWMlg1UUtTYUs2cw?oc=5",
+     "d": "2026-12-11T00:42:00.000Z"
+    },
+    {
+     "t": "코스피 장초반 4%대 급락에 매도 사이드카 발동",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02anZoYTZhSkpvVHFFQVBhRHV0d1JxZzdTWEozbHRMVFlwT21CS3FycGVKM3E3ZjZvR3A1OFM2MzZJS3pueEhEZFZFV2NfcjBwU01DNEx4TUNXdjA?oc=5",
+     "d": "2026-12-11T00:18:00.000Z"
+    },
+    {
+     "t": "코스피, 개장 7분 만에 매도 사이드카…‘미 AI 자금난’ 우려에 5100대",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aVUFsZXRRdVgxNXFqUWs2SlZ1WHliVzV3aDJYamhGeGVxaXZyNWVxYTgwVVlEWV9idkNoM3dlQ05HUGtrS1k1a1FXYTVzNE96Z3UyVkFZS290UDNSRmxYaTN1aUM4UDBEUTdUdWFyNEVfUQ?oc=5",
+     "d": "2026-12-11T01:47:00.000Z"
+    },
+    {
+     "t": "엔비디아 주가, 젠슨 황 복귀 후 상승분 사실상 모두 반납",
+     "src": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Eb0t2YkY3dno4R3REV1lzeUpVMzBUZEJmbFdsUU10NVZfN2JLelRvckVkVzJfQkFjMllWdXJlTnoteUZIUkpBaU1KQnB0cTZWTC1TZEZvc2JVNVFrWjBEZVNvLXpmdkR6eW1xb2h5bUdRcDZh0gF0QVVfeXFMTnRiSEc1bXlyX2RXWkh3clk0THJCUERQSXZjdktUZlk4bnozT25rQTdnRl82cncxSkZzZmZwN0tTTjhab181elZfalplLTJVUUFhUUNZd0tnSmR6RzdhZXJpMldlMFdVMHdPeUdERllROHZVZnU?oc=5",
+     "d": "2026-12-11T00:48:33.000Z"
+    }
+   ],
+   "news": [
+    {
+     "t": "민주 “조희대 탄핵안 역사적 사명으로 의결”…역풍 우려 기류도",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aeE9FbDZDNXVtbDY2SDR2dVdzQlhqVXJhLVAtVFdCU1Bvam1OakdQN2dpSW5rbllkcVJXZkMwS1R2X2U2SHhsckdkVVJ2S2FHMnhKVTRhdFl1RVNFX1NwMGJkR2tmT3N5M09lWXd0eWlzQUZH?oc=5",
+     "d": "2026-12-10T22:02:00.000Z"
+    },
+    {
+     "t": "주요 일간지 ‘한준호 부적격’ 한목소리…“청문회 본 청년들 어떻겠나”",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BeUdjTU9LLUFlWVI3WUo4S295bVR2OTVyekVLSzd3Q0NuN3IzUXFhVm5paE1valhWeVI2UC1oNE1BQTd0cXNTRkpXLXk2M0ZwOTVBZWVtd0NoLTJpeFRKb1BObVhpaDJLYmlNRlp0dnhiYWJT?oc=5",
+     "d": "2026-12-11T01:46:00.000Z"
+    },
+    {
+     "t": "이 대통령 지지율 35%, 취임 후 최저…‘한준호 임명’ 적합 17%·부적합 54%[한국갤럽]",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OejFzUExWbkM2WmtGbjFNakkxSE4yeGRlNl85ek9jczQ2Uk44LWlyZzJwY1lOSEdEM014WUNoUXBZaVc5cHgzYWkyM0ZpQXZaSTB6ZVNtQU01Zw?oc=5",
+     "d": "2026-12-11T01:30:00.000Z"
+    },
+    {
+     "t": "방미 위성락 “미국과 핵잠·농축·재처리 협의 신속 재개 합의”",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WQWNPaVhCZU9MclZxWTF5RXJxNDRxeFdyRENwS05SVjRpeEY5SmdoTnBlcXRnSGczbVFidXdrczVmTTcwRC1GcjNUalBlUHBrcmthVGVtd1RuaVE3QmxyOHlsWXpYdEpDWTBaYzFMNA?oc=5",
+     "d": "2026-12-11T00:37:00.000Z"
+    },
+    {
+     "t": "이 대통령, 종로구 전입신고 완료…\"이재명 주민도 잘 부탁합니다\"",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SOEYyR0gwR3FpVUNIc3JtZzlRSC1LeWtNa2tsU0kxTVlCVVpqSm1PNndlR2I4NVNEQXkxaUpyYTNqWHhjNzVvbFZVcjBuazZ5YTRvemZJTDhlb09FQ1RmSDlkVWEyVzA?oc=5",
+     "d": "2026-12-11T01:48:00.000Z"
+    },
+    {
+     "t": "네타냐후 축출의 1등 공신, 초정통파 유대교 정당은 왜 병역에 반대하나",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTHMtUGEycy1XVnVRaE9WZjlXQ1A1VC1QV00xVm5KbkpHUE1NY1RWcmpRUU5va3J6Q1IxTks0NDR5aTVpNS1vNGFiWGtVTDBYU1EzV0lZTmU4YnVmRTd2bGdUSWgtRkp3bTZmM0NIal9YSk1lRkxVNmFOek9keTJBb1lVZ1k2OHVIVUs5QXh5Z2ZVZmR5dktPcDY1Rk51dw?oc=5",
+     "d": "2026-12-10T23:36:00.000Z"
+    }
+   ],
+   "economy": []
   }
  },
- "economy": [
-  {
-   "t": "[르포] 무인기 만들고 전투기 정비…대한항공 항공우주사업 핵심 가보니",
-   "src": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OelVfM051NkZqNTJZR2k3NlVNM3l3Z290WkRGZXJqMXhKUDNXTnk5WjQ5cUIyeC1pSFNBenhUdkVQM2pTSkE1RzlRdW5INzFiYXpZTGlBbjRwZ0nSAWBBVV95cUxQYjdONFhKQmlIYXZqaEtPS2xEN21kd3EwcnFONzFKS1dKWlk5dWF1cVFnVENkeWhFdGRiU2NfSEp2TFA3M0lpZzFjcEZQZTAzaUs0blJ1Z3ZqN2UyVVNFZ0k?oc=5",
-   "d": "2026-12-10T09:00:01.000Z"
-  },
-  {
-   "t": "미 국채가, CPI 발표 후 단기물 중심 약세",
-   "src": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2ZUR6UWVjdFNLV3ZhdUdHeUVXUXhVNjdaSVBCSV9acEg4WkF1ZEhHQlZMVUVsWGpUZ0dhQ00yM0h2aUpTZ0F6U0RWcG1JY1V5a0IwVXVjXzdUdW1qSE5sQlJoSzR0azVIUk9KTWNiOUE?oc=5",
-   "d": "2026-12-10T16:28:36.000Z"
-  },
-  {
-   "t": "서울 아파트값 2주 연속 하락… 전셋값은 오름 폭 커져",
-   "src": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSUthUWJtUFoxYi1ZNkxTSUtjR2pZUC10bGstYlNQejZWUkpaaVdkYUR4dFg2TUMzeVF2cllqR05oaG52RHBjcHRlNjYxSnFhTF9ENXRGVFc4MWR2dHVEUzdJVGVBTmFlWDdianVnZzFhSDIxeTZnMmtxbHFockkyUVhtTDFCOVVM?oc=5",
-   "d": "2026-12-10T15:31:00.000Z"
-  },
-  {
-   "t": "미국 엔비디아 황 CEO의 연간 기본급 1달러로 감액 공표",
-   "src": "NHKニュース",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Bcm9UVERrTkd0R2dMZ19aZGp6RFpWS2xHNHNQNE4zdW1jMWNXS2RVN1BjU0o5OGY3a3c3LURZU2ZzNHlHLXVDbnBnNjk2QnQtMi1nQkFmTDZQLXpmVUZ1djVLMEdfSjQ?oc=5",
-   "d": "2026-12-10T10:57:14.000Z"
-  },
-  {
-   "t": "IBM, 양자·PQC 역량 부각…BoA \"2027년 매출 성장 1%p 추가 기여\"",
-   "src": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvMTJOMXpZTnJNZDdoc2lsWlozOVVFOU5DdWp0QVZKSEtoY1Q2VE5jQUlvOGQtN3ZUX1lsbS1maDJja3dFR0FSQ3c2NXNCOGVuRDJMZlV4RDhBVkp6QlRZRXB6N2pwejFPV1p4UmtMcUnSAXRBVV95cUxNWWNyajVGSk0za3JuYUEwNUdPM3ktSHRHM2tfY0hlTzFCY3FYc3p5ZlZCSjRaR29HTFVRUWdUSzVFV3BPWTFpZnhNeXdTZDVhYlAyWTEzUjh3VXhtR2prTzJDV3VIWkgxUGJacG9yTzZkdW1BdA?oc=5",
-   "d": "2026-12-10T05:52:05.000Z"
-  },
-  {
-   "t": "LG 계열사 3곳 사이버 침해사고…민관합동조사단 구성",
-   "src": "KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11RW1UbjdmU1V4TlFfcnBwVk1SVVVCV096WFR2R25sQ1lKV2UwRTJzcDdqWlJmV3YyOWZHa3pXVm12UVVqU1ZTdUpLVVlsTnNCeHhsUFYyRVJSX0U?oc=5",
-   "d": "2026-12-10T12:21:00.000Z"
-  }
- ],
+ "economy": [],
  "news": [
   {
-   "t": "사상 첫 대법원장 탄핵안 통과…“역사적 사명감” “역사의 죄인”",
+   "t": "민주 “조희대 탄핵안 역사적 사명으로 의결”…역풍 우려 기류도",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0MXduR0pmTi1vdE43aDVqa3FPQTBCQm01OHkzSE9RVENnZXFVdXJSSHRNWWNnLUlMaWltNzJUQjd6OW5OcGFJYjF5SEtIVk9OaWJPTXRqSFp2RkxVT09aVDBKaGtXalh4N184NEhyYzdxVjJR?oc=5",
-   "d": "2026-12-10T14:18:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aeE9FbDZDNXVtbDY2SDR2dVdzQlhqVXJhLVAtVFdCU1Bvam1OakdQN2dpSW5rbllkcVJXZkMwS1R2X2U2SHhsckdkVVJ2S2FHMnhKVTRhdFl1RVNFX1NwMGJkR2tmT3N5M09lWXd0eWlzQUZH?oc=5",
+   "d": "2026-12-10T22:02:00.000Z"
   },
   {
-   "t": "한준호, 골수 기증도 거짓말… \"확인 결과 성분 헌혈\" 사과",
-   "src": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTGdWWG1iWElyU0pDdWo5QVV4eHlHQ001ZmJxSDFBN05XRllqS0NCSm1HV2JPS2JvSVRnMkRaVDVhSTYwMk1hRXNITXQ1THBlSXlSV01nSXZZNW5JV2dkZ1U5MnN1eFdQY1FDb21uVmlZbGZXQ3doV2pqb1UyWHZzcXB4cnl6UQ?oc=5",
-   "d": "2026-12-10T13:39:00.000Z"
-  },
-  {
-   "t": "수능 만점자 4명…작년 ‘불영어’ 논란 영어 1등급은 3배 껑충",
+   "t": "주요 일간지 ‘한준호 부적격’ 한목소리…“청문회 본 청년들 어떻겠나”",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zMWRBRDFuVnk2VXlNQm9TcWdLSDR5cGhpN21rVmJRMmF0aTJfVURneE9XWmVhVHRMS3ZRSVBMRGxOdlRGcmRwT1JKdjA4b0FRVlNzUjg1NnBVcmJ3a0NOZElMYlhLTW5wUUE?oc=5",
-   "d": "2026-12-10T13:14:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BeUdjTU9LLUFlWVI3WUo4S295bVR2OTVyekVLSzd3Q0NuN3IzUXFhVm5paE1valhWeVI2UC1oNE1BQTd0cXNTRkpXLXk2M0ZwOTVBZWVtd0NoLTJpeFRKb1BObVhpaDJLYmlNRlp0dnhiYWJT?oc=5",
+   "d": "2026-12-11T01:46:00.000Z"
   },
   {
-   "t": "주사액에 락스·주방세제 섞은 방사선사 구속…법원 “도주 우려”",
-   "src": "KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLMDRfRzVobFJTQ0d4LUlZNUl3VXYyZWJ1MVNhVkppX25qVTNGQnNzRExSRVNNZ2JrQnlRTy1qSVQtSl9jS3NHaUI0QlJoU1l4M1VZZVByYl9tMGM?oc=5",
-   "d": "2026-12-10T10:39:00.000Z"
-  },
-  {
-   "t": "임웅순 외교장관 후보자 “한·미 관계 과도기, 정상회담 통해 불안감 해소 노력”",
+   "t": "이 대통령 지지율 35%, 취임 후 최저…‘한준호 임명’ 적합 17%·부적합 54%[한국갤럽]",
    "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90R3BfMTVRVnUyYVk2SnRvVEF4MjMtLXdXcWhIMkp5czQzbzZLaHdfcTFZejNnWWhOdkxGZ0p2MmIxUlVaZkNKTHVTYmJScXQxVXFMWlZEUWQxQQ?oc=5",
-   "d": "2026-12-10T08:16:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OejFzUExWbkM2WmtGbjFNakkxSE4yeGRlNl85ek9jczQ2Uk44LWlyZzJwY1lOSEdEM014WUNoUXBZaVc5cHgzYWkyM0ZpQXZaSTB6ZVNtQU01Zw?oc=5",
+   "d": "2026-12-11T01:30:00.000Z"
   },
   {
-   "t": "李대통령 \"韓주식시장 저평가 여전…이제 조정 국면\"",
-   "src": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxTHBQZ0dhbEpPdndnUXBoU2FiOEVPejRDd1hCakRXMnZISnNXdUNUZGxMRWxoNVRIVzg3OUhzYWM1Qm1VNVFCRVpXLWU2NjFTZkFWN2xxZVc5NnfSAWBBVV95cUxPTHBiQVk1YnFDVTl5VDVqV1B5VmRpSHNEek0wMjVPNFRwN0h2QkswUmZ3X1RhdVo4dHFCWHZwejg1eWk2ZHRCVDFqLV9QZkYyQl95TzlPclNxTDNGcW5wUFo?oc=5",
-   "d": "2026-12-10T12:02:55.000Z"
+   "t": "방미 위성락 “미국과 핵잠·농축·재처리 협의 신속 재개 합의”",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WQWNPaVhCZU9MclZxWTF5RXJxNDRxeFdyRENwS05SVjRpeEY5SmdoTnBlcXRnSGczbVFidXdrczVmTTcwRC1GcjNUalBlUHBrcmthVGVtd1RuaVE3QmxyOHlsWXpYdEpDWTBaYzFMNA?oc=5",
+   "d": "2026-12-11T00:37:00.000Z"
+  },
+  {
+   "t": "이 대통령, 종로구 전입신고 완료…\"이재명 주민도 잘 부탁합니다\"",
+   "src": "연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SOEYyR0gwR3FpVUNIc3JtZzlRSC1LeWtNa2tsU0kxTVlCVVpqSm1PNndlR2I4NVNEQXkxaUpyYTNqWHhjNzVvbFZVcjBuazZ5YTRvemZJTDhlb09FQ1RmSDlkVWEyVzA?oc=5",
+   "d": "2026-12-11T01:48:00.000Z"
+  },
+  {
+   "t": "네타냐후 축출의 1등 공신, 초정통파 유대교 정당은 왜 병역에 반대하나",
+   "src": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTHMtUGEycy1XVnVRaE9WZjlXQ1A1VC1QV00xVm5KbkpHUE1NY1RWcmpRUU5va3J6Q1IxTks0NDR5aTVpNS1vNGFiWGtVTDBYU1EzV0lZTmU4YnVmRTd2bGdUSWgtRkp3bTZmM0NIal9YSk1lRkxVNmFOek9keTJBb1lVZ1k2OHVIVUs5QXh5Z2ZVZmR5dktPcDY1Rk51dw?oc=5",
+   "d": "2026-12-10T23:36:00.000Z"
   }
  ],
  "week": [
