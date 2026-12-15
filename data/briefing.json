@@ -1,7 +1,7 @@
 {
  "date": "2026-12-15",
- "slot": "morning",
- "updatedAt": "2026-12-15T15:58:43.804Z",
+ "slot": "afternoon",
+ "updatedAt": "2026-12-15T22:51:45.649Z",
  "slots": {
   "morning": {
    "at": "2026-12-15T15:58:43.804Z",
@@ -119,82 +119,199 @@
      "d": "2026-12-15T10:11:14.000Z"
     }
    ]
+  },
+  "afternoon": {
+   "at": "2026-12-15T22:51:45.649Z",
+   "economy": [
+    {
+     "t": "뉴욕증시, 추가 긴축 우려에 약세…엔비디아 52주 최저",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LV0s2V1NsdGNQWFdXbHhEMmtWc0NsN3F0bGdZdkZBc2E1V2x2OFh2TEt6QUtCaW1YaUUzLVBnTmZid1RyMkpwZ09hYjR4RXowazRTOURyQnV0MGM?oc=5",
+     "d": "2026-12-15T21:35:00.000Z"
+    },
+    {
+     "t": "'모두의 AI' 출시 첫날부터 차질...품질 한계 드러나",
+     "src": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16YTZ5OXlITlFfZ19PLUtsdDhxdlhLOUpndFJFLUNobnkzaHRUZEJWMWczQVNxY3pPc0x6SFljOW5LQWgtWjdlOXlNMGtrcmxxdjBLQ1ltLW5rSjdMQUE?oc=5",
+     "d": "2026-12-15T09:48:00.000Z"
+    },
+    {
+     "t": "(참고) 조선업 노사정, 현장 목소리 더 담아 산업안전 합의 발표 예정",
+     "src": "고용노동부",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YQVRsQWR1aGtwOXk4X0Y0UWd6RUtQWGpVRzExTlNPVldkSnExVUllbWRDc1RDYUVsd042Ql9RTXY5Qk1CbzE4OUhDQkRHZF8zUlQ5RUk1R2R6S0R2RXhNaDVuMGUxekE5VFZJU2NHckZfX2ZURngw?oc=5",
+     "d": "2026-12-15T19:50:12.000Z"
+    },
+    {
+     "t": "미 의회, 한국 등 10개국 AI칩 수출허가 예외 적용 내역 요구",
+     "src": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40dXd4bGhJTXltem40NjEwMncwRFF3c05SWlRSYVQydEsxbVdiTDJXQWplbVVZeWpnbEJkRWJpbm1qQWVYWHNBempWX2lxeXh3NXZ2ZGcxZTE1Qkw4b2k4UGk4ZGhfZVNiY2YzQ0xwZWFXb3RXQ2fSAXZBVV95cUxQYnVnb0RUNzlfTWxhajVoUThqaFl2ZkluVVpzVUpWa2Y3RzRIMTFJT1MwU0t0M3NsR0RPQTd6ZllrMFNKYUxCT3JfZm9hVWNZVTg5eWhDc0lTZkcyT1FBenlhZUhfM244R3JLOUdNc2JwOWE2NGRn?oc=5",
+     "d": "2026-12-15T18:25:45.000Z"
+    },
+    {
+     "t": "이명희 한남동자택 327억원…초고가 단독주택 보유세 48%↑ 전망(종합)",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OT1Q4enZNY0QtWUo5MFlaMW8xOFhfNy1GcGtjZVhpWlNWcW43dklGNm1kNDdDMDRLUTdMVzdrWDFBM2pMZDBPcVBLQ2I5Y3BjdlBzS1ZBTHVyVHfSAWBBVV95cUxPZ1pvSFM0TXF3YnZCcTFEMGE2bU5CRUZUazRsUjNSYk1kY0JNREViSnhzSDJYbkRaTEJjNnlWLU5UcGs5bVpWSEhxWk9GbU85cldqQkU4Ym9LcENBaWQzdWE?oc=5",
+     "d": "2026-12-15T05:07:41.000Z"
+    },
+    {
+     "t": "美 11월 PPI, 에너지 급락에 전달비 0.1%↓…전망치는 상회(종합)",
+     "src": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EMi12WmRiajFmTDdmUzFRQkdfMmY1dmJtQVB6cExfdmw3bEdWaDYza1NmTGM5TTZGNDI5U1ZULW5yQmtDVV9BYkpjc0ZCT0M5clZNMDQ0VHN2c2x6YS1sc0l4eFQzUGRCTUNOZVRmTFI?oc=5",
+     "d": "2026-12-15T15:55:29.000Z"
+    }
+   ],
+   "stock": [
+    {
+     "t": "뉴욕증시, 추가 긴축 우려에 약세…엔비디아 52주 최저치 경신",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UU3hsYmoyV19CdWJHb0RuVktnd0NhaHNRNzRxV1FEeGc5djRvQkdKR1JHYTRKVHZMUmkwTVJjcFViWk1YbjR2R0RORVBLQ0R0MU5XNjQyNUNTWko5akVNNHNaQVlQdVU?oc=5",
+     "d": "2026-12-15T21:20:00.000Z"
+    },
+    {
+     "t": "널뛰는 코스피, 전세계 증시 변동성 '최고'…연말까지 살얼음판",
+     "src": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fS1dCRVFWcG5MekRQcmg5MERlbUszS2NVaUJUeEpWVi10VVZxUk1CTlhHdUFneUwtakJiQk95akRZc0RGOXlsZ0dqN3VaMF8wbmd2MFNSQWRRUjdvREc4?oc=5",
+     "d": "2026-12-15T21:49:12.000Z"
+    },
+    {
+     "t": "[2027 증시 앵글⑱] 신중호 LS증권 센터장 \"코스피 4,500~6,500…내년보다 내후년 더 긍정적\"",
+     "src": "뉴스투데이",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hbGg0aF9YTmh5TlJ6c2pVSUVXU1dpbHV6X1hiUTE4eWhjLWVQQlQyTEVKUnhVLWhjc1FubHhxS0J4OWhnNWFGSHEzQVRVWHhqR2tkdEVSTUl4UmV4bHc?oc=5",
+     "d": "2026-12-15T19:37:53.000Z"
+    },
+    {
+     "t": "뉴욕증시, 추가 긴축 우려에 약세‥엔비디아 52주 최저",
+     "src": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pRmV0TldPZjgzc0VRcXpnV2dnVEdDSl9ZeDRIN3dTZnRjemZJS3VWV3ZzR1F6WXZhWXFsOV9pWU1yaWctbGlTYWx5MF9uWEtIMDNyaDMtdTNkYXVWWmJBdWloaWpBd3FVNXA2Q1Q5VmVueFU5NUHSAXZBVV95cUxQQ25ReVdjbUhLUXg2U1BaUUJ6Y3ZmbmJlTDNadnJzTUZpSHNKVWhRUTdESXBUUE1TRENvdTRjeEVJSHBCQzJ3RUZkamNYTWtJNk9US2JoOFJ0X1ZWRnJFOUQ5akwxQ3pSOF9pWWZ5emlVMDA5aEVR?oc=5",
+     "d": "2026-12-15T21:39:11.000Z"
+    },
+    {
+     "t": "[코스피·코스닥 전 거래일(15일) 주요공시]",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XMHE0bTBNNVZZTWl6bUlZcm0xUlFLVDUza1YzOTVxNW83bGR5OWtLbkpkMmF6cEFSVXFXc1k5akVEb2tfcml0RUdzZWZ1cUw3WmVZcF9zU2d6NTDSAWBBVV95cUxPdFhZY3Bhc1E0blhaaUFNdE5aZktQY0VPSFBoajlaYkk4cmpUTEFaM1lvM0xDNk1fTGo5ekJsLWw1UVFoazZzUHZaOGJGS0Voak9JVmVLUFVjX19LaW9ZX1Q?oc=5",
+     "d": "2026-12-15T21:05:00.000Z"
+    },
+    {
+     "t": "긴축 우려에 흔들린 뉴욕 증시···엔비디아 고점 대비 반토막",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tSDBUU2I3TUYtS2lnbU9yZHhpUzNneGNZUy1sc2RnMVFBaUNrejRlbGdsVlB5T0hFQmJNaVBSVFRWMmhxYk9peGRyaG9GWUk4dUNaemZhZHp3QdIBX0FVX3lxTE5VeWFrODhnOFRmeXc3cklfS0F3eEdJb1FzWGZQcW01YlRTaVA3cS01M3ktcHUxaUlPT3NPRDhLT1FIeFktQ0NKUUFPSHF2cmZSWktEYUtCTWlhZkZkeWlB?oc=5",
+     "d": "2026-12-15T22:22:00.000Z"
+    }
+   ],
+   "news": [
+    {
+     "t": "한미 국방장관 회담…\"동맹 새 출발\"·\"현대화 노력\"",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HZ29MaHU3QjVjc2lfaVBDTzc4RkJycVAwWXFyclpDcXpnb3F6M0d5R2o5bFhKRjZiOTVaSXUteWtDV1VOU0JCdlJORFF2T201d2NLWTRlZG14cEE4OTVDNjRjVnNvTW8?oc=5",
+     "d": "2026-12-15T21:56:00.000Z"
+    },
+    {
+     "t": "여권 지지율 최저치에도 ‘반사이익’ 20대 못 끌어오는 국민의힘",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04NUd3bEh1c2gzRGtOYXp3T3VaeHdmSWxDc3ljQ1ByU1F6VU5xR1I2dHFfamRCUlQ5Y0labzBCWHpLQ2tETUZoTEs4YVF5Y1NadUhtU0F6Ym82bjVxRG5kN1lBbm12YnZ5eWc?oc=5",
+     "d": "2026-12-15T20:00:00.000Z"
+    },
+    {
+     "t": "주요 대학 총학, 여야에 ‘조희대 탄핵’ 공개 질의…집단행동도 검토",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zc3ZYdkdCZjNmWmlCVVFRYmpTR29pbzRBM0RXWkZydGgxTTdWcUJuandpZmxaTTZQQW5CZFV2WjFJRnp5akFaN2V4cWZxVkIxaExRdDh2SEJrQ1pwZzFKczBuVV9KMEFQRHV3ZlVkU2NLUQ?oc=5",
+     "d": "2026-12-15T07:04:00.000Z"
+    },
+    {
+     "t": "김혜경 여사 명품 논란에 이 대통령 “남대문시장서 산 팔찌”",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0RjhIOEhWX1BGNlcxNkhXSDFoc0FXeThQaDBvU2E2YjVEVzBsQjMwUm9rSjhqWUVuT3k1MjlPS2JITGlCM0U5Tm9tOVcxNjZpS2xTNlVTMjJSVFJ4V2tBMVRZVmUwcm5PQXhv?oc=5",
+     "d": "2026-12-15T22:35:00.000Z"
+    },
+    {
+     "t": "[뉴스분석] 한준호 임명에서 드러난 당·청 무기력…결국 이 대통령 ‘1인 집중 리더십’ 문제",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zd2JKajVPLXdUSEdxYUllSDNyakJVNGk4WGN5eFpwS24yUVNFY2RGd0ZwZDZhRzI4c1IycEhTTFhRRkI1T1YwWnVHTDFCTFN6bEVWQ3BEd3FRd9IBX0FVX3lxTE5keGFpSkVZQWRGc1FtdTdMZ1E1eERXdXc0cmlORUQ3ZGpuZHZYTU0yVEJEc2IyRFUyajJJaFJKd1lWTFhZNXd0N1FlZ2J1bldQSXZ3RU1Pc096YVhiVnZz?oc=5",
+     "d": "2026-12-15T21:00:00.000Z"
+    },
+    {
+     "t": "한동훈, 영남대서 폭행당해… 탄핵 반대 집회 중에 ‘봉변’",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNanl3WXhNb2YyTmNMejlVX2xjb19sS0R4WVI2dmEtNjVNbGVLV0xHWUZqSVBVZUx5c25DWkhJa1JvOGhNN2F4MXFaTzl4anA1UktBQmNnb2I4SWlwbzY1V2hRdW8wSW9fVnBzd0J1VDhVN0YxcmRlMU92TmlRLVBQUGlwWGl0Zw?oc=5",
+     "d": "2026-12-15T09:14:00.000Z"
+    }
+   ]
   }
  },
  "economy": [
   {
-   "t": "집값 앞에 노후자금도 속수무책…3040이 퇴직연금 깨는 이유",
-   "src": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIZW8xZnNFakw1N2JqaG50aXJrWHJsXzl4aWVlSHpjSkxfVzlrRE1RdDIyaENlTXc1b3R1ejVJaWZIQkZjS1ZiRkt6SFUtaEhuS292SGExVHJWQQ?oc=5",
-   "d": "2026-12-15T07:12:59.000Z"
+   "t": "뉴욕증시, 추가 긴축 우려에 약세…엔비디아 52주 최저",
+   "src": "KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LV0s2V1NsdGNQWFdXbHhEMmtWc0NsN3F0bGdZdkZBc2E1V2x2OFh2TEt6QUtCaW1YaUUzLVBnTmZid1RyMkpwZ09hYjR4RXowazRTOURyQnV0MGM?oc=5",
+   "d": "2026-12-15T21:35:00.000Z"
   },
   {
-   "t": "신현송 “한국은 K자형 양극화 경제…선별·표적 지원이 바람직”",
-   "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KX0JERG02X3Q0RGhTVkNpbjlFM1JCYmQ3ZnR1eEZDYXhpaGU4VXRIUXhvVDJPcTQ5QTRMTGl2MUQzbEpLcU1oTFpBaXhwcFhhYzQ4WFdQdzFpZEZxWS1HRnNXSVZDYlIyZkIwenVnUk51dw?oc=5",
-   "d": "2026-12-15T06:49:00.000Z"
+   "t": "'모두의 AI' 출시 첫날부터 차질...품질 한계 드러나",
+   "src": "YTN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16YTZ5OXlITlFfZ19PLUtsdDhxdlhLOUpndFJFLUNobnkzaHRUZEJWMWczQVNxY3pPc0x6SFljOW5LQWgtWjdlOXlNMGtrcmxxdjBLQ1ltLW5rSjdMQUE?oc=5",
+   "d": "2026-12-15T09:48:00.000Z"
   },
   {
-   "t": "여당 '2037년·65살' 정년연장 의총 보고‥'청년 일자리 감소' 반대도",
+   "t": "(참고) 조선업 노사정, 현장 목소리 더 담아 산업안전 합의 발표 예정",
+   "src": "고용노동부",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YQVRsQWR1aGtwOXk4X0Y0UWd6RUtQWGpVRzExTlNPVldkSnExVUllbWRDc1RDYUVsd042Ql9RTXY5Qk1CbzE4OUhDQkRHZF8zUlQ5RUk1R2R6S0R2RXhNaDVuMGUxekE5VFZJU2NHckZfX2ZURngw?oc=5",
+   "d": "2026-12-15T19:50:12.000Z"
+  },
+  {
+   "t": "미 의회, 한국 등 10개국 AI칩 수출허가 예외 적용 내역 요구",
    "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBkV1h5UG5wMXRGSXJyZC1FNVNrYWh2V2E0VjBsSDE5YWEyMXo0ckt3LTduRFIxS0JFaXNrdVNZVkxHZTF6M2JlN3FRQUdERk1PaFk0MjRtc25ZbGpEQXFlZjJyUEVXWHpQUk9HSnFGMDc0ek56MUtGVERR0gF6QVVfeXFMTTBxT1hyUVBNMENpblZxWlpmVlhmMkx1eGVxX3dfMUNaZmxCVmJTNW91cC1WQVFGM1JpNEJuUUJZemQyTWxWOGFUQVk0b0ZPYWZrTVVBeGZfS0xpeHFLcDZLekF2dHhxdnNmNlE5ZjRoSnlLSnYwb1Bad1E?oc=5",
-   "d": "2026-12-15T08:47:09.000Z"
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE40dXd4bGhJTXltem40NjEwMncwRFF3c05SWlRSYVQydEsxbVdiTDJXQWplbVVZeWpnbEJkRWJpbm1qQWVYWHNBempWX2lxeXh3NXZ2ZGcxZTE1Qkw4b2k4UGk4ZGhfZVNiY2YzQ0xwZWFXb3RXQ2fSAXZBVV95cUxQYnVnb0RUNzlfTWxhajVoUThqaFl2ZkluVVpzVUpWa2Y3RzRIMTFJT1MwU0t0M3NsR0RPQTd6ZllrMFNKYUxCT3JfZm9hVWNZVTg5eWhDc0lTZkcyT1FBenlhZUhfM244R3JLOUdNc2JwOWE2NGRn?oc=5",
+   "d": "2026-12-15T18:25:45.000Z"
   },
   {
-   "t": "SK하이닉스 “확정된 바 없다”지만 끊이지 않는 일본 투자설…닛케이 “미야기현에 후공정 공장 추진”",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE55czVUc2N1WHRTMjJwLW1fVGl4VkN1MW9EZC1uVHJUSHFDR1B6dlBTQURXcG1GRjdCN1BuMzhFTm4tbnphNmlTWVFZNmIwSG83ejllVC1QemJCZ9IBX0FVX3lxTFBEYllHNkdBM2Z6SnJNVW4zb05IbFVqYkNfOWZRakxOVFYxUEdTdHlubGFnZmVNUTNQbTN0WmFjT1R6dmJJeGJRaTVaMTJCSDNfUTlJMWtjeS1uSmJMd2dR?oc=5",
-   "d": "2026-12-15T06:47:00.000Z"
+   "t": "이명희 한남동자택 327억원…초고가 단독주택 보유세 48%↑ 전망(종합)",
+   "src": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OT1Q4enZNY0QtWUo5MFlaMW8xOFhfNy1GcGtjZVhpWlNWcW43dklGNm1kNDdDMDRLUTdMVzdrWDFBM2pMZDBPcVBLQ2I5Y3BjdlBzS1ZBTHVyVHfSAWBBVV95cUxPZ1pvSFM0TXF3YnZCcTFEMGE2bU5CRUZUazRsUjNSYk1kY0JNREViSnhzSDJYbkRaTEJjNnlWLU5UcGs5bVpWSEhxWk9GbU85cldqQkU4Ym9LcENBaWQzdWE?oc=5",
+   "d": "2026-12-15T05:07:41.000Z"
   },
   {
-   "t": "젠슨 황 되고, 최태원 안돼... SKT 모두의 AI 검열 논란",
-   "src": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcjdKNUJUVTZhQmlXdWZ1S3NZd1VrZDBmdFhuYkl4bmhxN1JnVmk3eUxXMk9iMU9nQlcyV3d2N0txUG9NbU9PYUJfOXpKbmZKTWNWc19CQ25SUU1GWHdlQW05TFBjVjZQT1B2em53RHVLYUpxa01sTjY2NjdVcklOaHFNMzBVbkNZU3A1bmd1SQ?oc=5",
-   "d": "2026-12-15T04:51:36.000Z"
-  },
-  {
-   "t": "소수의견 금통위원 \"금리인상 방향성 유지…속도는 내수 상황 고려\"",
+   "t": "美 11월 PPI, 에너지 급락에 전달비 0.1%↓…전망치는 상회(종합)",
    "src": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBkNHMzem9rbDllSHRwbkY5MVQxdF93ZGJjU2tKVFRUbmh6SEJOR2k2N0c5UjNHMVgxczBHRjFJQ1NmWWtMdDAtMkJEVDR6eWR4RmYwRWMzNGFmQ0FjR0pRaS1RRWtGcUtrMjFGOHR6Ql_SAXRBVV95cUxOZzNtdWNtWE15Q0JUQnRvblFQOGMzbmowMnRiNjBuZGNiVTk2b0VPcG84YTdJUWdKY1pBNWpFVlFNQWsycy1zR3pVRE52dlBieXVLLUhfdWpTZXVITUtfNmdqTHliRlVpM3hSV0Q5djZURUxPTg?oc=5",
-   "d": "2026-12-15T07:10:31.000Z"
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5EMi12WmRiajFmTDdmUzFRQkdfMmY1dmJtQVB6cExfdmw3bEdWaDYza1NmTGM5TTZGNDI5U1ZULW5yQmtDVV9BYkpjc0ZCT0M5clZNMDQ0VHN2c2x6YS1sc0l4eFQzUGRCTUNOZVRmTFI?oc=5",
+   "d": "2026-12-15T15:55:29.000Z"
   }
  ],
  "news": [
   {
-   "t": "[KBS 열린토론] 이승훈 “행안부 장관을 통해 대통령 재판을 관리? 불가능한 이야기다”",
-   "src": "KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44dHZnc0tMaGFoYmNnNUE2WE9LWDFjRlFFZWZtcUFjdEhDMm1LaVl1YUJFZUo1TkMzaGw3MEhsSkFCdTJGYk9NWnJ4Mk9tX2R0Q3QwN2JoYXlOTlU?oc=5",
-   "d": "2026-12-15T06:14:00.000Z"
+   "t": "한미 국방장관 회담…\"동맹 새 출발\"·\"현대화 노력\"",
+   "src": "연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HZ29MaHU3QjVjc2lfaVBDTzc4RkJycVAwWXFyclpDcXpnb3F6M0d5R2o5bFhKRjZiOTVaSXUteWtDV1VOU0JCdlJORFF2T201d2NLWTRlZG14cEE4OTVDNjRjVnNvTW8?oc=5",
+   "d": "2026-12-15T21:56:00.000Z"
   },
   {
-   "t": "조희대 탄핵에 청년들 헌재 앞 ‘맞불 회견’…대학가선 “과잉 대표 경계해야”",
+   "t": "여권 지지율 최저치에도 ‘반사이익’ 20대 못 끌어오는 국민의힘",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aSkZLTG1HTnJqZkRQNWctbms0d3FnT05DTjk5VTBKalJ4VzZtVTZBZTcyWW01UHdVVkUwOUNVenFmVE9ISkRYQWVmMXJoSmpRcHV2MjVzcEVEOVRiZE96SEhlb0ZlbHhSWVVCZ0VOYjdfUQ?oc=5",
-   "d": "2026-12-15T08:59:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04NUd3bEh1c2gzRGtOYXp3T3VaeHdmSWxDc3ljQ1ByU1F6VU5xR1I2dHFfamRCUlQ5Y0labzBCWHpLQ2tETUZoTEs4YVF5Y1NadUhtU0F6Ym82bjVxRG5kN1lBbm12YnZ5eWc?oc=5",
+   "d": "2026-12-15T20:00:00.000Z"
   },
   {
-   "t": "한동훈, 에코백 맞고 넘어져…경찰, 70대 여성 ‘폭행 혐의’로 수사",
+   "t": "주요 대학 총학, 여야에 ‘조희대 탄핵’ 공개 질의…집단행동도 검토",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SRFBuaURoLUdOT1lwWUZUQkh0cXpRdWhpRS1ob0l4bUoybXlwLW1iT2tNX0dXc0FHSF9hMlExRzlwT0ZRU1loX05RZlkzeHJMakFPYzdVRVRTd2o1amJlNGQ5RW4?oc=5",
-   "d": "2026-12-15T13:13:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zc3ZYdkdCZjNmWmlCVVFRYmpTR29pbzRBM0RXWkZydGgxTTdWcUJuandpZmxaTTZQQW5CZFV2WjFJRnp5akFaN2V4cWZxVkIxaExRdDh2SEJrQ1pwZzFKczBuVV9KMEFQRHV3ZlVkU2NLUQ?oc=5",
+   "d": "2026-12-15T07:04:00.000Z"
   },
   {
-   "t": "민주 등 5당 ‘조희대 탄핵소추단’ 구성…심판절차 본격화",
+   "t": "김혜경 여사 명품 논란에 이 대통령 “남대문시장서 산 팔찌”",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NNVF5bEdrNDdrSjlHem94aTRMZTIyUDFLWElsSHdEbEZaVHJLV2MxazRhbWQwY1pKbEM2dVpfMmtOUEFGdjNYUHlpa2xyT3JyelZJRWxsWUlxSm9uVTdBdU93WTVhbks3cGk5ZTRldlpNSFVq?oc=5",
-   "d": "2026-12-15T12:30:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0RjhIOEhWX1BGNlcxNkhXSDFoc0FXeThQaDBvU2E2YjVEVzBsQjMwUm9rSjhqWUVuT3k1MjlPS2JITGlCM0U5Tm9tOVcxNjZpS2xTNlVTMjJSVFJ4V2tBMVRZVmUwcm5PQXhv?oc=5",
+   "d": "2026-12-15T22:35:00.000Z"
   },
   {
-   "t": "[속보]‘진술회유 의혹’ 박상용 검사 “면직 통보받아”",
+   "t": "[뉴스분석] 한준호 임명에서 드러난 당·청 무기력…결국 이 대통령 ‘1인 집중 리더십’ 문제",
    "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3ajRtRE45UmxXQXd5WUJpUGpkczBrYW9RQjRvaDFyT2NER1FkcFVkYWwyN2JRMGlLTkhFLUNHOWJQbGxGRDVmakRRd1I5cVFzbnJjVkNjVndHQdIBX0FVX3lxTE1NcXJ4Zl90OGc4MlRzUWd2ZjhPVm42UkJmOWxsaW9ER1F3blljQTVrY1dTNnpiWEhDMDlVUHhCYXpxb0p4OWlqRnQwS0dpd2Y2TkdtdHNsY1RnWGpsbHhZ?oc=5",
-   "d": "2026-12-15T07:54:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zd2JKajVPLXdUSEdxYUllSDNyakJVNGk4WGN5eFpwS24yUVNFY2RGd0ZwZDZhRzI4c1IycEhTTFhRRkI1T1YwWnVHTDFCTFN6bEVWQ3BEd3FRd9IBX0FVX3lxTE5keGFpSkVZQWRGc1FtdTdMZ1E1eERXdXc0cmlORUQ3ZGpuZHZYTU0yVEJEc2IyRFUyajJJaFJKd1lWTFhZNXd0N1FlZ2J1bldQSXZ3RU1Pc096YVhiVnZz?oc=5",
+   "d": "2026-12-15T21:00:00.000Z"
   },
   {
-   "t": "[강남視角] 인사청문회 유감",
-   "src": "파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jalE3bDBKRGxLWE5BUkk5bkdXdnZDWDRocGdyU0VYV1RjcGJSOGNYcmVWdVJ4WnZiRFFtY1RweWZJTU9KOGo3S3dBZWJBeHBIcGs1NEliM0ZlZw?oc=5",
-   "d": "2026-12-15T10:11:14.000Z"
+   "t": "한동훈, 영남대서 폭행당해… 탄핵 반대 집회 중에 ‘봉변’",
+   "src": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNanl3WXhNb2YyTmNMejlVX2xjb19sS0R4WVI2dmEtNjVNbGVLV0xHWUZqSVBVZUx5c25DWkhJa1JvOGhNN2F4MXFaTzl4anA1UktBQmNnb2I4SWlwbzY1V2hRdW8wSW9fVnBzd0J1VDhVN0YxcmRlMU92TmlRLVBQUGlwWGl0Zw?oc=5",
+   "d": "2026-12-15T09:14:00.000Z"
   }
  ],
  "week": [
