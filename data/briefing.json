@@ -1,7 +1,7 @@
 {
  "date": "2026-12-19",
- "slot": "morning",
- "updatedAt": "2026-12-19T01:09:23.786Z",
+ "slot": "afternoon",
+ "updatedAt": "2026-12-19T08:59:43.312Z",
  "slots": {
   "morning": {
    "at": "2026-12-19T01:09:23.786Z",
@@ -119,82 +119,199 @@
      "d": "2026-12-18T16:40:00.000Z"
     }
    ]
+  },
+  "afternoon": {
+   "at": "2026-12-19T08:59:43.312Z",
+   "economy": [
+    {
+     "t": "이 대통령 “한은 독립성, 지방 이전 예외 근거 아냐”",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MdDRJWjVOUjF3eGFzS0xCUVBabWJSSW9Ya21CVEs4U1N6NlNuQ0RQS0cydW9rbnA5LUlpNFJoNXlvamo0WFVUWm9sakJXVWtONU14SGI4MTRSaGl4bWgyY1A2YWxweEJtNzZNT1RscTAtVHFE?oc=5",
+     "d": "2026-12-19T01:57:00.000Z"
+    },
+    {
+     "t": "버티면 어떻게든 되겠지?…비트코인, 버티다 물린돈 '538조' 최악 “악재 더 남았다”",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53Nkc5d2hzWHVURVZHUFRQVmZXWXJ2V3huZXdiSDJHc1U3UUxWS3BkRVdLVl9scUptRnJVWkJjUnk4TnZ4cl9NODlVY3JJdw?oc=5",
+     "d": "2026-12-19T05:11:28.000Z"
+    },
+    {
+     "t": "美 추가 수출규제 대상에 대만인 설립 등 日기업 3곳 포함",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QTkRHdklITkFnbGpySEkwaVJMcjNSQURoYlBZblpEV21mZllLaHVNN1doVnJERnRlRUlvb0JfYmlmSXlmaW9JWk5BTHBUUGxXTHV5cENzVVo1YTDSAWBBVV95cUxNcTZBQWdacHZHUVc0WkxpVF9GWGZRalMzSzlZbHoxaC1hcTJkTmNrQ05YQnhOY2RldWZ4cWEwUzRVQU54b2owRFNsQWtvcHBsQ0lBRWtUZlNtbG0yTUhYSnU?oc=5",
+     "d": "2026-12-19T06:19:03.000Z"
+    },
+    {
+     "t": "VI 18만회·사이드카 100회 넘어… 증시 안전장치 손질 목소리 커져",
+     "src": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEhxbkN2b1l1SWgtUVU4QlAtZFBEajVIS2g3WS1QS1o3X1V5UGZBSDN2QXdpMEUzS1l6Q3JSWk5GendsdlN4U01aLXNqVmM4NUJSOXZPOVFTY3BmWEFWMmRMZk1UbkNOd2xWRElVcnNkS0xFRGRWeVdNVTRvZTJCSTNzUjdMWUJS0gGcAUFVX3lxTE1pS2ZPQUlNallkRmh6WWhCV3RmMWc5RzNhdm1pQ1NXZ19vR2JHU1FnSkhodzF1YzFyV2JNRklMY3VEYnYxMUotalZ4SWxZOGYtZkRJTmxKOW9DNE0wNFJZTGhpYkFKUDlRSWdLR2RSTmxwQ041dFhsR1NPUlJaWGlWTW04Z004TFFpQWFPRkRuTGlHRU1iMUZmWDFfag?oc=5",
+     "d": "2026-12-18T21:00:00.000Z"
+    },
+    {
+     "t": "대한항공, 통합 후 항공편 다변화...독점 우려도",
+     "src": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzNTVYTWxELWxXaThrQUQ2SEJkNVRjVEtsSXV2aG96cUMzOXRELVdMR2IwV1pXTV8wSmN4Y1lHczU3bzV3S3RnWC1meGd2WjM4LTF6NGdHZUxCUHg1VEE?oc=5",
+     "d": "2026-12-19T00:07:00.000Z"
+    },
+    {
+     "t": "코스피, 종일 등락 반복하다 약보합 마감‥코스닥은 소폭 상승",
+     "src": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02UFBuT0N0U0ZObWl4bGVPUHZxNUJsaERHa0NocF91R0Q0SUZuWHhnMEFoZnloQzExU2FWSzVfZzUzcDNUYWxjWHNManpXSkxJNVhxY2dJWTRTR1V5MXhueExyalpGUkFjbE0xNmZJaXE3Z3F3MHfSAXZBVV95cUxNTlN1SmhDd3VtWk5nVzQxQTJkbTUtdmY1UUdweFk2Vks3LThuZjJSU3dVV0xNYms5Tm4xbEJoMVo0VjY1LUdLeElNWWVEVFExbTg0NzRUUVlsc2dNZG8yRFZ0VFQyYWVHVHZremtUVE9ZOTdaR3N3?oc=5",
+     "d": "2026-12-18T07:19:28.000Z"
+    }
+   ],
+   "stock": [
+    {
+     "t": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tTVVxeVV1cWtfeGp0aGljTklSbmROX2RLeWg4a3R1cGRGWTVIcXEySFVySDRnWC1JSklKdGQyZkhCZHZiWWJyeUJpS0pQX2JNMkg3TGQ5RUlYQQ?oc=5",
+     "d": "2026-12-19T07:27:59.000Z"
+    },
+    {
+     "t": "앤트로픽, 상장 한달 만에 시총 2조달러 돌파...주가 저점서 두 배로",
+     "src": "AI타임스",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TSDJFaDZhTmNkcTNoMEVMTVZOSVJXTFFOblFjbUhzeVRWbllNLXVEV2dWTjBlX1lRc1gzZGdPQjNKeV9MNWI4X185V29VOUtkSXJuZlFOSDFPZFU3YkdsdjUtdHZmT3FoYkE?oc=5",
+     "d": "2026-12-19T07:29:29.000Z"
+    },
+    {
+     "t": "앤트로픽 주가, 지수편입 기대에 13%↑…스페이스X시총 턱밑추격",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ObmZ6MDhMQTZlR19IdzhmRkxmSjVTbG9sOUdjZ2d3SDVRd1QtOE5GQjZ2RHdNY0VaWU1FOEozOENhRUlTaUdyS0RZdTlBNUVBZVM1VlN1dHpxWU0tal9ycNIBYEFVX3lxTE1ObmZ6MDhMQTZlR19IdzhmRkxmSjVTbG9sOUdjZ2d3SDVRd1QtOE5GQjZ2RHdNY0VaWU1FOEozOENhRUlTaUdyS0RZdTlBNUVBZVM1VlN1dHpxWU0tal9ycA?oc=5",
+     "d": "2026-12-19T01:11:32.000Z"
+    },
+    {
+     "t": "[이슈+] 美·日 증시 반등하는데 코스피 ‘롤러코스터’…연말 ‘산타랠리’ 올까",
+     "src": "에너지경제신문",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKM0w2OTlTZXQtZ2NkSnR2NGNHUnJMWmc3Q2VZN3hETlBmTnBCbnBrLWUyaTFmY2w3RE9ZeVNyUVBEZm1JcGFsdU9GZWZRNTQzdFdXQVlpbjNJUXdqSllYMXZ3?oc=5",
+     "d": "2026-12-19T06:38:34.000Z"
+    },
+    {
+     "t": "5개월 새 주가 170%↑…지씨지놈, 해외 사업 기대감 '쑥'",
+     "src": "데일리팜",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE11c2FXeU4xVmZTaG9uWTgydkd1UkJaa0NZZVdCZUxERUlEMGxGMENUNjdUTWdrenFRVG9zSVYwN0VUMXQydTY5M2QzQl9YcW1vMk9RRU53?oc=5",
+     "d": "2026-12-19T01:45:16.000Z"
+    },
+    {
+     "t": "“증시 반등땐 다시 반도체?”…반토막 난 삼전닉스 노리는 개미들, 이게 맞나?",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BQUc4SWZHZE1QRUpXYVJTalp6dHI2bW8zSVE1QkJUWFltNDVqOEdHWlk4MEV6SEl0MDVpb1cyOTVsOFF6SVZoYktLUzV0QQ?oc=5",
+     "d": "2026-12-19T02:40:00.000Z"
+    }
+   ],
+   "news": [
+    {
+     "t": "골프 대신 ‘라이브러리 바’…한미, 트럼프 사적 공간서 ‘즉흥 회담’",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uVjgxblpuVXhqZzZvcGFGVGhsaHgtTVkxdmNwanliRy11RWtyLVdjZW91WGRsZG5XOVFCSThzellhUFJYSEFzbGs5Um1EZmtXMVVWbFNpMG9zczBzVzl3NUtVN3ZobUxzX0Vn?oc=5",
+     "d": "2026-12-19T07:08:00.000Z"
+    },
+    {
+     "t": "이화여대·성균관대·중앙대도 ‘대법원장 탄핵 규탄’ 학생총회 추진···GIST도 시국선언",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ycDFVcXdRNlRoVHVVNGJEXzlla3BjTVBEYkk3cHJvS0FGU2JrMmFXUkhaandHOG1zZUoyblRHNkYxZTk5ZnR5ZG9zUTR4Mml4WTdZX2FWNUVqQdIBX0FVX3lxTE4zS2g5UGJWX0V4UXZHTlltUF9FVElBSk1PaGdwVTBoVmVmT1VkM2dJT3I1b3RFR2V3ZXRyTHBQNU9LT2ZoLWhaNjUwS0U2QjhrbnFDaGlYZnBqODZkaXlz?oc=5",
+     "d": "2026-12-19T05:49:00.000Z"
+    },
+    {
+     "t": "하루 새 기온 7~9도 ‘뚝’…전국 영하권 추위",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZS2RwVms2dlFvMTduY0dkaFI2Q2Jlcm91VnRnTWtpSDRaQU1kSmJud1A2UWhtZzJwS2k4Yk5KYU5IcFN1ZEZwVkFieHJqQjRNTzhnZnFLVWNkdTdya2pnM2VTa3p2bjhJRGpUMA?oc=5",
+     "d": "2026-12-19T04:11:00.000Z"
+    },
+    {
+     "t": "헌재소장, '무분별한 탄핵 방지제도 필요한가' 고교생 질문에 답변 피해",
+     "src": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZenpmT2dUR3d2ck9Rd284MUpFWHFIeXo0ZktMYWdpVk1mWTZsWmV5dmdnXzJGV1hkQmtqb1dhUE00b3J2MzcyaGNQV2N0eFNfZWFTa3NUSU9WdFlnRXl5eEJtN1ZLT1RyM1NUTlJQdGNwTG1QVTNyQtIBeEFVX3lxTE5NV0hhLUdxYXFJamZxa2RqUWxFcUc1TXlBR2ZCOXRuR1M4LWJHVEFoaGNqSmxpb1VfUTdvYlRfRXhNa01mcGo3aVNBVXQwS0hCVy1VVzdHZlg3QVhFUmdTUDJVOGZ2MUJJM1ZhelBxYTdMQWt4N3VkeQ?oc=5",
+     "d": "2026-12-19T05:34:10.000Z"
+    },
+    {
+     "t": "민주당, 내일 탄핵 법률대리인단 발표…“조희대, ‘전관예우 대리인단’ 선임”",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNEg3MmdSZlNUXzU4azNaOHNyblAxSHpuTDYwN1ZFbnJkejlWWmV6eF9uM0JEQzdiZnkzdms5NjFiWmI2NHFPckloSlJieUZXcHc5T2JpUUgzSXM?oc=5",
+     "d": "2026-12-19T04:11:00.000Z"
+    },
+    {
+     "t": "與, 이 대통령 ’강금실·홍익표 임명’에 “환영…성과 기대“",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtclRUYzFYckN4eXFURVpYZVdwbUN3YW9aY25jZDlSb0ZmUVN3NmJCVXpUOEEzU0NuQk1pTXB6X0JtUllXTVkzNTNYMXoxczVJMnVSUWNLekpEUlFYbDVPMGZjRkZpTlE?oc=5",
+     "d": "2026-12-19T08:40:00.000Z"
+    }
+   ]
   }
  },
  "economy": [
   {
-   "t": "이 대통령, 한국은행 반발에 \"지방 이전 협조하길 바라\"",
-   "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFNlhMaGFlS2JVMWdhNm5CUHp0allfVUxCZ0FMMTU1TTM3anlrUFNjM0RjZFVNT2lhY3Jpc3dXRU9jY3lUUElvcWZ4TkJZSWJVNEplQW1QaW1jaW9NZWMyTVRLTEZqUExTQW5QbV9yakNpYW1VUnBZanFB0gF6QVVfeXFMUFRWZ0xONk53VVdsV29SM2hoZ1dTLTV5U2hQOGFKc29xR0hiN0ZzUUhVMFVUSG9Ybmp3UkpIRGE3cVp2YlNTNk9XNHJuTG44SkhJd0ZQQV9YN1VlbDFOT3RoenZSaFlQeU9wN2I5YzY4TnNUVjVpLXlyUFE?oc=5",
-   "d": "2026-12-18T21:15:14.000Z"
-  },
-  {
-   "t": "백악관, 정상회담 30분 앞 “한국, 알래스카 LNG에 500억달러 투자”",
+   "t": "이 대통령 “한은 독립성, 지방 이전 예외 근거 아냐”",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3TnVVQUs4anR4b0JMZ3VPV0hEWXdwV1dsRklxYlNZX3B3b1dwWjBIMnFBTjl2bDM3V2VZb1lIUFBQSHNZbG9sQ3RKQUpFQTJ6TlBzRzVmWkpKTkFFZmJJRWRvN2hWQjZIT1hJRFExdw?oc=5",
-   "d": "2026-12-18T22:19:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MdDRJWjVOUjF3eGFzS0xCUVBabWJSSW9Ya21CVEs4U1N6NlNuQ0RQS0cydW9rbnA5LUlpNFJoNXlvamo0WFVUWm9sakJXVWtONU14SGI4MTRSaGl4bWgyY1A2YWxweEJtNzZNT1RscTAtVHFE?oc=5",
+   "d": "2026-12-19T01:57:00.000Z"
   },
   {
-   "t": "서울·경기 일부 토허구역 재지정…초강력 규제 6개월 더",
-   "src": "KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05QUdjeGhjOHJHQ0I5R3hHYUlsTkxKVk11alFDYnNiWVpJd2FqeHRZWWluaTIzQnBfMnpiTnRoUU9UV3FJQ3RDZEpMQnJ2X1NFYjdjZUdGYTZNTkx4ckR3Z3o4NkN4Zw?oc=5",
-   "d": "2026-12-18T12:32:00.000Z"
+   "t": "버티면 어떻게든 되겠지?…비트코인, 버티다 물린돈 '538조' 최악 “악재 더 남았다”",
+   "src": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE53Nkc5d2hzWHVURVZHUFRQVmZXWXJ2V3huZXdiSDJHc1U3UUxWS3BkRVdLVl9scUptRnJVWkJjUnk4TnZ4cl9NODlVY3JJdw?oc=5",
+   "d": "2026-12-19T05:11:28.000Z"
   },
   {
-   "t": "美, ’젠슨황 내연녀 회사’ 메가스피드 인도네시아 법인 블랙리스트 추가",
-   "src": "연합뉴스TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IYmlSU0c1dG40OHZYN0pLRzRkQnJ3NzZFMzhxY2F0WmRiOWxjQThocGZlZll5c2FZUU5CWHpycUozaGpacVhGUGNVRTgtb3ZqQzdQUElKX3pndk5FNGtlYkdFUVBHTXM?oc=5",
-   "d": "2026-12-18T20:09:00.000Z"
+   "t": "美 추가 수출규제 대상에 대만인 설립 등 日기업 3곳 포함",
+   "src": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QTkRHdklITkFnbGpySEkwaVJMcjNSQURoYlBZblpEV21mZllLaHVNN1doVnJERnRlRUlvb0JfYmlmSXlmaW9JWk5BTHBUUGxXTHV5cENzVVo1YTDSAWBBVV95cUxNcTZBQWdacHZHUVc0WkxpVF9GWGZRalMzSzlZbHoxaC1hcTJkTmNrQ05YQnhOY2RldWZ4cWEwUzRVQU54b2owRFNsQWtvcHBsQ0lBRWtUZlNtbG0yTUhYSnU?oc=5",
+   "d": "2026-12-19T06:19:03.000Z"
   },
   {
-   "t": "공공부문 부채 2000조 육박…작년 부채 GDP 대비 70% 넘어",
-   "src": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UQllrcGtZRGRWR1E5YWZpMVBHQS1VMG04aW81WFVtY2hZN2JFdjVVeUF1SEZCSGdTc2p2VXNIQzhjbFNDbEZveTZuMEZ6dnR2QjRiNGFQTnVOQQ?oc=5",
-   "d": "2026-12-18T08:49:12.000Z"
+   "t": "VI 18만회·사이드카 100회 넘어… 증시 안전장치 손질 목소리 커져",
+   "src": "Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEhxbkN2b1l1SWgtUVU4QlAtZFBEajVIS2g3WS1QS1o3X1V5UGZBSDN2QXdpMEUzS1l6Q3JSWk5GendsdlN4U01aLXNqVmM4NUJSOXZPOVFTY3BmWEFWMmRMZk1UbkNOd2xWRElVcnNkS0xFRGRWeVdNVTRvZTJCSTNzUjdMWUJS0gGcAUFVX3lxTE1pS2ZPQUlNallkRmh6WWhCV3RmMWc5RzNhdm1pQ1NXZ19vR2JHU1FnSkhodzF1YzFyV2JNRklMY3VEYnYxMUotalZ4SWxZOGYtZkRJTmxKOW9DNE0wNFJZTGhpYkFKUDlRSWdLR2RSTmxwQ041dFhsR1NPUlJaWGlWTW04Z004TFFpQWFPRkRuTGlHRU1iMUZmWDFfag?oc=5",
+   "d": "2026-12-18T21:00:00.000Z"
   },
   {
-   "t": "[뉴욕마켓워치] 산타랠리로 기우는 월가…주식·달러↑채권↓",
-   "src": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1yZ19ETGJoNkpzR05DWFhpeXl2Slp4YjNTMTBGRFN6V3ZjSTFpWFpjOHVQUTlMemYwdjJUR3Fjc1hOMmtzZndpU0ZHbmlVZXNQckdhUko2bmgxblV3cmpIcTZZeFo0TkVXUkxwV2VlVkc?oc=5",
-   "d": "2026-12-18T23:32:44.000Z"
+   "t": "대한항공, 통합 후 항공편 다변화...독점 우려도",
+   "src": "YTN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzNTVYTWxELWxXaThrQUQ2SEJkNVRjVEtsSXV2aG96cUMzOXRELVdMR2IwV1pXTV8wSmN4Y1lHczU3bzV3S3RnWC1meGd2WjM4LTF6NGdHZUxCUHg1VEE?oc=5",
+   "d": "2026-12-19T00:07:00.000Z"
+  },
+  {
+   "t": "코스피, 종일 등락 반복하다 약보합 마감‥코스닥은 소폭 상승",
+   "src": "MBC 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02UFBuT0N0U0ZObWl4bGVPUHZxNUJsaERHa0NocF91R0Q0SUZuWHhnMEFoZnloQzExU2FWSzVfZzUzcDNUYWxjWHNManpXSkxJNVhxY2dJWTRTR1V5MXhueExyalpGUkFjbE0xNmZJaXE3Z3F3MHfSAXZBVV95cUxNTlN1SmhDd3VtWk5nVzQxQTJkbTUtdmY1UUdweFk2Vks3LThuZjJSU3dVV0xNYms5Tm4xbEJoMVo0VjY1LUdLeElNWWVEVFExbTg0NzRUUVlsc2dNZG8yRFZ0VFQyYWVHVHZremtUVE9ZOTdaR3N3?oc=5",
+   "d": "2026-12-18T07:19:28.000Z"
   }
  ],
  "news": [
   {
-   "t": "트럼프 “무역적자 용납 못 해”…주한미군 철수 가능성 시사",
+   "t": "골프 대신 ‘라이브러리 바’…한미, 트럼프 사적 공간서 ‘즉흥 회담’",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YQWNQNmdaY0t3YS1WU0t3cDVBMnZDZ09rYzRRc2N4QjJWT0kzZWxxYkhfNlF5RFFKVVVydnEwUG00RGUxMWFuZmJGZDVFYlBNV0hSVjZaaWZVdUE2U3d5bG9oVUJmNUgwcldMM1FFbw?oc=5",
-   "d": "2026-12-18T23:07:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uVjgxblpuVXhqZzZvcGFGVGhsaHgtTVkxdmNwanliRy11RWtyLVdjZW91WGRsZG5XOVFCSThzellhUFJYSEFzbGs5Um1EZmtXMVVWbFNpMG9zczBzVzl3NUtVN3ZobUxzX0Vn?oc=5",
+   "d": "2026-12-19T07:08:00.000Z"
   },
   {
-   "t": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
-   "src": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZldHRU1lRzlNak45aFh6WnB1UVhuQktaTlctSmRLWmkwblFRblJkRE90Ny01U0ZMSVd2cVphM1N4MHUwSjJDUHZmZl9aWkJZVE5mcUNDdTZhV0pIVm51WnR2RkVEdG8zOGhwamJucC1xYWlib0kwRjJuVlAteUNTclZaWFJLNXd2MUNIZDFaVnc?oc=5",
-   "d": "2026-12-18T15:39:00.000Z"
-  },
-  {
-   "t": "‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대",
+   "t": "이화여대·성균관대·중앙대도 ‘대법원장 탄핵 규탄’ 학생총회 추진···GIST도 시국선언",
    "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5",
-   "d": "2026-12-18T07:59:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ycDFVcXdRNlRoVHVVNGJEXzlla3BjTVBEYkk3cHJvS0FGU2JrMmFXUkhaandHOG1zZUoyblRHNkYxZTk5ZnR5ZG9zUTR4Mml4WTdZX2FWNUVqQdIBX0FVX3lxTE4zS2g5UGJWX0V4UXZHTlltUF9FVElBSk1PaGdwVTBoVmVmT1VkM2dJT3I1b3RFR2V3ZXRyTHBQNU9LT2ZoLWhaNjUwS0U2QjhrbnFDaGlYZnBqODZkaXlz?oc=5",
+   "d": "2026-12-19T05:49:00.000Z"
   },
   {
-   "t": "호남·3040 돌아섰다…지지율 최저 결정타 ‘한준호 임명·조희대 탄핵’",
+   "t": "하루 새 기온 7~9도 ‘뚝’…전국 영하권 추위",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tYl9PMUo5WmZyZTFYS0hQMUQ3ZGpDQTdwWnFjVFVHaDhlQ1ZfQXVwVHRBdlF6RnoyZmpaSUVfWWFrOHprNHdzQVpzRWtydVBuekZCNlhfMV9pVERCT0lMekxYZ29vYnJjRFBjTXpkOERURTZa?oc=5",
-   "d": "2026-12-19T00:03:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZS2RwVms2dlFvMTduY0dkaFI2Q2Jlcm91VnRnTWtpSDRaQU1kSmJud1A2UWhtZzJwS2k4Yk5KYU5IcFN1ZEZwVkFieHJqQjRNTzhnZnFLVWNkdTdya2pnM2VTa3p2bjhJRGpUMA?oc=5",
+   "d": "2026-12-19T04:11:00.000Z"
   },
   {
-   "t": "주말 내내 추위···일요일 수도권 제외 전국 곳곳 비·눈",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10akY4cl85R280dmFwOWl6WFREaU1IWkdKMmY2dm9falVFSjQ0emgwOGUzeWo0c0RGYldRRnF1OWtXOVBRYzQxY0FDNTNXRWhiSlZUMmpDSFJEQdIBX0FVX3lxTE4zNkpka0NjRnBOaFFDSnprR19JMUI0TXBVM1h6SFNjU1kzZnYwc0N3WmN2RXlxY1dCR2dhMmVPQVdTSmVud2xPR0NmUUpqTlhtMFFaT1N4bFFjR0RKUlE4?oc=5",
-   "d": "2026-12-19T00:21:00.000Z"
+   "t": "헌재소장, '무분별한 탄핵 방지제도 필요한가' 고교생 질문에 답변 피해",
+   "src": "MBC 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZenpmT2dUR3d2ck9Rd284MUpFWHFIeXo0ZktMYWdpVk1mWTZsWmV5dmdnXzJGV1hkQmtqb1dhUE00b3J2MzcyaGNQV2N0eFNfZWFTa3NUSU9WdFlnRXl5eEJtN1ZLT1RyM1NUTlJQdGNwTG1QVTNyQtIBeEFVX3lxTE5NV0hhLUdxYXFJamZxa2RqUWxFcUc1TXlBR2ZCOXRuR1M4LWJHVEFoaGNqSmxpb1VfUTdvYlRfRXhNa01mcGo3aVNBVXQwS0hCVy1VVzdHZlg3QVhFUmdTUDJVOGZ2MUJJM1ZhelBxYTdMQWt4N3VkeQ?oc=5",
+   "d": "2026-12-19T05:34:10.000Z"
   },
   {
-   "t": "[단독]美 “전작권, 조건 충족돼야 전환”… 韓 “시기 이견 없다”와 온도차",
-   "src": "동아일보",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDOE55dThndkhJeFFDSFVHcDBuMXdnLUxmMmFoMnplWk9rTkZ4bV9NVTJoWnpOWU1uYkdWN0JqMFYtMERnXzZ2WUliYm94Nml3cGJKb3lDUHZ2S2xpM1ZVc19OUGN5OFVJMG5xNzV4MzZxMzBGdGNj0gFmQVVfeXFMTWU2eUloSzhjWTJaRWNfRGxUcDBaaGk4V3dCb1VCNTc3UFE5ZHl4Ql9MNmV2M2F3aWtzVFgwbGxWRUl1SDRzRWJULW5JQTFUVGdSWjk0anZHTE9xR2FXTkc5SHUtZDV3?oc=5",
-   "d": "2026-12-18T16:40:00.000Z"
+   "t": "민주당, 내일 탄핵 법률대리인단 발표…“조희대, ‘전관예우 대리인단’ 선임”",
+   "src": "KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNEg3MmdSZlNUXzU4azNaOHNyblAxSHpuTDYwN1ZFbnJkejlWWmV6eF9uM0JEQzdiZnkzdms5NjFiWmI2NHFPckloSlJieUZXcHc5T2JpUUgzSXM?oc=5",
+   "d": "2026-12-19T04:11:00.000Z"
+  },
+  {
+   "t": "與, 이 대통령 ’강금실·홍익표 임명’에 “환영…성과 기대“",
+   "src": "연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtclRUYzFYckN4eXFURVpYZVdwbUN3YW9aY25jZDlSb0ZmUVN3NmJCVXpUOEEzU0NuQk1pTXB6X0JtUllXTVkzNTNYMXoxczVJMnVSUWNLekpEUlFYbDVPMGZjRkZpTlE?oc=5",
+   "d": "2026-12-19T08:40:00.000Z"
   }
  ],
  "week": [
