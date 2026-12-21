@@ -1,7 +1,7 @@
 {
  "date": "2026-12-21",
- "slot": "afternoon",
- "updatedAt": "2026-12-21T10:18:34.607Z",
+ "slot": "night",
+ "updatedAt": "2026-12-21T18:50:44.148Z",
  "slots": {
   "morning": {
    "at": "2026-12-21T01:04:58.148Z",
@@ -236,82 +236,125 @@
      "d": "2026-12-21T07:54:00.000Z"
     }
    ]
+  },
+  "night": {
+   "at": "2026-12-21T18:50:44.148Z",
+   "stock": [
+    {
+     "t": "코스피, 5,300선 턱밑 마감…현대차그룹주 강세",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9VSTNCMmlKXzVZbkZ1VnNaVnJVRVdfOWxXR0gwMVozRG4wX08teVBCdC03SkFyNm5keDR4S2tHZEQtRjEyU2pweUpadFZMNnNjUkVQWHM4UEF6ekRiYnhGUEYxTjRHaGM?oc=5",
+     "d": "2026-12-21T07:57:00.000Z"
+    },
+    {
+     "t": "유럽증시, 산타 랠리 기대감 속에 일제히 상승… 방산 3.5%↑, 자동차 2.3%↑",
+     "src": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aUENnemM5TWJMbHl0Y2NvRDF1U2JqXy1KZXpDU2tGU1hZYU1JS1NNN1p1ZUtSMldIV2pDUnlHd2lPVFh2UkJoNjl3OXZZWXpNMFlldHhTLWZQN1hF?oc=5",
+     "d": "2026-12-21T18:11:00.000Z"
+    },
+    {
+     "t": "코스피, 뉴욕증시 훈풍·수출 호조에 5290 마감…현대차 15% 급등",
+     "src": "더나은미래",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9pOWtBRjJkMkFNcWktZFEyaW5CWHBGbXlnQ2tVMi1OTWxSOXVmckVWeFlHNkVnWGswUlQydGkzMFlCQVFsNG1DR0loaUdsUDU0ZUE?oc=5",
+     "d": "2026-12-21T08:30:00.000Z"
+    },
+    {
+     "t": "현대차 주가 오늘 급등한 이유는?",
+     "src": "Investing.com 한국어",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Oa1JhUHJDWWw5cVF4TmNXcEc2MURfdGY2ck1QTnl0LXQ0T3pBbzJUOGVRME1hZ2R2VDR2aHVlR0p0MkFzNHpKb1RuM21DSHJpbl9TeWIxRGNuek91Ni10VnJyTVFKZUlWUDZxVXdQVW9qTWdGSzU4?oc=5",
+     "d": "2026-12-21T05:42:00.000Z"
+    },
+    {
+     "t": "내년 ‘9천피’ 다시 볼 수 있나요?…반도체 잘나가도 주가 반영 미지수",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02QmEwV2NpdGx1bi1zc3Bnd21hOUdSbVNPM2pNX3NlcENfTzFlYU1QZktnS0QxaHRzS0ZKOEtTcUdtaEVyS29zSVJ2b2xwaFQtR2Vsakd3V2dFTVNGaUVlYkF1Q2NfVkk?oc=5",
+     "d": "2026-12-21T11:09:00.000Z"
+    },
+    {
+     "t": "뉴욕증시, 기술주 강세에 상승 출발…나스닥 0.73%↑",
+     "src": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTVh1QndsS0EtYTlqYzYyTmpwTy1pQ3FILXRLaDdwSUVyVTBfZnFoRGJPNjFoa1Jnb3pWWTVjQS1nSXFmNXBlcjJzOHozSk1FRUZJYkRKSW10YTBwamZOT1ptbUpuTnRCS2NRZHV5ZlRrNm1Jand2ckh0aUM2dWlDZ25MU1VjcEdRWDVhSERJOWtQcUxucUotOHN2ZTV2UdIBsgFBVV95cUxNb0w5bGNlZFJVUE1wX3hxTFo0Q1l6NHBkcmxSdmx5TWxRaENiNE9iLUhPWlFXRzI2ekxOcnNJdF8yVDQxQS1UVTZfeWVGU3ZmazB5MWd3S3FsTzBJbDY0dm02VXpvWkVVZ0N2SVpsX0tnUDRUMDIyUnItNEMzQXpja3hFOTNuc0I4cTN0NGZJM05aUEphQmpoNzdmdDF1cnhmc2dUSjZvYU5rWk90enh3LS1B?oc=5",
+     "d": "2026-12-21T14:48:00.000Z"
+    }
+   ],
+   "news": [
+    {
+     "t": "‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5",
+     "d": "2026-12-21T14:33:00.000Z"
+    },
+    {
+     "t": "최민희 ‘당원권 정지 2년’ 확정···정청래 “나도 표적, 대비하고 있다”",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBelVvZ1BVbjJFSWVTc294QUw3bUc0S1ZjckFQYjBYMmlBVDhXOG9GUUE4YXhtMDlNdmVDYmFKXzFPVDJ6ZnZJVXJVRnhCdDBrenJBQkVzSTdRQdIBX0FVX3lxTE56alpYSDlzYzRiaEFzNExfWTE3Ni1CVEFMdGF4TWFJUUZBa2J6WDVLRUpObVZOcVRxd1phS19vWXgxWkh2Q3RhYnNYY0NTaWxwNWNoUWhZaDFJR3FjdEJ3?oc=5",
+     "d": "2026-12-21T09:32:00.000Z"
+    },
+    {
+     "t": "한·미 정상회담 - 사진 | 멀티미디어",
+     "src": "대한민국 정책브리핑",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRQ2liMUxEUk5JYnF0Rmd1UnR4bWhUSlZDRTc5ZUYxeU9wYVpRYUw2aUZpT0RDOFo5N0w0WDl4cjZENHFxNGRhU0FhcDFrNzlPUWpNT3djUjFrdS0zbXlVV1RnZy1PdjVC?oc=5",
+     "d": "2026-12-21T04:16:22.000Z"
+    },
+    {
+     "t": "복무 기간 2배 ‘기술 부사관’ 도입…월 400만 원 유인책 될까?",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HRXpqVE43T3dVdUNwTGllMVNncWYxbkxic1liYzEyVWhSQlNzVjh5VzJFSjVDXzZuMlRKU1NtMzNpLWRLMnhVS213MTNhdFU1cHl6M0NrY1dzblU?oc=5",
+     "d": "2026-12-21T12:38:00.000Z"
+    },
+    {
+     "t": "조희대 측, 김상환 헌재소장·오영준 재판관 기피 논의",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTWpiVFJhci1tbmdVLWZGRDRFMmM2Unc2TkJUS0lKSmgyOFIzeW5ZeFE2RFg1UlJ5c3Y1Z1E1NjluMnNKX2xjMUJNandELVMtWDlPanM3NWZlTmRTZ3JpME9JVjd4RWM5d2JNQUp3ajJhLWpxQmxLZ3J6TWx3VzN5LUZCQy1SZ0E?oc=5",
+     "d": "2026-12-21T07:31:00.000Z"
+    },
+    {
+     "t": "온탕·냉탕 오가는 날씨...성탄절 밤부터 강력 한파·서해안 눈",
+     "src": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmd0gxTU9ubW9lS0Iyd0RLQWRzZzA5eTk0bGhGQjNWMmllSlVNcjh6dUxVSEwtSkNEemlILXVHSGF5bHdicVl2ZGdkcUhHZXYyR3pZbHFtaWhzN3ZnVUE?oc=5",
+     "d": "2026-12-21T15:48:00.000Z"
+    }
+   ],
+   "economy": []
   }
  },
- "economy": [
-  {
-   "t": "청와대 \"한은 임직원 반발, 국민이 이해 못할 것…집단행동 적절한지 의문\"",
-   "src": "JTBC",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zeVNDLTZQRUw1YXJOOFZyVWkzVWl5Z2xhSnhGRzFaZFdoMFZ6UnluMkxmb3JzczVxaU1HbHlYOG9EZUtIMHczNVZ2WkFOZmtpUWpzcA?oc=5",
-   "d": "2026-12-21T04:58:00.000Z"
-  },
-  {
-   "t": "미 상원, 중 겨냥 첨단 AI반도체 수출통제법 통과…“엔비디아 신뢰 못해”",
-   "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQWl6OF9ocWllMWZBZXJuLVFjU0xQWndWa0ZrY1d3aWFkTzM0N29pU0pPNUNqdW5oSkJ6TzJaVjc3QUpTbGFZM20tdU4zY2R5cjg5NUhQaDRIbWFUNVZ5Z0FUbU43UWZPUGpSdkFhQmRkRXRQY0V0WDd4c3RwVzN6eWpB?oc=5",
-   "d": "2026-12-21T05:24:00.000Z"
-  },
-  {
-   "t": "산타랠리 기대 키우나…코스피 2.7% 오른 5,290 마감",
-   "src": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rRHVWYVBDREF1dnY2ZURtN0hCWGFJMTJ2ZGpQaGV0cEdFdURJOVFnMTZ2Q01HSTBkRU9LTS1LWVZXX0Y3Zl9DUnBDSzlqTmJ0VDBZdWROZmpQdk3SAWBBVV95cUxNTnZWMVdvbEd4UUZ4YU9ZMHRBN3lPdmNaMmVFbDR0VFkyZDA1TUJBMC03aVV3dkhFbjkzVzVCYm1sVG9LNHI4dnZUUEFMN2lUQjNxUGZmQVB1Zk9TUGkyZzQ?oc=5",
-   "d": "2026-12-21T06:35:18.000Z"
-  },
-  {
-   "t": "현대차증권 1만 9,225명 고객정보 유출…“계좌번호·주소·전화번호 등”",
-   "src": "KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qSF84U3ZuVExqa3d0NUpTNFMwNWpObjA5WHpPd0xOcml3Nk9qWTMyOFFadnFqcFNmc0tsTkp0NUltSWZmSWIxVThPNTJnM1ZxbG5MMldJaFp6dWM?oc=5",
-   "d": "2026-12-21T05:22:00.000Z"
-  },
-  {
-   "t": "이찬진 금융감독원장, 지방 이전 반대 고수…\"정부에 입장 전달\"",
-   "src": "연합뉴스TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5teUZNSnNWT0o2OVpnX05JY0RXRHRlUU5YLUM3bGhiMFVwSnh0QkFsUzFVMHN4TmdGenhzcGMxUFRGekxPSnJDdkV0RUI2YWpGamplVmJEUXFDX3FBOE41LXRCSUVHQjQ?oc=5",
-   "d": "2026-12-21T06:28:00.000Z"
-  },
-  {
-   "t": "\"3년간 1억 모았는데 전셋값 더 뛰었다\"…30대 직장인 '한숨' [시장톡]",
-   "src": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iblJVczZYU21PT3FoanEyZkJUV0pGR2MtazhmT1BpYjRfZWJKaE9tTU8xZ2dFUTJBZUU0RnVvejFXNGlITVBDZ05ERVFKSWUtY25ObmFraUpLdw?oc=5",
-   "d": "2026-12-20T21:30:05.000Z"
-  }
- ],
+ "economy": [],
  "news": [
   {
-   "t": "KAIST·GIST·UNIST 시국선언··· 科技 인재들 \"민주주의 원칙 지켜야\"",
-   "src": "헬로디디",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhNV8xUzdWVnhMYmRURjEzNy1hNDBYOHFlSmd2WFpwTzVOMmJybWcyamZxV3c4U25aOGh0RlhFN3BySE1wRUkzTjk0bndxdmR0YXl0S3BWWGlEUzFpa2lVdDFqZ1BURFNxTXc?oc=5",
-   "d": "2026-12-21T08:30:00.000Z"
-  },
-  {
-   "t": "전국 법관대표들 \"대법원장 탄핵소추에 깊은 우려와 유감\"",
-   "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE43MjZja2xvLVhLLTBURDZIZEhTN25WZVdfajlYdDBVSVlnbkFBdlNtTXFEd3lkTGxiNFhmSW9mN013Nm5SVUNjZzhpQ3BoWmRyYmZLZlNDbFlpZkRmMEZrY3hKQnZLZ0xtWnJYYVlMY2E2NzBkS2ZYa9IBeEFVX3lxTE5lYW1udWdCdE9OQjlab2Zhd00xb1dpd25NaW9Qc0tUR3BiMmFUX1dvNGxHUXVMSjhTTGpFTEhKSnJicGpyQ3pSOEdVb2FrM1g1c09tS0JWekJJa1doVFFtVkpPZk5ldzkxXzUzT2xUbWYwQ25fcDhWbw?oc=5",
-   "d": "2026-12-21T07:07:45.000Z"
-  },
-  {
-   "t": "[속보] 최민희 ‘당원권 2년 정지’ 재심 신청 기각…최고위원직 박탈",
+   "t": "‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YVGtNZk5wY0E4dmQ4a0VGR2lyNmtrZU1RVlJjMHlYQkZkZ0tvTUxSV2N1bTUyc2VvbERNQnpWQVpxN192c01GLXVSZTBvSmc0Q1Q2NmlPbE11NXdWUjJqMFowa2FkZ2N6X3RwUUZPc0lnb0xx?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5",
+   "d": "2026-12-21T14:33:00.000Z"
+  },
+  {
+   "t": "최민희 ‘당원권 정지 2년’ 확정···정청래 “나도 표적, 대비하고 있다”",
+   "src": "경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBelVvZ1BVbjJFSWVTc294QUw3bUc0S1ZjckFQYjBYMmlBVDhXOG9GUUE4YXhtMDlNdmVDYmFKXzFPVDJ6ZnZJVXJVRnhCdDBrenJBQkVzSTdRQdIBX0FVX3lxTE56alpYSDlzYzRiaEFzNExfWTE3Ni1CVEFMdGF4TWFJUUZBa2J6WDVLRUpObVZOcVRxd1phS19vWXgxWkh2Q3RhYnNYY0NTaWxwNWNoUWhZaDFJR3FjdEJ3?oc=5",
    "d": "2026-12-21T09:32:00.000Z"
   },
   {
-   "t": "정부, 내년부터 선택적 모병제 추진…“3년 복무시 최대 1억원 마련”",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zaEJSR3IzbHRVUFdkUS1Fa2lPMW9TTURWVWdscUFFdlMzMTRMcVlhMkNmMEpVUzF0TkpzWlFPMHNvZ25kMkFfdzN3YzNlNWdlMzYwTnNkV2o5d9IBX0FVX3lxTE80RHJNMGp5RmRCWUJHenFOLU1RbG9PNVdjTW9TUkVzQUI2STh4aDd3NzVwUjNWcWZJdGtWTDZsU1dvNlpkM1RaTHQ4dUptdlJlbkt1MjBVMnNlYlZDQlU0?oc=5",
-   "d": "2026-12-21T09:30:00.000Z"
+   "t": "한·미 정상회담 - 사진 | 멀티미디어",
+   "src": "대한민국 정책브리핑",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRQ2liMUxEUk5JYnF0Rmd1UnR4bWhUSlZDRTc5ZUYxeU9wYVpRYUw2aUZpT0RDOFo5N0w0WDl4cjZENHFxNGRhU0FhcDFrNzlPUWpNT3djUjFrdS0zbXlVV1RnZy1PdjVC?oc=5",
+   "d": "2026-12-21T04:16:22.000Z"
   },
   {
-   "t": "‘첫 20%대’ 이 대통령 지지율 반토막…40대·중도·사무직 돌아섰다 [정치BAR]",
-   "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KalRITEFzLWpZdmhzZHlQdFZxZ2tNMzhJbkZvbDUtZ2lBTy0ycWxSUmtkRGFOR2cxUkZ6QmVCdVdzYTdmbDdDdEhLZktzaGpLMk9ERmdvQzl4eGR4cE1haEdkLXd1a0c1b28tU0tIZXZadFcy?oc=5",
-   "d": "2026-12-21T07:08:00.000Z"
+   "t": "복무 기간 2배 ‘기술 부사관’ 도입…월 400만 원 유인책 될까?",
+   "src": "KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HRXpqVE43T3dVdUNwTGllMVNncWYxbkxic1liYzEyVWhSQlNzVjh5VzJFSjVDXzZuMlRKU1NtMzNpLWRLMnhVS213MTNhdFU1cHl6M0NrY1dzblU?oc=5",
+   "d": "2026-12-21T12:38:00.000Z"
   },
   {
-   "t": "[속보]천대엽 대법원장 권한대행, 전원합의체 심리 진행한다…법원장 인사는 보류",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaSWRvdjlUNVVfMGthMy1ZbDE3VGNoQ1hZY0tfSlpiWGgwSVFVSWpDRzFrbWZwTjl1czJoMVR5dkhVazdaak1uLXNDbGFtdUYzdktPM3pJNVVtZ9IBX0FVX3lxTE0xVW5ZR1dSdElnODFoLXROM0JUWkJrOTNmMlVFbFRPM21RR0xqZXI1WkxyTWtzaVV6UTJtVnFaemVsa1BaSzJ0QU81MDBvQks3M0hYcHJwWHdjSDNUUk04?oc=5",
-   "d": "2026-12-21T07:54:00.000Z"
+   "t": "조희대 측, 김상환 헌재소장·오영준 재판관 기피 논의",
+   "src": "조선일보",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTWpiVFJhci1tbmdVLWZGRDRFMmM2Unc2TkJUS0lKSmgyOFIzeW5ZeFE2RFg1UlJ5c3Y1Z1E1NjluMnNKX2xjMUJNandELVMtWDlPanM3NWZlTmRTZ3JpME9JVjd4RWM5d2JNQUp3ajJhLWpxQmxLZ3J6TWx3VzN5LUZCQy1SZ0E?oc=5",
+   "d": "2026-12-21T07:31:00.000Z"
+  },
+  {
+   "t": "온탕·냉탕 오가는 날씨...성탄절 밤부터 강력 한파·서해안 눈",
+   "src": "YTN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmd0gxTU9ubW9lS0Iyd0RLQWRzZzA5eTk0bGhGQjNWMmllSlVNcjh6dUxVSEwtSkNEemlILXVHSGF5bHdicVl2ZGdkcUhHZXYyR3pZbHFtaWhzN3ZnVUE?oc=5",
+   "d": "2026-12-21T15:48:00.000Z"
   }
  ],
  "week": [
