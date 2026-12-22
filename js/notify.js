@@ -1,5 +1,5 @@
-/* 알림 센터: 기한 지난 할 일, 예산 초과, 업무 예산 초과, 주간 시간 초과, 안 적은 반복 지출을 한곳에 모은다(읽음 표시).
-   폰 푸시는 쓰지 않는다. 알림은 업무 보드를 열었을 때 이 화면과 위쪽 "알림" 숫자로만 보인다. */
+/* 알림 센터: 기한 지난 할 일을 한곳에 모은다(읽음 표시).
+   폰 푸시는 쓰지 않는다. 알림은 홈보드를 열었을 때 이 화면과 위쪽 "알림" 숫자로만 보인다. */
 (function () {
   "use strict";
   var W, ready = false;
@@ -15,30 +15,8 @@
     (S().tasks || []).forEach(function (t) {
       if (!t.done && t.due && t.due < td) out.push({ id: "od-" + t.id, t: at(t.due, 9, 0), kind: "할 일", tone: "crit", title: "기한 지남: " + (t.text || t.title), body: W.nice(t.due) + "까지였습니다", href: "#plan" });
     });
-    var m = W.monthSum(key), bud = {};
-    (S().budgets || []).forEach(function (b) { bud[b.cat] = +b.amt || 0; });
-    Object.keys(bud).forEach(function (c) {
-      var s = m.cats[c] || 0;
-      if (bud[c] && s > bud[c]) out.push({ id: "bo-" + key + "-" + c, t: now - 1, kind: "예산", tone: "crit", title: c + " 예산 초과", body: W.won(s) + " 썼습니다(예산 " + W.won(bud[c]) + ")", href: "#money" });
-    });
-    var spent = {}, mm = S().money || {};
-    Object.keys(mm).forEach(function (k) { Object.keys(mm[k] || {}).forEach(function (id) { var e = mm[k][id]; if (e.work && e.type === "out") spent[e.work] = (spent[e.work] || 0) + (+e.amt || 0); }); });
-    (S().work || []).forEach(function (w) {
-      if (w.approved && spent[w.id] > w.approved) out.push({ id: "wb-" + w.id + "-" + w.approved, t: now - 2, kind: "업무 예산", tone: "crit", title: w.title + " 예산 초과", body: "지출 " + W.won(spent[w.id]) + " / 승인 " + W.won(w.approved), href: "#work" });
-    });
-    var d = new Date(); d.setHours(0, 0, 0, 0);
-    var mon = W.ymd(new Date(d.getTime() - ((d.getDay() + 6) % 7) * DAY)), sun = W.ymd(new Date(d.getTime() + (6 - (d.getDay() + 6) % 7) * DAY));
-    var mins = (S().timelog || []).filter(function (x) { return x.date >= mon && x.date <= sun; }).reduce(function (a, x) { return a + (+x.min || 0); }, 0);
-    var target = +S().config.weeklyTargetMin || 1200;
-    if (mins > target) out.push({ id: "wt-" + mon, t: now - 3, kind: "작업 시간", tone: "warn", title: "이번 주 계획 시간 초과", body: Math.round(mins / 6) / 10 + "시간 / 계획 " + target / 60 + "시간", href: "#work" });
-    (S().recurring || []).forEach(function (r) {
-      if (r.active === false) return;
-      var p = key.split("-"), last = new Date(+p[0], +p[1], 0).getDate(), dd = key + "-" + W.pad(Math.min(r.day || 1, last));
-      var it = (S().money || {})[key] || {}, posted = Object.keys(it).some(function (k) { return it[k].rec === r.id; });
-      if (!posted && dd <= td) out.push({ id: "rd-" + key + "-" + r.id, t: at(dd, 9, 0), kind: "반복 지출", tone: "warn", title: r.title + " 아직 안 적음", body: W.nice(dd) + " · " + W.won(r.amt), href: "#money" });
-    });
     out.sort(function (a, b) { return b.t - a.t; });
-    return out.filter(function(a){return a.href !== "#money";});
+    return out;
   }
 
   function setup() {
