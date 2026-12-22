@@ -84,7 +84,7 @@ function paint() {
   if (core) {
     const counts = core.counts();
     box.append(el("details", {}, el("summary", { text: "동기화 현황" }),
-      el("ul", { class: "list" }, Object.keys(counts).map((c) =>
+      el("ul", { class: "list" }, Object.keys(counts).filter(c => !["work","timelog","ideas"].includes(c)).map((c) =>
         el("li", {}, el("span", { class: "main" }, LABEL[c] || c),
           el("span", { class: "muted", text: "이 기기 " + counts[c].here + "건 · 계정 " + counts[c].synced + "건" }))))));
   }
@@ -105,10 +105,10 @@ function paint() {
   box.append(sec);
 
   // 충돌 기록
-  const cf = core ? core.conflicts() : [];
+  const cf = core ? core.conflicts().map((x,i)=>({x,i})).filter(({x})=>!["work","timelog","ideas"].includes(x.col)) : [];
   if (cf.length) {
     box.append(el("details", {}, el("summary", { text: "충돌 기록 " + cf.length + "건 (다른 기기 내용으로 바뀌기 전 내 내용)" }),
-      el("ul", { class: "list" }, cf.map((x, i) => el("li", {},
+      el("ul", { class: "list" }, cf.map(({x,i}) => el("li", {},
         el("span", { class: "main" }, el("b", { text: (LABEL[x.col] || x.col) + " · " + summary(x.data) }),
           el("div", { class: "sub", text: x.why + " · " + day(x.at) })),
         btn("되살리기", () => restore(i)), btn("지우기", () => { core.dropConflict(i); paint(); }))))));
