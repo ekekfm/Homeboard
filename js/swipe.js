@@ -66,8 +66,8 @@
     lastView = now;
     var el = viewEl(now);
     if (el && !reduce && a >= 0 && b >= 0 && a !== b && el.animate) {
-      var from = (b > a ? 1 : -1) * 40;
-      el.animate([{ transform: "translateX(" + from + "%)", opacity: 0 }, { transform: "translateX(0)", opacity: 1 }], { duration: 220, easing: "cubic-bezier(.2,.7,.3,1)" });
+      var from = (b > a ? 1 : -1) * 12;
+      el.animate([{ transform: "translateX(" + from + "px)" }, { transform: "translateX(0)" }], { duration: 140, easing: "ease-out" });
     }
     var bar = document.querySelector("nav.tabs .wrap"), on = bar && bar.querySelector('a[href="#' + now + '"]');
     if (bar && on && bar.scrollWidth > bar.clientWidth) {
