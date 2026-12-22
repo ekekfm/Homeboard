@@ -27,7 +27,7 @@
     ["콘텐츠·학습", "완료", "영어·일본어 학습"]
   ];
 
-  var W, ready = false, catF = "", statF = "", weekOff = 0, open = {}, pendingDraw = false, force = false, focusKey = null;
+  var W, ready = false, catF = "", statF = "active", weekOff = 0, open = {}, pendingDraw = false, force = false, focusKey = null;
 
   function S() { return W.state(); }
   function works() { return S().work || (S().work = []); }
@@ -66,8 +66,10 @@
     AREAS.forEach(function (a) { $("#wt-area").appendChild(W.h("option", { value: a[0] }, a[0])); });
     $("#wt-date").value = W.today();
     W.on("#w-form", function (f) {
-      W.add("work", { title: W.val("#w-title"), cat: $("#w-cat").value, status: $("#w-status").value, next: "", checklist: [], deps: [], memo: "", created: W.today() });
-      f.reset(); W.toast("업무를 추가했습니다");
+      var title = W.val("#w-title"), status = $("#w-status").value; if(!title) { W.toast("업무 이름을 적어 주세요"); return; }
+      catF = ""; statF = status === "완료" || status === "보류" ? status : "active"; $("#w-q").value = "";
+      W.add("work", { title: title, cat: $("#w-cat").value, status: status, next: $("#w-next-action") ? W.val("#w-next-action") : "", checklist: [], deps: [], memo: "", created: W.today() });
+      f.reset(); W.draw(); W.toast("업무를 추가했습니다");
     });
     W.on("#w-time-form", function (f) {
       var min = Math.round(+$("#wt-min").value || 0);
@@ -80,6 +82,7 @@
     $("#w-time-form").addEventListener("click", function (e) { var m = e.target.getAttribute && e.target.getAttribute("data-min"); if (m) $("#wt-min").value = m; });
     $("#wt-work").addEventListener("change", function (e) { var w = byId(e.target.value); if (w && CAT_AREA[w.cat]) $("#wt-area").value = CAT_AREA[w.cat]; });
     $("#w-q").addEventListener("input", W.draw);
+    if($("#w-clear")) $("#w-clear").addEventListener("click", function () { catF = ""; statF = "active"; $("#w-q").value = ""; W.draw(); });
     $("#w-prev").addEventListener("click", function () { weekOff--; W.draw(); });
     $("#w-next").addEventListener("click", function () { if (weekOff < 0) { weekOff++; W.draw(); } });
     /* 입력 중에는 목록을 다시 그리지 않고, 입력을 마치면 그린다 */
@@ -164,21 +167,24 @@
     var sel = $("#w-cat");
     if (document.activeElement !== sel) { var keep = sel.value; sel.textContent = ""; W.cats("work").forEach(function (c) { sel.appendChild(h("option", { value: c }, c)); }); if (keep) sel.value = keep; }
     if (catF && CATS.indexOf(catF) < 0) catF = "";
+    var targetWork = $("#v-work").classList.contains("on") ? window.WBOpenWork : null;
+    if(targetWork) { open[targetWork] = true; catF = ""; statF = ""; $("#w-q").value = ""; }
     chips($("#w-cats"), [["", "전체"]].concat(CATS.map(function (c) { return [c, c]; })), catF, function (v) { catF = v; });
-    chips($("#w-stats"), [["", "모든 상태"]].concat(STATUS.map(function (s) { return [s, s + " " + counts[s]]; })).concat([["차단됨", "차단됨 " + blocked]]), statF, function (v) { statF = v; });
+    chips($("#w-stats"), [["active", "실행할 업무 " + (counts["예정"]+counts["진행 중"])], ["", "전체 " + all.length]].concat(STATUS.map(function (s) { return [s, s + " " + counts[s]]; })).concat([["차단됨", "차단됨 " + blocked]]), statF, function (v) { statF = v; });
 
     var listEl = $("#w-list");
     if (!force && listEl.contains(document.activeElement) && /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { pendingDraw = true; return; }
     force = false;
-    if (window.WBOpenWork) { open[window.WBOpenWork] = true; catF = ""; statF = ""; }
 
     var q = ($("#w-q").value || "").trim().toLowerCase();
     var shown = all.filter(function (w) {
       if (catF && w.cat !== catF) return false;
       if (statF === "차단됨") { if (w.status === "완료" || !blockers(w).length) return false; }
+      else if (statF === "active") { if (w.status !== "예정" && w.status !== "진행 중") return false; }
       else if (statF && w.status !== statF) return false;
       return !q || (w.title + " " + (w.next || "") + " " + (w.memo || "") + " " + (w.checklist || []).map(function (c) { return c.t; }).join(" ")).toLowerCase().indexOf(q) >= 0;
     });
+    if($("#w-result")) $("#w-result").textContent = "표시 중 " + shown.length + "개 / 전체 " + all.length + "개";
     listEl.textContent = "";
     if (!shown.length) { listEl.appendChild(h("p", { class: "empty", text: all.length ? "조건에 맞는 업무가 없습니다." : "아직 업무가 없습니다. 위에서 추가하거나 기존 업무를 가져오세요." })); return; }
     var weekR = weekRange(0), weekMin = {};
@@ -191,7 +197,7 @@
       listEl.appendChild(h("h3", { class: "subh" }, cat, h("small", null, rows.length + "개")));
       rows.forEach(function (w) { listEl.appendChild(item(w, weekMin[w.id] || 0)); });
     });
-    window.WBOpenWork = null;
+    if(targetWork) { window.WBOpenWork = null; requestAnimationFrame(function(){var el=Array.prototype.find.call(listEl.querySelectorAll(".witem"),function(x){return x.dataset.id===targetWork;});if(el&&$("#v-work").classList.contains("on"))el.scrollIntoView({block:"start",behavior:"smooth"});}); }
     if (focusKey) { var f = listEl.querySelector('[data-focus="' + focusKey + '"]'); focusKey = null; if (f) f.focus(); }
   }
 
@@ -201,7 +207,6 @@
     if (open[w.id]) d.open = true;
     d.addEventListener("toggle", function () { if (d.open) open[w.id] = true; else delete open[w.id]; });
     var sub = [];
-    if (w.next) sub.push("다음: " + w.next);
     if (pg) sub.push("체크 " + pg.done + "/" + pg.total);
     if (weekMin) sub.push("이번 주 " + hm(weekMin));
     var sp = (w.approved || w.est) ? spending(w) : null, overB = sp && w.approved && sp.total > w.approved;
@@ -211,6 +216,7 @@
       h("span", { class: "main" }, h("b", { class: w.status === "완료" ? "done" : null }, w.title),
         bl.length ? h("span", { class: "pill crit", style: "margin-left:6px" }, "차단됨") : null,
         overB ? h("span", { class: "pill crit", style: "margin-left:6px" }, "예산 초과") : null,
+        w.next ? h("div", { class: "work-nextline" }, "다음: " + w.next) : w.status === "진행 중" || w.status === "예정" ? h("div", { class: "work-nextline pending" }, "다음 행동 미정") : null,
         sub.length ? h("div", { class: "sub" }, sub.join(" · ")) : null,
         pg ? h("div", { class: "meter thin" }, h("i", { style: "width:" + pg.pct + "%" })) : null)));
     if (d.open) d.appendChild(body(w, bl));
@@ -274,7 +280,7 @@
         $("#w-time-box").scrollIntoView({ behavior: "smooth", block: "start" }); setTimeout(function () { $("#wt-min").focus(); }, 300);
       } }, "시간 기록"))));
     /* 예산 */
-    b.appendChild(field("예산", budget(w)));
+    b.appendChild(h("details",{class:"work-budget-details",open: (w.approved || w.est) ? true : null},h("summary",null,"업무 예산·비용"),budget(w)));
     /* 날짜·삭제 */
     b.appendChild(h("div", { class: "row wfoot" },
       h("span", { class: "muted" }, [w.created ? "등록 " + W.nice(w.created) : "", w.doneAt ? "완료 " + W.nice(w.doneAt) : ""].filter(Boolean).join(" · ")),
@@ -311,16 +317,15 @@
         W.toast("매달 " + (+d.slice(8, 10)) + "일 반복 지출로 등록하고 이번 달 것을 기록했습니다");
       } else {
         W.moneyAdd(d.slice(0, 7), { type: "out", amt: a, cat: "사업", memo: title, date: d, work: w.id });
-        W.toast("가계부에 사업 지출로 기록했습니다");
+        W.toast("업무 비용을 기록했습니다");
       }
       force = true;
     } }, "지출 추가")));
-    if (sp.list.length) box.appendChild(h("ul", { class: "list" }, sp.list.slice(0, 8).map(function (e) {
+    if (sp.list.length) box.appendChild(h("ul", { class: "list" }, sp.list.map(function (e) {
       return h("li", null, h("span", { class: "pill " + (e.rec ? "info" : "plain") }, e.rec ? "반복" : "일회성"),
         h("span", { class: "main" }, h("b", { class: "amt" }, W.won(e.amt)), h("div", { class: "sub" }, W.nice(e.date) + (e.memo ? " · " + e.memo : ""))),
         W.delBtn(function () { force = true; W.moneyDel(e.key, e.id); }));
     })));
-    if (sp.list.length > 8) box.appendChild(h("p", { class: "muted", style: "font-size:13px" }, "외 " + (sp.list.length - 8) + "건은 가계부 달력에서 볼 수 있습니다."));
     return box;
   }
   function field(label, el) { return W.h("div", { class: "wfield" }, W.h("span", { class: "wlabel" }, label), el); }
