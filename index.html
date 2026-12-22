@@ -658,16 +658,29 @@ function loadWeather(force){var region=(S.config.region||"서울").trim();
       hours:f.hourly&&f.hourly.time?f.hourly.time.slice(0,48).map(function(t,i){return{t:t,p:f.hourly.precipitation_probability[i]}}):[]};
     try{localStorage.setItem("homeboard-wx",JSON.stringify(wxData))}catch(e){}draw()
   }).catch(function(e){if(!wxData||wxData.region!==region||!wxData.days){wxData={region:region,error:(e&&e.message==="place")?"place":"net"};draw()}})}
-function loadBrief(){getJSON("data/briefing.json").then(function(b){brief=normBrief(b);draw();sysNotify()}).catch(function(){brief=brief||{error:true};draw()})}
+var briefLoading=false;
+function fetchBrief(u){var c=new AbortController(),t=setTimeout(function(){c.abort()},12000);return fetch(u,{cache:"no-store",signal:c.signal}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).finally(function(){clearTimeout(t)})}
+function briefTime(b){return Math.max(0,Date.parse(b&&b.updatedAt)||0,...Object.values(b&&b.slots||{}).map(function(s){return Date.parse(s.at)||0}))}
+function loadBrief(){if(briefLoading)return;briefLoading=true;
+  // 뉴스 저장소 원본은 Pages 재배포를 기다리지 않는다. 실패하면 배포본을 사용한다.
+  Promise.allSettled([fetchBrief("https://raw.githubusercontent.com/ekekfm/Homeboard/main/data/briefing.json"),fetchBrief("data/briefing.json")]).then(function(rs){
+    var candidates=rs.filter(function(r){return r.status==="fulfilled"&&r.value&&r.value.date&&r.value.updatedAt}).map(function(r){return normBrief(r.value)});
+    if(brief&&!brief.error)candidates.push(brief);
+    candidates.sort(function(a,b){return String(b.date).localeCompare(String(a.date))||briefTime(b)-briefTime(a)});
+    brief=candidates[0]||{error:true};draw();sysNotify();
+  }).catch(function(){brief=brief||{error:true};draw()}).finally(function(){briefLoading=false})}
+function kstNow(){return new Date(Date.now()+9*3600000)}
+function newsDate(){var d=kstNow();return d.toISOString().slice(0,10)}
+function slotDue(slot){var d=kstNow();return d.getUTCHours()*60+d.getUTCMinutes()>=({morning:510,afternoon:750,night:1230})[slot]}
 /* 뉴스는 하루 세 번(아침·점심·저녁) 갱신된다. 예전 형식(slots 없음)도 받아준다. 키 이름은 예전 파일과 맞추려고 그대로 둔다. */
-var SLOTS=[["morning","아침","오전 7시"],["afternoon","점심","낮 12시"],["night","저녁","오후 6시"]],SLOTNAME={morning:"아침",afternoon:"점심",night:"저녁"};
+var SLOTS=[["morning","아침","오전 8:30"],["afternoon","점심","오후 12:30"],["night","저녁","오후 8:30"]],SLOTNAME={morning:"아침",afternoon:"점심",night:"저녁"};
 function kstSlot(iso){var k=new Date(Date.parse(iso)+9*3600000),hr=k.getUTCHours();
   if(hr<5)return{date:new Date(k.getTime()-86400000).toISOString().slice(0,10),slot:"night"};
-  return{date:k.toISOString().slice(0,10),slot:hr<11?"morning":hr<16?"afternoon":"night"}}
+  return{date:k.toISOString().slice(0,10),slot:hr*60+k.getUTCMinutes()<750?"morning":hr*60+k.getUTCMinutes()<1230?"afternoon":"night"}}
 function normBrief(b){if(!b||typeof b!=="object")return{error:true};if(b.slots)return b;
   if(!b.updatedAt)return{slots:{},week:b.week||[]};var k=kstSlot(b.updatedAt),sl={};sl[k.slot]={at:b.updatedAt,economy:b.economy||[],news:b.news||[]};
   return{date:k.date,slot:k.slot,updatedAt:b.updatedAt,slots:sl,week:b.week||[]}}
-function hhmm(iso){var d=new Date(iso);return isNaN(d)?"":pad(d.getHours())+":"+pad(d.getMinutes())}
+function hhmm(iso){var d=new Date(iso);return isNaN(d)?"":pad(new Date(d.getTime()+9*3600000).getUTCHours())+":"+pad(new Date(d.getTime()+9*3600000).getUTCMinutes())}
 function latest(){var b=brief;if(!b||b.error||!b.slots)return null;var k=null;SLOTS.forEach(function(z){if(b.slots[z[0]])k=z[0]});if(!k)return null;
   return{b:b,s:b.slots[k],name:SLOTNAME[k],slot:k,id:b.date+"-"+k+"-"+(b.slots[k].at||"")}}
 function wxLine(){var w=wxData,t=w&&w.days&&w.days[0];if(!w)return"날씨를 불러오는 중입니다.";if(!t)return"날씨를 불러오지 못했습니다.";
@@ -683,20 +696,20 @@ function newsList(items,num){return h("ol",{class:"nl"+(num?"":" plain")},items.
     h("span",{class:"tx"},h("span",{class:"hl",text:n.t||""}),h("span",{class:"meta",text:[n.src,ago(n.d)].filter(Boolean).join(" · ")}))))}))}
 /* 뉴스 목차: 아침·점심·저녁을 누르면 펼쳐진다. 펼친 상태는 다시 그려도 유지한다. */
 var accOpen={},accSig={};
-function newsAcc(el,keys){var b=brief||{},sl=b.slots||{},isToday=!b.date||b.date===today(),l=latest(),dkey=(b.date||"")+"|";
-  var sig=JSON.stringify([b.date,b.error,SLOTS.map(function(z){var x=sl[z[0]];return x?[x.at,keys.map(function(k){return(x[k]||[]).length})]:0}),isToday]);
+function newsAcc(el,keys){var b=brief||{},sl=b.slots||{},isToday=!b.date||b.date===newsDate(),l=latest(),dkey=(b.date||"")+"|";
+  var sig=JSON.stringify([b.date,b.error,SLOTS.map(function(z){var x=sl[z[0]];return x?[x.at,keys.map(function(k){return(x[k]||[]).length})]:0}),isToday,SLOTS.map(function(z){return slotDue(z[0])})]);
   if(selSlot)accOpen[el.id+dkey+selSlot]=true; /* 홈에서 "○○ 뉴스 도착"을 누르면 그 목차를 펼친다 */
   if(accSig[el.id]===sig){el.querySelectorAll("details[data-slot]").forEach(function(d){var o=!!accOpen[el.id+dkey+d.dataset.slot];if(d.open!==o)d.open=o});return}
   accSig[el.id]=sig;el.textContent="";
   if(b.error){el.appendChild(h("div",{class:"card"},h("p",{class:"empty",text:"뉴스를 불러오지 못했습니다. 인터넷 연결을 확인하세요."})));return}
   var anyOpen=SLOTS.some(function(z){return accOpen[el.id+dkey+z[0]]!==undefined});
   if(!anyOpen&&l)accOpen[el.id+dkey+l.slot]=true;
-  el.appendChild(h("p",{class:"nacc-date",text:(isToday?"오늘":nice(b.date))+" 뉴스 · 하루 세 번(오전 7시·낮 12시·오후 6시쯤) 갱신"}));
+  el.appendChild(h("p",{class:"nacc-date",text:(isToday?"오늘":nice(b.date))+" 뉴스 · 매일 08:30 · 12:30 · 20:30 (한국시간) 갱신 목표"}));
   SLOTS.forEach(function(z){var x=sl[z[0]],cnt=x?keys.map(function(k){return(x[k]||[]).length}).reduce(function(p,c){return p+c},0):0;
-    var meta=x?hhmm(x.at)+" 업데이트 · "+cnt+"건":isToday?z[2]+"쯤 도착 예정":"업데이트 없음";
+    var meta=x?hhmm(x.at)+" 업데이트 · "+cnt+"건":isToday?(slotDue(z[0])?"갱신 지연 · 재시도 중":z[2]+" 예정"):"업데이트 없음";
     var d=h("details",{class:"card nslot"+(x?"":" wait"),"data-slot":z[0]},
       h("summary",null,h("span",{class:"ns-name",text:z[1]+" 뉴스"}),h("span",{class:"ns-meta",text:meta}),h("span",{class:"ns-chev","aria-hidden":"true"})));
-    if(!x)d.appendChild(h("p",{class:"empty",text:isToday?z[1]+" 소식은 "+z[2]+"쯤 도착합니다. GitHub 예약 실행이라 늦어질 수 있습니다.":"이 날은 "+z[1]+" 업데이트가 없었습니다."}));
+    if(!x)d.appendChild(h("p",{class:"empty",text:isToday?(slotDue(z[0])?"갱신이 늦어지고 있습니다. 자동으로 다시 확인합니다.":z[1]+" 소식은 "+z[2]+" 갱신 예정입니다."):"이 날은 "+z[1]+" 업데이트가 없었습니다."}));
     else keys.forEach(function(k){var items=x[k]||[],nm={economy:"경제",news:"주요 뉴스",stock:"증권 뉴스"}[k];
       if(keys.length>1)d.appendChild(h("h3",{class:"ns-sub",text:nm+" "+items.length+"건"}));
       d.appendChild(items.length?newsList(items,true):h("p",{class:"empty",text:"이 시간대에는 "+nm+"가 없습니다."}))});
@@ -842,11 +855,11 @@ function homeTimeline(){var td=today(),now=new Date(),nowMin=now.getHours()*60+n
   function mins(t){var p=String(t).split(":");return(+p[0])*60+(+p[1]||0)}
   var evs=S.events.filter(function(e){return occurs(e,td)});
   evs.forEach(function(e){items.push(e.time?{m:mins(e.time),time:e.time,title:e.title,sub:"일정",href:"#plan"}:{m:-1,time:"종일",title:e.title,sub:"일정 · 하루 종일",href:"#plan"})});
-  var b=brief||{},sl=b.slots||{},isToday=b.date===td,SH={morning:7,afternoon:12,night:18};
+  var b=brief||{},sl=b.slots||{},isToday=b.date===td,SH={morning:510,afternoon:750,night:1230};
   SLOTS.forEach(function(sd){var x=isToday&&sl[sd[0]];
     if(x){var at=hhmm(x.at),top=(x.news||[])[0]||(x.economy||[])[0];
       items.push({m:mins(at),time:at,title:sd[1]+" 뉴스 도착",sub:"경제 "+(x.economy||[]).length+" · 증권 "+(x.stock||[]).length+" · 주요 "+(x.news||[]).length+(top?" · "+top.t:""),href:"#news",slot:sd[0]})}
-    else if(nowMin<SH[sd[0]]*60+90)items.push({m:SH[sd[0]]*60,time:pad(SH[sd[0]])+":00",title:sd[1]+" 뉴스 예정",sub:"",later:true})});
+    else if(nowMin<SH[sd[0]]+90)items.push({m:SH[sd[0]],time:pad(Math.floor(SH[sd[0]]/60))+":30",title:sd[1]+" 뉴스 예정",sub:"",later:true})});
   var w=wxData,hit=null;
   if(w&&w.hours)w.hours.forEach(function(x){if(hit||String(x.t).slice(0,10)!==td)return;var hr=+String(x.t).slice(11,13);if(hr*60+59<nowMin)return;if(x.p>=50)hit={hr:hr,p:x.p}});
   if(hit){var rm=Math.max(hit.hr*60,nowMin),after=evs.filter(function(e){return e.time&&mins(e.time)>=rm}).sort(function(a,c){return mins(a.time)-mins(c.time)})[0];
@@ -948,9 +961,9 @@ function render(){
   if(!wk.length)we.appendChild(h("p",{class:"empty",text:"하루씩 쌓여 최근 7일의 헤드라인을 보여줍니다."}));
   wk.forEach(function(g){we.appendChild(h("div",{class:"wk-day",text:nice(g.date)}));we.appendChild(newsList(g.items||[],false))});
   var l=latest(),hn=$("#home-news");hn.textContent="";
-  $("#home-news-meta").textContent=l?(l.name+" · "+hhmm(l.s.at)+(lbToday?" · "+lbCount+"건":"")):"";
+  $("#home-news-meta").textContent=l?((lbToday?"":nice(l.b.date)+" · ")+l.name+" · "+hhmm(l.s.at)+(lbToday?" · "+lbCount+"건":"")):"";
   if(l)hn.appendChild(newsList((l.s.news||[]).slice(0,2).concat((l.s.economy||[]).slice(0,1),(l.s.stock||[]).slice(0,1)),false));
-  else hn.appendChild(h("p",{class:"empty",text:b.error?"뉴스를 불러오지 못했습니다. 인터넷 연결을 확인하세요.":"아직 뉴스가 없습니다. 매일 오전 7시쯤 채워집니다."}));
+  else hn.appendChild(h("p",{class:"empty",text:b.error?"뉴스를 불러오지 못했습니다. 인터넷 연결을 확인하세요.":"아직 뉴스가 없습니다. 매일 오전 8:30부터 갱신됩니다."}));
   renderNotice();renderNotifSetting();
   /* 머리띠 */
   var d=new Date(),yp=$("#year");$("#dc-m").textContent=(d.getMonth()+1)+"월";$("#dc-d").textContent=d.getDate();$("#today").textContent=DOW[d.getDay()]+"요일";
@@ -1040,7 +1053,7 @@ load();
 $("#cfg-region").value=S.config.region||"";
 route();render();initAppDrag();loadWeather(false);loadBrief();
 document.addEventListener("visibilitychange",function(){if(!document.hidden){loadWeather(false);loadBrief();draw()}});
-setInterval(function(){loadBrief();if(!document.hidden)loadWeather(false)},10*60000);
+setInterval(loadBrief,2*60000);setInterval(function(){if(!document.hidden)loadWeather(false)},10*60000);
 if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(function(){});
 if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(function(){});
 })();
