@@ -48,6 +48,23 @@
   #v-news .wx-compact .wx .days{grid-column:1/-1}
   #v-news .wx-compact .wx .d{display:flex;align-items:center;justify-content:center;flex-direction:column;padding:3px 1px}
 }
+
+/* 홈 시간표: 시간별 예보는 세로 행 안에서 작게 표시하고 할 일은 바로 아래 유지 */
+.tl-weather-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 8px;color:var(--muted);font-size:12px}
+.tl-weather-toolbar .btn{white-space:nowrap;flex-shrink:0}
+#home-tl{max-height:340px;overflow:auto;scrollbar-width:thin;overscroll-behavior:contain;padding:3px 5px 0 0}
+.tl-weather-credit{font-size:10px;color:var(--muted);margin:4px 0 0 65px}
+.tl-weather-credit a{color:inherit;text-decoration:underline}
+.tl-row.hourly .tl-dot{width:8px;height:8px;border:1.5px solid #86a5ca;margin-top:8px;background:#e8f2ff}
+.tl-row.hourly .tl-time{font-weight:400;color:var(--muted);font-size:12px;padding-top:5px}
+.tl-row.hourly .tl-body{padding-bottom:5px}
+.tl-hour-weather{display:flex;align-items:center;gap:6px;padding:4px 8px;border:1px solid #dce7f3;background:#f5f9ff;border-radius:8px;min-height:30px;line-height:1.2;flex-wrap:wrap}
+.tl-wx-icon{font-size:15px;line-height:1.2}
+.tl-wx-temp{font-size:13px;color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+.tl-wx-condition{font-size:12px;color:var(--ink)}
+.tl-wx-rain{font-size:11px;margin-left:auto;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.tl-wx-rain.high{color:#23599c;font-weight:700}
+@media(max-width:640px){#home-tl{max-height:280px;padding-right:2px}.tl-weather-toolbar{font-size:11px}.tl-hour-weather{padding:4px 5px;gap:4px}.tl-wx-condition{font-size:11px}.tl-wx-temp{font-size:12px}.tl-wx-rain{font-size:10.5px}.tl-weather-credit{margin-left:57px}}
 </style>
 <style>
 /* 홈 대시보드 전용: 기존 탭과 저장 기능에는 영향을 주지 않는다. */
@@ -225,7 +242,9 @@ nav.tabs a[aria-current="page"]{color:var(--navy);font-weight:700}
   <div class="hblk" data-blk="flow" data-name="오늘 흐름 · 할 일">
     <div class="card">
       <h2><span>오늘 일정 · 할 일</span> <a href="#plan" class="muted" style="font-size:13px;font-weight:400">일정 전체</a></h2>
-      <div id="home-tl"></div>
+      <div class="tl-weather-toolbar"><span id="home-tl-wx-status">시간별 날씨 예보</span><button type="button" class="btn ghost sm" id="home-tl-hours" aria-pressed="false">지난 시간 보기</button></div>
+      <div id="home-tl" tabindex="0" role="region" aria-label="일정 및 시간별 날씨"></div>
+      <p class="tl-weather-credit">날씨 예보: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></p>
       <h3 class="subh">할 일 <small id="home-task-count"></small></h3>
       <ul class="list" id="home-tasks"></ul>
     </div>
@@ -575,13 +594,13 @@ function findPlace(region){var k=region.replace(/\s+/g,"").replace(/(특별자�
   return getJSON("https://geocoding-api.open-meteo.com/v1/search?count=1&language=ko&name="+encodeURIComponent(region)).then(function(g){
     var p=g.results&&g.results[0];if(!p)throw new Error("place");return p})}
 function loadWeather(force){var region=(S.config.region||"서울").trim();
-  try{var c=JSON.parse(localStorage.getItem("homeboard-wx")||"null");if(c&&c.region===region&&c.days){wxData=c;draw();if(!force&&c.hours&&Date.now()-c.at<30*60000)return}}catch(e){}
+  try{var c=JSON.parse(localStorage.getItem("homeboard-wx")||"null");if(c&&c.region===region&&c.days){wxData=c;draw();if(!force&&c.hourlyVersion===2&&c.hours&&c.hours.some(function(x){return x.temp!=null&&x.code!=null})&&c.hours[0]&&String(c.hours[0].t).slice(0,10)===today()&&Date.now()-c.at<30*60000)return}}catch(e){}
   findPlace(region).then(function(p){
-    return getJSON("https://api.open-meteo.com/v1/forecast?latitude="+p.latitude+"&longitude="+p.longitude+"&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&hourly=precipitation_probability&timezone=auto&forecast_days=5")
+    return getJSON("https://api.open-meteo.com/v1/forecast?latitude="+p.latitude+"&longitude="+p.longitude+"&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&hourly=temperature_2m,weather_code,precipitation_probability,is_day&timezone=auto&forecast_days=5")
   }).then(function(f){var d=f.daily;
     wxData={region:region,at:Date.now(),now:Math.round(f.current.temperature_2m),cond:WMO[f.current.weather_code]||"",
       days:d.time.map(function(t,i){return{date:t,hi:Math.round(d.temperature_2m_max[i]),lo:Math.round(d.temperature_2m_min[i]),c:WMO[d.weather_code[i]]||"",pop:d.precipitation_probability_max?d.precipitation_probability_max[i]:null}}),
-      hours:f.hourly&&f.hourly.time?f.hourly.time.slice(0,48).map(function(t,i){return{t:t,p:f.hourly.precipitation_probability[i]}}):[]};
+      hourlyVersion:2,hours:f.hourly&&f.hourly.time?f.hourly.time.slice(0,48).map(function(t,i){return{t:t,p:f.hourly.precipitation_probability?.[i]??null,temp:f.hourly.temperature_2m?.[i]??null,code:f.hourly.weather_code?.[i]??null,day:f.hourly.is_day?.[i]??null}}):[]};
     try{localStorage.setItem("homeboard-wx",JSON.stringify(wxData))}catch(e){}draw()
   }).catch(function(e){if(!wxData||wxData.region!==region||!wxData.days){wxData={region:region,error:(e&&e.message==="place")?"place":"net"};draw()}})}
 var briefLoading=false;
@@ -776,7 +795,9 @@ function eventRow(o){var e=o.e||o,date=o.date||e.date;
   return h("li",null,h("span",{class:"main"},h("b",{text:e.title}),
     h("div",{class:"sub"},nice(date)+(e.time?" "+e.time:" · 하루 종일"),e.repeat?h("span",{class:"pill plain",style:"margin-left:6px"},"↻ "+REP[e.repeat]+(e.until?" ~"+nice(e.until):"")):null)),
     delBtn(function(){del("events",e.id);if(e.repeat)toast("반복 일정 전체를 지웠습니다")}))}
-/* 오늘 흐름: 일정·뉴스 도착·비 예보·지금을 시간 순서로 */
+/* 오늘 흐름: 일정·시간별 날씨·뉴스 도착·지금을 시간 순서로 */
+var showPastWx=false;
+function forecastIcon(x){var c=x.code;if(c===0)return x.day===0?"🌙":"☀️";if(c===1||c===2)return x.day===0?"☁️":"🌤️";if(c===3)return "☁️";if(c===45||c===48)return "🌫️";if(c>=71&&c<=77||c===85||c===86)return "❄️";if(c>=95)return "⛈️";if(c>=51)return "🌧️";return "🌡️"}
 function homeTimeline(){var td=today(),now=new Date(),nowMin=now.getHours()*60+now.getMinutes(),items=[];
   function mins(t){var p=String(t).split(":");return(+p[0])*60+(+p[1]||0)}
   var evs=S.events.filter(function(e){return occurs(e,td)});
@@ -786,22 +807,28 @@ function homeTimeline(){var td=today(),now=new Date(),nowMin=now.getHours()*60+n
     if(x){var at=hhmm(x.at),top=(x.news||[])[0]||(x.economy||[])[0];
       items.push({m:mins(at),time:at,title:sd[1]+" 뉴스 도착",sub:"경제 "+(x.economy||[]).length+" · 증권 "+(x.stock||[]).length+" · 주요 "+(x.news||[]).length+(top?" · "+top.t:""),href:"#news",slot:sd[0]})}
     else if(nowMin<SH[sd[0]]+90)items.push({m:SH[sd[0]],time:pad(Math.floor(SH[sd[0]]/60))+":30",title:sd[1]+" 뉴스 예정",sub:"",later:true})});
-  var w=wxData,hit=null;
-  if(w&&w.hours)w.hours.forEach(function(x){if(hit||String(x.t).slice(0,10)!==td)return;var hr=+String(x.t).slice(11,13);if(hr*60+59<nowMin)return;if(x.p>=50)hit={hr:hr,p:x.p}});
+  var w=wxData,hit=null,wxHours=(w&&w.hours||[]).filter(function(x){return String(x.t).slice(0,10)===td&&x.temp!=null&&x.code!=null});
+  var currentHour=Math.floor(nowMin/60)*60;
+  wxHours.forEach(function(x){var time=String(x.t).slice(11,16),m=mins(time);
+    if(!showPastWx&&m<currentHour)return;
+    items.push({m:m,time:time,weather:true,forecast:x})});
+  if(w&&w.hours)w.hours.forEach(function(x){if(hit||String(x.t).slice(0,10)!==td)return;var hr=+String(x.t).slice(11,13);if(hr*60+59<nowMin)return;if(x.p!=null&&x.p>=50)hit={hr:hr,p:x.p}});
   if(hit){var rm=Math.max(hit.hr*60,nowMin),after=evs.filter(function(e){return e.time&&mins(e.time)>=rm}).sort(function(a,c){return mins(a.time)-mins(c.time)})[0];
     items.push({m:rm,time:hit.hr*60<=nowMin?"지금":pad(hit.hr)+":00",title:(hit.hr*60<=nowMin?"비 올 가능성 높음":"비 시작 예상")+" (강수확률 "+hit.p+"%)",
       sub:after?after.time+" "+after.title+" 갈 때 우산 챙기기":"외출하면 우산 챙기기",rain:true})}
   items.push({m:nowMin,time:pad(now.getHours())+":"+pad(now.getMinutes()),now:true});
   items.sort(function(a,c){return a.m-c.m||(a.now?-1:c.now?1:0)});
-  return{items:items,nowMin:nowMin}}
-function renderTimeline(el){var r=homeTimeline();el.textContent="";
+  return{items:items,nowMin:nowMin,wxHours:wxHours.length}}
+function renderTimeline(el){var r=homeTimeline(),scroll=el.scrollTop;el.textContent="";
+  var btn=$("#home-tl-hours"),st=$("#home-tl-wx-status");btn.hidden=!r.wxHours;btn.textContent=showPastWx?"지금부터 보기":"지난 시간 보기";btn.setAttribute("aria-pressed",String(showPastWx));
+  st.textContent=r.wxHours?(showPastWx?"오늘 전체":"현재 시간부터")+" · 시간별 기온·강수확률":(wxData&&wxData.error?"시간별 날씨를 불러오지 못했습니다.":"시간별 날씨 불러오는 중");
   r.items.forEach(function(it){var past=!it.now&&!it.later&&!it.rain&&it.m>=0&&it.m<r.nowMin;
-    el.appendChild(h("div",{class:"tl-row"+(it.now?" now":"")+(past||it.later?" past":"")+(it.rain?" rain":"")},
+    el.appendChild(h("div",{class:"tl-row"+(it.now?" now":"")+(past||it.later?" past":"")+(it.rain?" rain":"")+(it.weather?" hourly":"")},
       h("span",{class:"tl-time",text:it.time}),
       h("span",{class:"tl-rail","aria-hidden":"true"},h("span",{class:"tl-dot"}),h("span",{class:"tl-line"})),
-      h("div",{class:"tl-body"},it.now?h("div",{class:"tl-now"},h("span",{text:"지금"}),h("i")):[
+      h("div",{class:"tl-body"},it.weather?h("div",{class:"tl-hour-weather",title:"예보 기온·날씨와 해당 시각까지 한 시간 강수확률"},h("span",{class:"tl-wx-icon","aria-hidden":"true",text:forecastIcon(it.forecast)}),h("b",{class:"tl-wx-temp",text:Math.round(it.forecast.temp)+"°C"}),h("span",{class:"tl-wx-condition",text:WMO[it.forecast.code]||"날씨 정보 없음"}),h("span",{class:"tl-wx-rain"+(it.forecast.p>=50?" high":""),text:it.forecast.p!=null?"강수 "+it.forecast.p+"%":"강수 —"})):it.now?h("div",{class:"tl-now"},h("span",{text:"지금"}),h("i")):[
         it.href?h("a",{class:"tl-title",href:it.href,text:it.title,onclick:it.slot?function(){selSlot=it.slot}:null}):h("span",{class:"tl-title",text:it.title}),
-        it.sub?h("span",{class:"tl-sub",text:it.sub}):null])))})}
+        it.sub?h("span",{class:"tl-sub",text:it.sub}):null])))});el.scrollTop=scroll}
 /* 빠른 기록: "내일 3시 미팅" → 일정, "점심 12000" → 지출, 그 외 → 할 일 */
 function parseQuick(text,forced){var t=String(text||"").trim(),rest=t,d=new Date(),base=new Date(d.getFullYear(),d.getMonth(),d.getDate()),day=null,hh=null,mm=0,amt=0,m;
   if(/모레/.test(rest)){day=new Date(base.getTime()+2*86400000);rest=rest.replace(/모레/,"")}
@@ -972,6 +999,7 @@ window.WBApp={
 load();
 (function(){var cut=new Date(Date.now()-30*86400000).toISOString(),n=S.notes.length;S.notes=S.notes.filter(function(x){return !x.trashed||x.trashed>cut});if(S.notes.length!==n)save()})();
 $("#cfg-region").value=S.config.region||"";
+$("#home-tl-hours").addEventListener("click",function(){showPastWx=!showPastWx;$("#home-tl").scrollTop=0;draw()});
 route();render();initAppDrag();loadWeather(false);loadBrief();
 document.addEventListener("visibilitychange",function(){if(!document.hidden){loadWeather(false);loadBrief();draw()}});
 setInterval(loadBrief,2*60000);setInterval(function(){if(!document.hidden)loadWeather(false)},10*60000);
