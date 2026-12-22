@@ -38,7 +38,7 @@
       if (!posted && dd <= td) out.push({ id: "rd-" + key + "-" + r.id, t: at(dd, 9, 0), kind: "반복 지출", tone: "warn", title: r.title + " 아직 안 적음", body: W.nice(dd) + " · " + W.won(r.amt), href: "#money" });
     });
     out.sort(function (a, b) { return b.t - a.t; });
-    return out;
+    return out.filter(function(a){return a.href !== "#money";});
   }
 
   function setup() {
