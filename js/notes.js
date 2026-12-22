@@ -1,6 +1,6 @@
 /* 메모: 왼쪽 노트북 목록(자유롭게 만들기) → 노트북 안의 목차 → 메모
    - 노트북·목차는 이름 바꾸기·지우기 가능. 지우면 그 안의 메모는 지우지 않고 '노트북 없음'으로 옮긴다.
-   - 태그, 맨 위 고정, 업무 연결, 휴지통(30일)은 그대로. */
+   - 태그, 맨 위 고정, 휴지통(30일)은 그대로. */
 (function () {
   "use strict";
   var W, ready = false, nb = "all", sec = "", tag = "", pending = false, force = false, sideOpen = false;
@@ -32,12 +32,11 @@
     W = window.WB; ready = true;
     var $ = W.$;
     W.on("#note-form", function () {
-      var o = { text: W.val("#note-text"), tag: "메모", at: new Date().toISOString() }, tg = tagList(W.val("#note-tags")), wk = $("#note-work").value;
+      var o = { text: W.val("#note-text"), tag: "메모", at: new Date().toISOString() }, tg = tagList(W.val("#note-tags"));
       if (tg.length) o.tags = tg;
-      if (wk) o.workId = wk;
       if (book(nb)) { o.nb = nb; if (sec) o.sec = sec; }
       W.add("notes", o);
-      $("#note-text").value = ""; $("#note-tags").value = ""; $("#note-work").value = "";
+      $("#note-text").value = ""; $("#note-tags").value = "";
     });
     $("#note-q").addEventListener("input", W.draw);
     $("#nb-side").addEventListener("focusout", function () { if (pending) { pending = false; setTimeout(W.draw, 0); } });
@@ -173,18 +172,11 @@
     if (Object.keys(tags).length) [["", "모든 태그"]].concat(Object.keys(tags).sort().map(function (t) { return [t, "#" + t]; })).forEach(function (x) {
       tc.appendChild(h("button", { type: "button", class: tag === x[0] ? "on" : "", "aria-pressed": tag === x[0] ? "true" : "false", onclick: function () { tag = x[0]; W.draw(); } }, x[1]));
     });
-    var nw = $("#note-work");
-    if (document.activeElement !== nw) {
-      var keep = nw.value; nw.textContent = ""; nw.appendChild(h("option", { value: "" }, "업무 연결 없음"));
-      W.sortBy((S().work || []).filter(function (w) { return w.status !== "완료"; }), function (w) { return w.title; }).forEach(function (w) { nw.appendChild(h("option", { value: w.id }, w.title)); });
-      nw.value = keep;
-    }
-    var wname = {}; (S().work || []).forEach(function (w) { wname[w.id] = w.title; });
     var moveOpts = [["", "노트북 없음"]];
     books().forEach(function (bk) { moveOpts.push([bk.id + "|", bk.name]); (bk.sections || []).forEach(function (x) { moveOpts.push([bk.id + "|" + x.id, bk.name + " › " + x.name]); }); });
     var shown = (q ? all : mine).filter(function (n) {
       if (tag && (n.tags || []).indexOf(tag) < 0) return false;
-      return !q || ((n.text || "") + " " + (n.tags || []).join(" ") + " " + (wname[n.workId] || "") + " " + where(n)).toLowerCase().indexOf(q) >= 0;
+      return !q || ((n.text || "") + " " + (n.tags || []).join(" ") + " " + where(n)).toLowerCase().indexOf(q) >= 0;
     }).sort(function (a, c) { return (c.pinned ? 1 : 0) - (a.pinned ? 1 : 0) || (a.id < c.id ? 1 : -1); });
     var ae = document.activeElement, typing = editId && ae && ae.closest && ae.closest("#notes .nedit");
     if (editId && !all.some(function (n) { return n.id === editId; })) { editId = ""; draft = null; }
@@ -195,8 +187,7 @@
         h("span", { class: "main" }, h("div", { style: "white-space:pre-wrap", text: n.text }),
           h("div", { class: "sub" }, (n.at && !isNaN(new Date(n.at)) ? W.nice(W.ymd(new Date(n.at))) : ""),
             (nb === "all" || nb === "pinned" || q) ? h("span", { class: "tag", style: "color:var(--muted)" }, where(n)) : null,
-            (n.tags || []).map(function (t) { return h("span", { class: "tag", text: "#" + t }); }),
-            n.workId && wname[n.workId] ? h("a", { class: "tag work", href: "#work", onclick: function () { window.WBOpenWork = n.workId; } }, "업무: " + wname[n.workId]) : null)),
+            (n.tags || []).map(function (t) { return h("span", { class: "tag", text: "#" + t }); }))),
         h("select", { class: "mini movesel", "aria-label": "다른 노트북으로 옮기기", title: "옮기기", onchange: function (e) {
           var v = e.target.value.split("|"); if (v[0]) { n.nb = v[0]; if (v[1]) n.sec = v[1]; else delete n.sec; } else { delete n.nb; delete n.sec; }
           redraw(); W.toast("'" + where(n) + "'(으)로 옮겼습니다"); } },
