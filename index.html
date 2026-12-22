@@ -132,6 +132,60 @@ nav.tabs a[aria-current="page"]{color:var(--navy);font-weight:700}
   .view .qrow input,.view .field,.view select,.view textarea{font-size:16px}
 }
 </style>
+<style>
+/* 모바일·PC 홈과 업무 관리 레이아웃 */
+#v-home .hstats a:last-child{border-left-color:var(--good)}
+#v-home .dash-title h2{font-size:24px;letter-spacing:-.035em}
+#v-home .dash-title p{font-size:13px}
+#v-home .workfocus h2 a{white-space:nowrap}
+.wf-row{display:flex;align-items:flex-start;gap:8px;padding:12px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.wf-row:first-child{border-top:0;padding-top:3px}.wf-row:last-child{padding-bottom:0}
+.wf-main{flex:1;min-width:0;display:grid;gap:4px}.wf-title{font-weight:600;font-size:15px;word-break:keep-all;overflow-wrap:anywhere}
+.wf-next{font-size:13px;color:var(--muted);line-height:1.45;overflow-wrap:anywhere}
+.wf-row:hover .wf-title{text-decoration:underline;text-underline-offset:3px}
+#v-home .qcap .seg{justify-content:flex-start}#v-home .qcap .seg label{flex:1;text-align:center}
+#v-home .noah-card{background:linear-gradient(135deg,#fff,var(--accent-soft))}
+#v-work .work-page-head h2{margin:0;color:var(--navy);font-size:26px;letter-spacing:-.03em}
+#v-work .work-page-head p{margin:3px 0 0;color:var(--muted);font-size:14px}
+#v-work .work-manager{border-top:3px solid var(--navy)}
+#v-work #w-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(125px,.33fr) minmax(95px,.26fr);gap:8px;align-items:stretch;margin-bottom:10px}
+#v-work #w-title{grid-column:1/-1}
+#v-work #w-next-action{grid-column:1/3;min-width:0}
+#v-work #w-form>.btn{grid-column:3;white-space:nowrap}
+#v-work .work-filter-label{font-size:12px;color:var(--muted);font-weight:600;margin:10px 0 4px}
+#v-work .work-status-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(96px,1fr));gap:6px}
+#v-work .work-status-grid button{min-height:42px;border-radius:9px;font-weight:600}
+#v-work .work-search{display:flex;gap:8px;margin-top:8px;align-items:stretch}
+#v-work #w-q{flex:1;min-width:0;width:auto;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+#v-work #w-clear{white-space:nowrap}
+#v-work .work-result{font-size:12px;margin:10px 0 0}
+#v-work .witem{margin:8px 0;border:1px solid #d6ddea;border-radius:12px;background:#fff}
+#v-work .witem summary{min-height:56px;padding:10px 12px}
+#v-work .witem summary .main{min-width:0;overflow-wrap:anywhere}
+#v-work .witem summary b{font-size:15px;line-height:1.45}
+#v-work .witem .work-nextline{font-size:13px;line-height:1.45;color:var(--navy);padding:5px 0 1px;word-break:keep-all;overflow-wrap:anywhere}
+#v-work .witem .work-nextline.pending{color:var(--muted);font-style:italic}
+#v-work .witem .wbody{border-top:1px solid var(--line);margin:0;padding:12px}
+#v-work .witem summary .meter{margin-top:5px}
+#v-work .witem[open]{border-color:var(--accent)}
+@media(min-width:900px){#v-home.on:not(.hedit){grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}
+#v-home .hstats a{min-height:90px}#v-home [data-blk="flow"],#v-home [data-blk="workfocus"]{align-self:stretch}
+#v-work #w-form{grid-template-columns:minmax(170px,1fr) minmax(140px,.8fr) 150px 110px auto}
+#v-work #w-title,#v-work #w-next-action,#v-work #w-form>.btn{grid-column:auto}
+#v-work #w-next-action{grid-column:2;grid-row:1}#v-work #w-cat{grid-column:3;grid-row:1}#v-work #w-status{grid-column:4;grid-row:1}#v-work #w-form>.btn{grid-column:5;grid-row:1}
+}
+@media(max-width:640px){#v-home .dash-title h2{font-size:20px}#v-home .hstats a{min-height:62px}
+#v-home .hstats b{font-size:21px}#v-home .hstats{gap:6px}
+#v-home .qcap .quick-heading small{font-size:11px}
+#v-home .noah-help{font-size:11px}
+#v-work .work-page-head h2{font-size:21px}#v-work .work-page-head p{font-size:12.5px}
+#v-work #w-form{grid-template-columns:1fr 1fr}#v-work #w-title,#v-work #w-next-action{grid-column:1/-1}#v-work #w-form>.btn{grid-column:1/-1;min-height:44px}
+#v-work .work-status-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#v-work .work-status-grid button{min-height:40px}
+#v-work .witem summary{padding:10px 8px}#v-work .witem summary b{font-size:14.5px}
+.wf-row{padding:10px 0}.wf-title{font-size:14px}.wf-next{font-size:12.5px}
+}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -140,7 +194,7 @@ nav.tabs a[aria-current="page"]{color:var(--navy);font-weight:700}
   <a class="wxchip" id="wxchip" href="#news" hidden></a>
 </div></header>
 <nav class="tabs" aria-label="메뉴"><div class="wrap">
-  <a href="#home">홈</a><a href="#work">업무</a><a href="#plan">일정</a><a href="#money">가계부</a><a href="#notes">메모</a><a href="#news">뉴스</a><a href="#stock">증권뉴스</a>
+  <a href="#home">홈</a><a href="#work">업무</a><a href="#plan">일정</a><a href="#notes">메모</a><a href="#news">뉴스</a><a href="#stock">증권뉴스</a>
 </div></nav>
 <div class="notice" id="notice" role="status" aria-live="polite" hidden></div>
 <div class="remind" id="remind" role="alertdialog" aria-live="assertive" aria-labelledby="rm-title" hidden></div>
@@ -149,7 +203,7 @@ nav.tabs a[aria-current="page"]{color:var(--navy);font-weight:700}
 
 <!-- 홈 -->
 <section class="view" id="v-home">
-  <div class="hbar wide" id="home-bar"><div class="dash-title"><h2>오늘의 대시보드</h2><p>업무 · 일정 · 지출을 한눈에</p></div><button class="hb-edit" id="home-edit" type="button" aria-pressed="false">⇅ 홈 순서</button></div>
+  <div class="hbar wide" id="home-bar"><div class="dash-title"><h2>오늘의 대시보드</h2><p>오늘의 일정과 다음 행동을 한눈에</p></div><button class="hb-edit" id="home-edit" type="button" aria-pressed="false">⇅ 홈 순서</button></div>
   <div class="hblk wide" data-blk="stats" data-name="오늘 요약">
     <nav class="hstats" id="hstats" aria-label="오늘 요약"></nav>
   </div>
@@ -171,20 +225,19 @@ nav.tabs a[aria-current="page"]{color:var(--navy);font-weight:700}
     </div>
   </div>
   <div class="hblk" data-blk="quick" data-name="빠른 기록">
-    <form class="card qcap" id="quick"><h2 class="quick-heading">빠른 기록 <small>할 일 · 일정 · 지출 · 메모</small></h2>
+    <form class="card qcap" id="quick"><h2 class="quick-heading">빠른 기록 <small>할 일 · 일정 · 메모</small></h2>
       <div class="seg" role="radiogroup" aria-label="기록 종류">
         <label><input type="radio" name="qtype" id="qt-auto" value="auto" checked><span>자동</span></label>
         <label><input type="radio" name="qtype" id="qt-task" value="task"><span>할 일</span></label>
         <label><input type="radio" name="qtype" id="qt-event" value="event"><span>일정</span></label>
-        <label><input type="radio" name="qtype" id="qt-spend" value="spend"><span>지출</span></label>
         <label><input type="radio" name="qtype" id="qt-memo" value="memo"><span>메모</span></label>
       </div>
       <div class="qrow">
         <label for="q-text" class="sr">빠른 기록</label>
-        <input id="q-text" placeholder="예: 내일 3시 미팅 · 점심 12000 · 은행 가기" autocomplete="off" required>
+        <input id="q-text" placeholder="예: 내일 3시 미팅 · 은행 가기" autocomplete="off" required>
         <button class="btn" type="submit">기록</button>
       </div>
-      <p class="qprev" id="q-prev" aria-live="polite">시간을 적으면 일정, 금액을 적으면 지출, 나머지는 할 일로 기록됩니다.</p>
+      <p class="qprev" id="q-prev" aria-live="polite">시간을 적으면 일정, 메모로 시작하면 메모, 그 외는 할 일로 기록됩니다.</p>
     </form>
   </div>
   <div class="hblk" data-blk="flow" data-name="오늘 흐름 · 할 일">
@@ -195,11 +248,10 @@ nav.tabs a[aria-current="page"]{color:var(--navy);font-weight:700}
       <ul class="list" id="home-tasks"></ul>
     </div>
   </div>
-  <div class="hblk" data-blk="money" data-name="가계부">
-    <div class="card hmoney">
-      <h2>이번 달 가계부 <a href="#money" class="muted" style="font-size:13px;font-weight:400">자세히</a></h2>
-      <div id="home-money"></div>
-    </div>
+  <!-- 숨겨진 기존 기록 호환 컨테이너: 실제 가계부 데이터는 그대로 보존 -->
+  <div id="home-money" hidden></div>
+  <div class="hblk" data-blk="workfocus" data-name="다음 행동">
+    <div class="card workfocus"><h2>지금 할 업무 <a href="#work" class="muted" style="font-size:13px;font-weight:400">전체 업무 →</a></h2><div id="home-work-focus"></div></div>
   </div>
   <div class="hblk" data-blk="news" data-name="오늘의 이슈">
     <div class="card">
@@ -266,6 +318,27 @@ nav.tabs a[aria-current="page"]{color:var(--navy);font-weight:700}
 
 <!-- 업무 -->
 <section class="view" id="v-work">
+  <div class="wide work-page-head"><h2>업무 관리</h2><p>지금 해야 할 일부터 완료까지, 한곳에서 관리하세요.</p></div>
+  <div class="card wide work-manager">
+    <h2>업무 목록 <small id="w-count"></small></h2>
+    <div id="w-import"></div>
+    <form class="add" id="w-form">
+      <input class="grow" id="w-title" placeholder="새 업무 이름" required autocomplete="off">
+      <select id="w-cat" aria-label="분류"></select>
+      <select id="w-status" aria-label="상태"><option>예정</option><option>진행 중</option><option>완료</option><option>보류</option></select>
+      <input class="grow" id="w-next-action" placeholder="다음 행동 (선택)" autocomplete="off">
+      <button class="btn" type="submit">업무 추가</button>
+    </form>
+    <div id="w-cated"></div>
+    <div class="wfilter">
+      <div class="work-filter-label">상태 선택</div>
+      <div class="chips work-status-grid" id="w-stats" role="group" aria-label="상태로 거르기"></div>
+      <div class="work-filter-label">분류 선택</div>
+      <div class="chips" id="w-cats" role="group" aria-label="분류로 거르기"></div>
+      <div class="work-search"><input id="w-q" type="search" placeholder="제목 또는 다음 행동 검색" aria-label="업무 검색"><button class="btn ghost sm" id="w-clear" type="button">필터 초기화</button></div>
+    </div>
+    <p class="work-result muted" id="w-result" aria-live="polite"></p><div id="w-list"></div>
+  </div>
   <div class="card wide">
     <h2>이번 주 시간 <span class="weeknav"><button class="mini" type="button" id="w-prev" aria-label="지난주">‹</button><span id="w-week-label"></span><button class="mini" type="button" id="w-next" aria-label="다음 주">›</button></span></h2>
     <div id="w-week"></div>
@@ -282,23 +355,6 @@ nav.tabs a[aria-current="page"]{color:var(--navy);font-weight:700}
       </form>
       <ul class="list" id="w-time-list"></ul>
     </details>
-  </div>
-  <div class="card wide">
-    <h2>업무 <small id="w-count"></small></h2>
-    <div id="w-import"></div>
-    <form class="add" id="w-form">
-      <input class="grow" id="w-title" placeholder="새 업무 이름" required autocomplete="off">
-      <select id="w-cat" aria-label="분류"></select>
-      <select id="w-status" aria-label="상태"><option>예정</option><option>진행 중</option><option>완료</option><option>보류</option></select>
-      <button class="btn" type="submit">추가</button>
-    </form>
-    <div id="w-cated"></div>
-    <div class="wfilter">
-      <div class="chips" id="w-cats" role="group" aria-label="분류로 거르기"></div>
-      <div class="chips" id="w-stats" role="group" aria-label="상태로 거르기"></div>
-      <input id="w-q" type="search" placeholder="업무 검색" aria-label="업무 검색">
-    </div>
-    <div id="w-list"></div>
   </div>
   <div class="card wide">
     <h2>신규 사업 아이디어 <small id="idea-count"></small></h2>
@@ -342,7 +398,7 @@ nav.tabs a[aria-current="page"]{color:var(--navy);font-weight:700}
 </section>
 
 <!-- 가계부 -->
-<section class="view" id="v-money">
+<section class="view" id="v-money" hidden aria-hidden="true">
   <div class="card wide" style="padding:8px">
     <div class="seg" role="radiogroup" aria-label="가계부 화면">
       <label style="flex:1;text-align:center"><input type="radio" name="mtab" id="mtab-cal" value="cal" checked><span>달력</span></label>
@@ -817,16 +873,14 @@ function parseQuick(text,forced){var t=String(text||"").trim(),rest=t,d=new Date
   else if((m=rest.match(/(오전|오후|아침|저녁|밤)?\s*(\d{1,2})\s*시(?:\s*(\d{1,2})\s*분|\s*(반))?/))){hh=+m[2];mm=m[3]?+m[3]:(m[4]?30:0);
     if((m[1]==="오후"||m[1]==="저녁"||m[1]==="밤")&&hh<12)hh+=12;else if(!m[1]&&hh>=1&&hh<=7)hh+=12;rest=rest.replace(m[0],"")}
   if(hh!=null&&(hh>23||mm>59))hh=null;
-  if((m=rest.match(/(\d{1,3}(?:,\d{3})+|\d{3,})\s*원?/))){amt=+m[1].replace(/,/g,"");rest=rest.replace(m[0],"")}
   var memo=/^(메모|아이디어)\s*[:：]?\s*/.test(t);if(memo)rest=rest.replace(/^\s*(메모|아이디어)\s*[:：]?\s*/,"");
   rest=rest.replace(/\s+/g," ").replace(/^[\s,·]+|[\s,·]+$/g,"");
-  var kind=forced&&forced!=="auto"?forced:memo?"memo":(amt&&hh==null)?"spend":hh!=null?"event":"task";
+  var kind=forced&&forced!=="auto"&&forced!=="spend"?forced:memo?"memo":hh!=null?"event":"task";
   var date=ymd(day||base),time=hh!=null?pad(hh)+":"+pad(mm):"";
   return{kind:kind,date:date,hasDay:!!day,time:time,amt:amt,title:kind==="memo"?(rest||t):(rest||t),raw:t}}
-function quickLabel(q){var KN={task:"할 일",event:"일정",spend:"지출",memo:"메모"},parts=[];
+function quickLabel(q){var KN={task:"할 일",event:"일정",memo:"메모"},parts=[];
   if(q.kind==="event")parts.push(nice(q.date)+(q.time?" "+q.time:""));
   if(q.kind==="task"&&q.hasDay)parts.push(nice(q.date)+"까지");
-  if(q.kind==="spend")parts.push(q.amt?won(q.amt):"금액을 함께 적어 주세요");
   if(q.title)parts.push(q.title);
   return{kind:KN[q.kind],rest:parts.join(" · ")}}
 function render(){
@@ -867,8 +921,13 @@ function render(){
   hm.appendChild(h("div",{class:"muted",style:"font-size:13px",text:"이번 달 지출"}));hm.appendChild(h("div",{class:"big",text:cur.out?"-"+won(cur.out):won(0)}));
   hm.appendChild(h("div",{class:"tiles"},tile("오늘 지출",todayOut?"-"+won(todayOut):won(0)),tile("이번 달 수입",cur.inc?"+"+won(cur.inc):won(0)),tile("수입 − 지출",signed(cur.inc-cur.out))));
   var lb=latest(),lbToday=lb&&lb.b.date===td,lbCount=lbToday?((lb.s.economy||[]).length+(lb.s.stock||[]).length+(lb.s.news||[]).length):0,hs=$("#hstats");hs.textContent="";
-  [["#home-tasks","오늘 할 일",open.length+"개"],["#plan","오늘 일정",evs.length+"개"],["#work","진행 중 업무",(S.work||[]).filter(function(w){return w.status==="진행 중"}).length+"개"],["#money","오늘 지출",won(cur.byDay[new Date().getDate()]||0)]].forEach(function(x){
+  [["#home-tasks","오늘 할 일",open.length+"개"],["#plan","오늘 일정",evs.length+"개"],["#work","진행 중 업무",(S.work||[]).filter(function(w){return w.status==="진행 중"}).length+"개"],["#work","완료 업무",(S.work||[]).filter(function(w){return w.status==="완료"}).length+"개"]].forEach(function(x){
     hs.appendChild(h("a",{href:x[0]==="#home-tasks"?"#home":x[0],onclick:x[0]==="#home-tasks"?function(e){e.preventDefault();var t=$("#home-tasks");if(t)t.closest(".hblk").scrollIntoView({behavior:"smooth",block:"start"})}:null},h("span",{class:"k",text:x[1]}),h("b",{text:x[2]})))});
+  var fw=$("#home-work-focus"), workRows=(S.work||[]).filter(function(w){return w.status==="진행 중"||w.status==="예정"});
+  var workShown=workRows.filter(function(w){return w.status==="진행 중"}).concat(workRows.filter(function(w){return w.status==="예정"})).slice(0,4);
+  fw.textContent="";
+  if(!workShown.length)fw.appendChild(h("p",{class:"empty",text:"진행 중이거나 예정된 업무가 없습니다. 업무 탭에서 새 업무를 추가해 보세요."}));
+  else workShown.forEach(function(w){fw.appendChild(h("a",{class:"wf-row",href:"#work",onclick:function(){window.WBOpenWork=w.id}},h("div",{class:"wf-main"},h("span",{class:"wf-title",text:w.title}),h("span",{class:"wf-next",text:w.next?"다음: "+w.next:"다음 행동을 정해 보세요"})),h("span",{class:"pill "+(w.status==="진행 중"?"info":"plain"),text:w.status})))});
   var m=monthSum(viewMonth),vp=viewMonth.split("-");
   $("#m-label").textContent=vp[0]+"년 "+(+vp[1])+"월";$("#m-now").hidden=m.isNow;
   var mt=$("#m-tiles");mt.textContent="";mt.appendChild(tile("수입",won(m.inc)));mt.appendChild(tile("지출",won(m.out)));mt.appendChild(tile("수지",signed(m.inc-m.out)));
@@ -907,16 +966,14 @@ function on(id,fn){$(id).addEventListener("submit",function(e){e.preventDefault(
 function val(id){return ($(id).value||"").trim()}
 function qtype(){return document.querySelector('input[name="qtype"]:checked').value}
 function showPrev(){var t=val("#q-text"),pv=$("#q-prev");pv.textContent="";
-  if(!t){pv.textContent="시간을 적으면 일정, 금액을 적으면 지출, 나머지는 할 일로 기록됩니다.";return}
+  if(!t){pv.textContent="시간을 적으면 일정, 메모로 시작하면 메모, 그 외는 할 일로 기록됩니다.";return}
   var l=quickLabel(parseQuick(t,qtype()));pv.appendChild(document.createTextNode("→ "));pv.appendChild(h("b",{text:l.kind}));pv.appendChild(document.createTextNode(" · "+l.rest))}
 $("#q-text").addEventListener("input",showPrev);
 document.querySelectorAll('input[name="qtype"]').forEach(function(r){r.addEventListener("change",showPrev)});
 on("#quick",function(){var q=parseQuick(val("#q-text"),qtype()),l=quickLabel(q);if(!q.raw)return;
-  if(q.kind==="spend"&&!q.amt){toast("지출은 금액을 함께 적어 주세요 (예: 점심 12000)");return}
   if(q.kind==="task")add("tasks",{text:q.title,due:q.hasDay?q.date:"",done:false});
   else if(q.kind==="event")add("events",{title:q.title,date:q.date,time:q.time});
   else if(q.kind==="memo")add("notes",{text:q.title,tag:"메모",at:new Date().toISOString()});
-  else moneyAdd(q.date.slice(0,7),{type:"out",amt:q.amt,cat:"기타",memo:q.title,date:q.date});
   $("#q-text").value="";showPrev();toast(l.kind+"(으)로 기록했습니다 · "+l.rest)});
 var mc=$("#m-cats");radioCats(mc,"mcat","money");$("#m-cated").appendChild(catEditor("money","지출 분류"));
 function mtype(){return document.querySelector('input[name="mtype"]:checked').value}
@@ -952,8 +1009,8 @@ $("#restore").addEventListener("change",function(e){var f=e.target.files[0];if(!
     catch(x){toast("업무 보드(홈보드) 백업 파일이 아닙니다")}e.target.value=""};r.readAsText(f)});
 
 /* ---------- 화면 전환 ---------- */
-var VIEWS=["home","work","plan","money","notes","news","stock","inbox"];
-function route(){var v=(location.hash||"").slice(1);if(VIEWS.indexOf(v)<0)v="home";
+var VIEWS=["home","work","plan","notes","news","stock","inbox"];
+function route(){var v=(location.hash||"").slice(1);if(v==="money"){v="home";try{history.replaceState(null,"","#home")}catch(e){}}if(VIEWS.indexOf(v)<0)v="home";
   VIEWS.forEach(function(k){$("#v-"+k).classList.toggle("on",k===v)});
   document.querySelectorAll("nav.tabs a").forEach(function(a){if(a.getAttribute("href")==="#"+v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
   window.scrollTo(0,0);draw()}
