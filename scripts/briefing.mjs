@@ -19,7 +19,7 @@ const pick = (block, tag) => {
   return m ? decode(m[1]) : "";
 };
 async function headlines(url) {
-  const res = await fetch(url, { headers: { "user-agent": "homeboard-briefing" } });
+  const res = await fetch(url, { headers: { "user-agent": "homeboard-briefing" }, signal: AbortSignal.timeout(20000) });
   if (!res.ok) throw new Error(`${url} -> ${res.status}`);
   const xml = await res.text();
   return xml.split("<item>").slice(1, 41).map((b) => {
@@ -31,18 +31,18 @@ async function headlines(url) {
   }).filter((x) => x.t && /^https?:\/\//.test(x.url));
 }
 
-// 실행 시각(한국)으로 시간대를 정한다: 11시 전 아침(morning), 16시 전 점심(afternoon), 그 뒤 저녁(night).
+// 실행 시각(한국)으로 시간대를 정한다: 12:30 전 아침(morning), 20:30 전 점심(afternoon), 그 뒤 저녁(night).
 // 새벽 5시 전에 손으로 실행하면 전날 저녁으로 친다. 키 이름은 예전 파일과 맞추려고 그대로 둔다.
 function slotOf(now) {
   const kst = new Date(now.getTime() + 9 * 3600 * 1000);
-  const hr = kst.getUTCHours();
+  const hr = kst.getUTCHours(), minute = hr * 60 + kst.getUTCMinutes();
   if (hr < 5) return { date: new Date(kst.getTime() - 86400000).toISOString().slice(0, 10), slot: "night" };
-  return { date: kst.toISOString().slice(0, 10), slot: hr < 11 ? "morning" : hr < 16 ? "afternoon" : "night" };
+  return { date: kst.toISOString().slice(0, 10), slot: minute < 750 ? "morning" : minute < 1230 ? "afternoon" : "night" };
 }
 
 // GitHub 예약 실행은 몇 시간씩 늦게 시작될 때가 있다. 그래서 예약 실행이면 "실제로 시작한 시각"이 아니라
 // "어느 예약 시간(cron)으로 실행됐는지"로 시간대와 날짜를 정한다. (손으로 실행하면 지금 시각 기준)
-const CRON_SLOT = { "7 22 * * *": "morning", "37 23 * * *": "morning", "7 3 * * *": "afternoon", "7 4 * * *": "afternoon", "7 9 * * *": "night", "7 10 * * *": "night" };
+const CRON_SLOT = { "30 23 * * *": "morning", "45 23 * * *": "morning", "30 3 * * *": "afternoon", "45 3 * * *": "afternoon", "30 11 * * *": "night", "45 11 * * *": "night", "7 22 * * *": "morning", "37 23 * * *": "morning", "7 3 * * *": "afternoon", "7 4 * * *": "afternoon", "7 9 * * *": "night", "7 10 * * *": "night" };
 async function scheduledCron() {
   if (process.env.BRIEFING_CRON) return process.env.BRIEFING_CRON;
   if (process.env.GITHUB_EVENT_NAME !== "schedule" || !process.env.GITHUB_EVENT_PATH) return "";
@@ -74,7 +74,7 @@ const slots = prev.date === date && prev.slots ? { ...prev.slots } : {};
 
 // 예약 실행이 빠질 때를 대비해 시간대마다 예비 실행이 한 번 더 온다.
 // 그 시간대 뉴스가 이미 있으면 예비 실행은 아무것도 하지 않는다 (수동 실행은 항상 새로 받는다).
-if (process.env.GITHUB_EVENT_NAME === "schedule" && slots[slot]) {
+if (process.env.GITHUB_EVENT_NAME === "schedule" && slots[slot] && ["economy","stock","news"].every(k => slots[slot][k]?.length)) {
   console.log(`${date} ${slot}: 이미 갱신된 시간대라 이번 예비 실행은 건너뜁니다.`);
   process.exit(0);
 }
@@ -100,9 +100,8 @@ for (const [key, url] of Object.entries(FEEDS)) {
     if (list.length) { entry[key] = fresh(list); ok++; }
   } catch (e) { console.error("실패:", key, e.message); }
 }
-if (!ok) {
-  console.log("받아온 헤드라인이 없어 기존 파일을 유지합니다.");
-  process.exit(0);
+if (ok !== Object.keys(FEEDS).length) {
+  throw new Error("일부 뉴스 수집 실패: 기존 파일 유지, 예비 실행에서 재시도");
 }
 entry.economy ||= slots[slot]?.economy || [];
 entry.stock ||= slots[slot]?.stock || [];
@@ -114,6 +113,8 @@ const week = [...(prev.week || []).filter((g) => g.date !== date), { date, items
   .sort((a, b) => (a.date < b.date ? -1 : 1)).slice(-7);
 
 // economy/news 는 예전 버전 앱도 읽을 수 있게 최신 시간대를 그대로 둔다
-const next = { date, slot, updatedAt: entry.at, slots, economy: entry.economy, news: entry.news, week };
+const latestSlot = ["night", "afternoon", "morning"].find(k => slots[k]);
+const latestEntry = slots[latestSlot];
+const next = { date, slot: latestSlot, updatedAt: latestEntry.at, slots, economy: latestEntry.economy, news: latestEntry.news, week };
 await writeFile(FILE, JSON.stringify(next, null, 1) + "\n");
 console.log(`${date} ${slot}: 경제 ${entry.economy.length}건, 증권 ${entry.stock.length}건, 뉴스 ${entry.news.length}건`);
