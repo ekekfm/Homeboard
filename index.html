@@ -29,6 +29,68 @@
 .noah-help{font-size:12px;color:var(--muted);margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line);word-break:keep-all}
 @media(max-width:640px){.noah-top{gap:10px}.noah-copy{flex-basis:170px}.noah-open{width:100%}.noah-help{line-height:1.5}}
 </style>
+<style>
+/* 홈 대시보드 전용: 기존 탭과 저장 기능에는 영향을 주지 않는다. */
+#v-home .hbar{justify-content:space-between;align-items:center;margin:0 0 2px}
+#v-home .dash-title h2{font-size:22px;line-height:1.25;margin:0;color:var(--navy);font-weight:700;letter-spacing:-.025em}
+#v-home .dash-title p{font-size:12px;color:var(--muted);margin:3px 0 0}
+#v-home.hedit .dash-title{display:none}
+#v-home .hstats{gap:10px}
+#v-home .hstats a{min-height:86px;justify-content:center;padding:12px 15px;gap:4px;border-radius:14px;background:var(--surface);box-shadow:0 2px 8px rgba(18,35,90,.045);border-left:3px solid var(--accent)}
+#v-home .hstats .k{font-size:12.5px;white-space:normal;font-weight:500;line-height:1.35}
+#v-home .hstats b{font-size:25px;line-height:1.15;letter-spacing:-.035em;color:var(--navy)}
+#v-home .hblk>.card{box-shadow:0 2px 8px rgba(18,35,90,.035)}
+#v-home .card h2{color:var(--navy);font-weight:700;font-size:16px;margin-bottom:10px}
+#v-home .noah-card{padding:14px 16px;background:linear-gradient(108deg,#fff,var(--accent-soft))}
+#v-home .noah-copy h2{font-size:19px;margin-bottom:3px}
+#v-home .noah-help{font-size:11.5px;margin:9px 0 0;padding-top:7px}
+#v-home .noah-open{min-height:44px}
+#v-home .qcap{gap:8px}
+#v-home .quick-heading{margin:0}
+#v-home .quick-heading small{font-size:11px;line-height:1.3;text-align:right}
+#v-home .qrow input{min-height:44px}
+#v-home .qprev{font-size:12px}
+#v-home .hmoney .tiles .tile{border:1px solid var(--line);background:var(--sunken)}
+#v-home [data-blk="flow"] .subh{padding-top:10px}
+#v-home [data-blk="news"] .nl a{line-height:1.5}
+#v-home [data-blk="sync"] .card,#v-home [data-blk="settings"] .card{box-shadow:none}
+/* 홈 화면 뉴스 알림은 내용을 가리지 않는 간결한 안내 띠로 표시 */
+body:has(#v-home.on) .notice{position:relative;top:auto;left:auto;right:auto;max-width:1168px;margin:8px auto 0;padding:8px 12px;border:1px solid var(--line);border-radius:12px;box-shadow:none;display:flex;flex-wrap:wrap;align-items:center;gap:8px;animation:none}
+body:has(#v-home.on) .notice .nh{flex:1 1 180px;margin:0;gap:8px}
+body:has(#v-home.on) .notice .nh b{font-size:13px}
+body:has(#v-home.on) .notice .nr{display:none}
+body:has(#v-home.on) .notice .acts{margin:0;gap:6px}
+body:has(#v-home.on) .notice .acts .btn{min-height:34px;padding:5px 10px;font-size:12px}
+@media(min-width:900px){
+  #v-home.on:not(.hedit){gap:12px;grid-auto-flow:row;align-items:start}
+  #v-home:not(.hedit) [data-blk="noah"],#v-home:not(.hedit) [data-blk="quick"]{align-self:stretch}
+  #v-home .noah-copy{flex-basis:160px}
+}
+@media(max-width:640px){
+  #v-home .dash-title h2{font-size:18px}
+  #v-home .dash-title p{font-size:11px}
+  #v-home .hstats{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  #v-home .hstats a{min-height:66px;padding:9px 10px;gap:3px;border-radius:11px}
+  #v-home .hstats .k{font-size:11.5px}
+  #v-home .hstats b{font-size:21px}
+  #v-home .card{padding:12px}
+  #v-home .card h2{font-size:15px}
+  #v-home .noah-top{gap:8px}
+  #v-home .noah-icon{width:38px;height:38px;border-radius:11px}
+  #v-home .noah-icon svg{width:20px;height:20px}
+  #v-home .noah-copy{flex-basis:125px}
+  #v-home .noah-copy h2{font-size:16px;margin:2px 0 0}
+  #v-home .noah-copy .noah-kicker{font-size:9px}
+  #v-home .noah-copy p:not(.noah-kicker){font-size:12px;line-height:1.4}
+  #v-home .noah-open{width:auto;flex:1 1 100%;min-height:40px;font-size:13px}
+  #v-home .noah-help{font-size:11px}
+  #v-home .quick-heading small{font-size:10px}
+  #v-home .qcap .seg span{padding:6px 8px}
+  #v-home .qrow input{font-size:16px}
+  body:has(#v-home.on) .notice{margin:7px 10px 0;padding:6px 9px;gap:5px}
+  body:has(#v-home.on) .notice .nh{flex-basis:100%}
+}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -46,12 +108,12 @@
 
 <!-- 홈 -->
 <section class="view" id="v-home">
-  <div class="hbar wide" id="home-bar"><button class="hb-edit" id="home-edit" type="button" aria-pressed="false">⇅ 홈 순서</button></div>
+  <div class="hbar wide" id="home-bar"><div class="dash-title"><h2>오늘의 대시보드</h2><p>업무 · 일정 · 지출을 한눈에</p></div><button class="hb-edit" id="home-edit" type="button" aria-pressed="false">⇅ 홈 순서</button></div>
   <div class="hblk wide" data-blk="stats" data-name="오늘 요약">
     <nav class="hstats" id="hstats" aria-label="오늘 요약"></nav>
   </div>
   <!-- 노아 대화 바로가기: 공식 ChatGPT Dot 화면으로 연결 (개인 식별자 및 대화 내용은 저장하지 않음) -->
-  <div class="hblk wide" data-blk="noah" data-name="노아 대화" id="noah-panel">
+  <div class="hblk" data-blk="noah" data-name="노아 대화" id="noah-panel">
     <div class="card noah-card" aria-labelledby="noah-heading">
       <div class="noah-top">
         <span class="noah-icon" aria-hidden="true">
@@ -60,15 +122,15 @@
         <div class="noah-copy">
           <p class="noah-kicker">PERSONAL AI ASSISTANT</p>
           <h2 id="noah-heading">노아와 대화</h2>
-          <p>오늘의 업무, 일정, 아이디어를 노아와 함께 정리해 보세요.</p>
+          <p>궁금한 일이나 오늘의 계획을 함께 정리해 보세요.</p>
         </div>
         <a class="noah-open btn" href="https://chatgpt.com/dots" target="_blank" rel="noopener noreferrer">대화 열기 <span aria-hidden="true">↗</span></a>
       </div>
-      <p class="noah-help">PC에서는 ChatGPT에서 기존 대화를 이어갈 수 있습니다. 휴대폰에서 웹 화면이 열리면 ChatGPT 앱의 Dot 탭에서 노아를 선택하세요.</p>
+      <p class="noah-help">PC: 기존 ChatGPT 대화 · 모바일: ChatGPT 앱의 Dot 탭 (웹에서 열리는 경우)</p>
     </div>
   </div>
-  <div class="hblk wide" data-blk="quick" data-name="빠른 기록">
-    <form class="card qcap" id="quick">
+  <div class="hblk" data-blk="quick" data-name="빠른 기록">
+    <form class="card qcap" id="quick"><h2 class="quick-heading">빠른 기록 <small>할 일 · 일정 · 지출 · 메모</small></h2>
       <div class="seg" role="radiogroup" aria-label="기록 종류">
         <label><input type="radio" name="qtype" id="qt-auto" value="auto" checked><span>자동</span></label>
         <label><input type="radio" name="qtype" id="qt-task" value="task"><span>할 일</span></label>
@@ -86,7 +148,7 @@
   </div>
   <div class="hblk" data-blk="flow" data-name="오늘 흐름 · 할 일">
     <div class="card">
-      <h2><span>오늘 흐름</span> <a href="#plan" class="muted" style="font-size:13px;font-weight:400">일정 전체</a></h2>
+      <h2><span>오늘 일정 · 할 일</span> <a href="#plan" class="muted" style="font-size:13px;font-weight:400">일정 전체</a></h2>
       <div id="home-tl"></div>
       <h3 class="subh">할 일 <small id="home-task-count"></small></h3>
       <ul class="list" id="home-tasks"></ul>
@@ -94,7 +156,7 @@
   </div>
   <div class="hblk" data-blk="money" data-name="가계부">
     <div class="card hmoney">
-      <h2>가계부 <a href="#money" class="muted" style="font-size:13px;font-weight:400">자세히</a></h2>
+      <h2>이번 달 가계부 <a href="#money" class="muted" style="font-size:13px;font-weight:400">자세히</a></h2>
       <div id="home-money"></div>
     </div>
   </div>
@@ -764,7 +826,7 @@ function render(){
   hm.appendChild(h("div",{class:"muted",style:"font-size:13px",text:"이번 달 지출"}));hm.appendChild(h("div",{class:"big",text:"-"+won(cur.out)}));
   hm.appendChild(h("div",{class:"tiles"},tile("오늘 지출","-"+won(todayOut)),tile("이번 달 수입","+"+won(cur.inc)),tile("수입 − 지출",signed(cur.inc-cur.out))));
   var lb=latest(),lbToday=lb&&lb.b.date===td,lbCount=lbToday?((lb.s.economy||[]).length+(lb.s.stock||[]).length+(lb.s.news||[]).length):0,hs=$("#hstats");hs.textContent="";
-  [["#home-tasks","남은 할 일",open.length+"개"],["#work","진행 중 업무",(S.work||[]).filter(function(w){return w.status==="진행 중"}).length+"개"],["#money","오늘 지출",won(cur.byDay[new Date().getDate()]||0)],["#news",lbToday?lb.name+" 뉴스":"오늘 뉴스",lbToday?lbCount+"건":"대기 중"]].forEach(function(x){
+  [["#home-tasks","오늘 할 일",open.length+"개"],["#plan","오늘 일정",evs.length+"개"],["#work","진행 중 업무",(S.work||[]).filter(function(w){return w.status==="진행 중"}).length+"개"],["#money","오늘 지출",won(cur.byDay[new Date().getDate()]||0)]].forEach(function(x){
     hs.appendChild(h("a",{href:x[0]==="#home-tasks"?"#home":x[0],onclick:x[0]==="#home-tasks"?function(e){e.preventDefault();var t=$("#home-tasks");if(t)t.closest(".hblk").scrollIntoView({behavior:"smooth",block:"start"})}:null},h("span",{class:"k",text:x[1]}),h("b",{text:x[2]})))});
   var m=monthSum(viewMonth),vp=viewMonth.split("-");
   $("#m-label").textContent=vp[0]+"년 "+(+vp[1])+"월";$("#m-now").hidden=m.isNow;
@@ -786,7 +848,7 @@ function render(){
   if(!wk.length)we.appendChild(h("p",{class:"empty",text:"하루씩 쌓여 최근 7일의 헤드라인을 보여줍니다."}));
   wk.forEach(function(g){we.appendChild(h("div",{class:"wk-day",text:nice(g.date)}));we.appendChild(newsList(g.items||[],false))});
   var l=latest(),hn=$("#home-news");hn.textContent="";
-  $("#home-news-meta").textContent=l?(l.name+" · "+hhmm(l.s.at)):"";
+  $("#home-news-meta").textContent=l?(l.name+" · "+hhmm(l.s.at)+(lbToday?" · "+lbCount+"건":"")):"";
   if(l)hn.appendChild(newsList((l.s.news||[]).slice(0,2).concat((l.s.economy||[]).slice(0,1),(l.s.stock||[]).slice(0,1)),false));
   else hn.appendChild(h("p",{class:"empty",text:b.error?"뉴스를 불러오지 못했습니다. 인터넷 연결을 확인하세요.":"아직 뉴스가 없습니다. 매일 오전 7시쯤 채워집니다."}));
   renderNotice();renderNotifSetting();
