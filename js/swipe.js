@@ -1,9 +1,9 @@
-/* 화면(탭) 좌우 밀기: 손가락으로 좌우로 밀면 옆 탭(홈 ↔ 업무 ↔ 일정 ↔ 가계부 ↔ 메모 ↔ 뉴스 ↔ 증권뉴스)으로 넘어간다.
+/* 화면(탭) 좌우 밀기: 손가락으로 좌우로 밀면 옆 탭(홈 ↔ 일정 ↔ 메모 ↔ 뉴스 ↔ 증권뉴스)으로 넘어간다.
    - 달력·목차 띠처럼 자체로 가로 스크롤되는 곳, 입력칸, 앱 아이콘 끌기, 일정 창이 열려 있을 때는 동작하지 않는다.
    - 위 탭을 눌러 옮길 때도 같은 방향으로 미끄러져 들어온다. */
 (function () {
   "use strict";
-  var ORDER = ["home", "work", "plan", "notes", "news", "stock"];
+  var ORDER = ["home", "plan", "notes", "news", "stock"];
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var g = null, lastView = cur();
 
