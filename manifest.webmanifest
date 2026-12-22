@@ -1,7 +1,7 @@
 {
-  "name": "업무 보드",
-  "short_name": "업무 보드",
-  "description": "일정, 할 일, 가계부, 메모, 뉴스를 PC와 폰에서 함께 보는 개인 업무 보드",
+  "name": "홈보드",
+  "short_name": "홈보드",
+  "description": "일정, 할 일, 메모, 뉴스를 PC와 폰에서 함께 보는 개인 홈보드",
   "lang": "ko",
   "start_url": "./",
   "scope": "./",
