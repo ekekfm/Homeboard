@@ -3,7 +3,7 @@
    - 위 탭을 눌러 옮길 때도 같은 방향으로 미끄러져 들어온다. */
 (function () {
   "use strict";
-  var ORDER = ["home", "work", "plan", "money", "notes", "news", "stock"];
+  var ORDER = ["home", "work", "plan", "notes", "news", "stock"];
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var g = null, lastView = cur();
 
