@@ -16,6 +16,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/app.css">
+<style>
+/* 홈보드 기존 색상 및 홈 카드 편집 방식에 맞춘 노아 패널 */
+.noah-card{background:linear-gradient(110deg,var(--surface),var(--sunken));border-color:var(--line)}
+.noah-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.noah-icon{display:grid;place-items:center;flex:none;width:48px;height:48px;background:var(--navy);color:var(--on-navy);border-radius:14px}
+.noah-copy{flex:1 1 180px;min-width:0}
+.noah-copy .noah-kicker{margin:0 0 2px;font-size:10px;letter-spacing:.09em;font-weight:600;color:var(--accent)}
+.noah-copy h2{margin:0 0 3px;font-size:19px;line-height:1.3;color:var(--navy)}
+.noah-copy p{margin:0;font-size:13px;color:var(--muted);word-break:keep-all}
+.noah-open{display:inline-flex;justify-content:center;align-items:center;gap:7px;text-decoration:none;white-space:nowrap}
+.noah-help{font-size:12px;color:var(--muted);margin:12px 0 0;padding-top:10px;border-top:1px solid var(--line);word-break:keep-all}
+@media(max-width:640px){.noah-top{gap:10px}.noah-copy{flex-basis:170px}.noah-open{width:100%}.noah-help{line-height:1.5}}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -36,6 +49,23 @@
   <div class="hbar wide" id="home-bar"><button class="hb-edit" id="home-edit" type="button" aria-pressed="false">⇅ 홈 순서</button></div>
   <div class="hblk wide" data-blk="stats" data-name="오늘 요약">
     <nav class="hstats" id="hstats" aria-label="오늘 요약"></nav>
+  </div>
+  <!-- 노아 대화 바로가기: 공식 ChatGPT Dot 화면으로 연결 (개인 식별자 및 대화 내용은 저장하지 않음) -->
+  <div class="hblk wide" data-blk="noah" data-name="노아 대화" id="noah-panel">
+    <div class="card noah-card" aria-labelledby="noah-heading">
+      <div class="noah-top">
+        <span class="noah-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.5a8.5 8.5 0 0 1-8.5 8.5 8.8 8.8 0 0 1-3.7-.8L4 20l.9-4.3a8.5 8.5 0 1 1 15.6-4.2Z"/><path d="M8 11.5h8M8 15h5"/></svg>
+        </span>
+        <div class="noah-copy">
+          <p class="noah-kicker">PERSONAL AI ASSISTANT</p>
+          <h2 id="noah-heading">노아와 대화</h2>
+          <p>오늘의 업무, 일정, 아이디어를 노아와 함께 정리해 보세요.</p>
+        </div>
+        <a class="noah-open btn" href="https://chatgpt.com/dots" target="_blank" rel="noopener noreferrer">대화 열기 <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="noah-help">PC에서는 ChatGPT에서 기존 대화를 이어갈 수 있습니다. 휴대폰에서 웹 화면이 열리면 ChatGPT 앱의 Dot 탭에서 노아를 선택하세요.</p>
+    </div>
   </div>
   <div class="hblk wide" data-blk="quick" data-name="빠른 기록">
     <form class="card qcap" id="quick">
