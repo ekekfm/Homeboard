@@ -1,7 +1,7 @@
 {
  "date": "2026-12-23",
- "slot": "afternoon",
- "updatedAt": "2026-12-23T10:34:24.378Z",
+ "slot": "night",
+ "updatedAt": "2026-12-23T18:03:40.033Z",
  "slots": {
   "morning": {
    "at": "2026-12-23T03:28:35.097Z",
@@ -236,82 +236,199 @@
      "d": "2026-12-23T06:03:30.000Z"
     }
    ]
+  },
+  "night": {
+   "at": "2026-12-23T18:03:40.033Z",
+   "economy": [
+    {
+     "t": "피치, 韓 국가신용등급 'AA-' 유지…전망 '안정적'(상보)",
+     "src": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtbFp5RUtyMWY2TzluZFgxdzJUSE15ZmoyblNUa1BReTdPUjNwa0M2dnA1dEJEbEJNRDFXQjdnV2FGLWtXcTA1QVFtU1lFeDRYZEx4Zkt4d2N3dUNUemF2WnJNaXZFTnNuM0xRc1B1SzE?oc=5",
+     "d": "2026-12-23T11:28:00.000Z"
+    },
+    {
+     "t": "가입자 3500만 실손보험…내년 평균 9.2% 오른다",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZnVQd3cxaE1aeWJfRDJlTjRLMnpxbEVBRktuOERWV1laMUVPaW82cHJfQ1pNRjFqQmRMQ3AxQ0IxVzdMeWEtOFg4U3FoTlFWd05GcWJVa0l0N29UV0lnU3ktUzd2NlU?oc=5",
+     "d": "2026-12-23T06:29:00.000Z"
+    },
+    {
+     "t": "트럼프, 대중 반도체 수출 통제 반대…\"무역전쟁 촉발할 것\"",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfek1vY2swdHROMjYybnpqUFFHRDBHRXluSm51anRLc1ltcjY4S3R0N3VjY0NkMmxFdzJTbTNkNlJsb19NU2cwd2lkb1VLS1NxS1hqOFptWk5FRzFZMkp5X1BOenlFVjg?oc=5",
+     "d": "2026-12-23T10:31:00.000Z"
+    },
+    {
+     "t": "\"꿈꿔온 성배\" 중계진 울었다‥소닉붐 '쾅' 더블캐치 초유의 성공 순간",
+     "src": "MBC 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uVEphSy10Mzk5U2lVeG0yN25xLU1yZDFYTEdvQk94c25RWTRDQjlzQWZJQ3NzNTViQUR2NFVYQU00MzRDSWVEQ2RWckMyanRkLVpiMlZIaTcxWm5paEY5akUtUFgxbDN5M1cwUG5hcS1tSzNCbXfSAXZBVV95cUxOUWtUVHVJcWJqQ1N4WW02MXJIaXpDbFUtWkVzR0xkdmNYNkFYb084ck54WHJsZDhpSlpXNGl4NkpQX3llVGxmUGRYa0tCd0ZCM2xSeG5RTUZNUXhwMmJXVFRfa2o0bTNZa3dfUlhzTURReFI0ZjJR?oc=5",
+     "d": "2026-12-23T06:39:04.000Z"
+    },
+    {
+     "t": "\"새해 영업이익 580조\"… 삼전 최고실적 잇는다",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vZ1RlOG1ySVluZXY3RUdjS3M4NWowbnEyM0lMbmtGd0Rlc2ZsaFkwTVZXd09pNVFzdjg4dV9MMDNSb0pjOVlWbEdvcWdFdw?oc=5",
+     "d": "2026-12-23T07:30:00.000Z"
+    },
+    {
+     "t": "자율수술 로봇부터 AI 병원정보시스템까지…정부, 보건의료 대표유망기술 30개 선정",
+     "src": "MEDI:GATE NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWUXhXSzdDdDVRa2JOSC1FeWVGR3hjSFM5TUJkVWJZT1BqQUNGeWhfOHBvbmJjTG1mcHdCa2VnSXhhZ0FyS09xOWU1OHg3MloxRlFUbEZn?oc=5",
+     "d": "2026-12-23T17:02:00.000Z"
+    }
+   ],
+   "stock": [
+    {
+     "t": "미래기금 투자 개시…코스피 5,220선 안착",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBCRXhXWXlaSWpRbXZGcnRVbURxVU9Lb2Vidjc4MnBPNkpXZ3lvMnpNeHh3M0h0LUhmbG15dFU1NlBzMGI1ck1FWE1IM25FWWxXTnE4MUY5QUlFZnNnM1dWc0haNmlyTmc?oc=5",
+     "d": "2026-12-23T14:04:00.000Z"
+    },
+    {
+     "t": "AI붐에 아시아 증시 출렁이자 월가 IB '역대급' 수익 챙겨",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96bnZoUGJ6MEFXM0UwRW81VDV0SzRXRzk4d21aVzkzWkpGS2dkVGJqNFptN1BqY1Q0RnBnQ1pjVmxkVlF3MFEyMXM2V0RxeU5rS0ZUM1pXOTFDTjjSAWBBVV95cUxNUjFBZnF4Sm96RjktdHo4TnRLMWJudE5CeFJkVjVXeThLeXh2cmt3allJcVNxVGZ0QzhlRTE4dWpFaThvSmtOMDRwdjZ0OGhMSjlacVZXLTBTWTlyWXRVWnI?oc=5",
+     "d": "2026-12-23T17:05:26.000Z"
+    },
+    {
+     "t": "소노인터내셔널, 6개월 만에 코스피 예심 통과",
+     "src": "인베스트조선",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYXNJVzBONlhXMUNxR3F4cFgya1ZraUR6ZkY4QmowUk82cklEc3M1M2wzUFVYUm12QkJrWWlLTC1iOVdfUDNMODZuM0p6Mm1Qb1JmTlFPLVpVRDJtdGVmMkpRNWpUeVdGRFp1NzBnRzJMbllZbHB6VEF2LWpRTXJGTGpKOA?oc=5",
+     "d": "2026-12-23T10:21:00.000Z"
+    },
+    {
+     "t": "증시 약세에 美 지수 상품·‘파킹형 ETF’에 돈 몰려",
+     "src": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZGduMUQtYzM0Ry1HWWpwVDJSS0NQdWFUakhic3doc3FNOWN0ekRCT3dxZ2lYbEQyUnBJeHE1Rm05RzZ5Znh4QWI4RF9vR01HNmsybVFHLUlua2czVGFfZkVmSGwtYXpmSWdoNVRrakhfeFpIakVSNUxkSTRSSVROT0JnUzdvRHZt0gGcAUFVX3lxTE40VTc0OFNsX09ydjdsU3Y5am9ydGNZZ21fcE42b0RPd3ItZ0lSMFV5NHF1Zy0zUGZCZHF3ZTNTT0U2Z2wtZmpxNXczVGtFTlJ2YVNHWmRqc00wSE1xZzRJYzJVVjZycW5ySHhpTkEwUndQWGdFaFM2a1VxUWlGWW5ZaTFwWDFjNHhkalZJZjQzVkJyOTR5eTZEbVNwVg?oc=5",
+     "d": "2026-12-23T15:35:00.000Z"
+    },
+    {
+     "t": "뉴욕증시, PCE 소화하며 상승 출발",
+     "src": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fVnB3OWtUWmJ2QldVMmgzc1RYR0FKeVE1LVZHd1RBalZyY3pVTXhQQ04yazB6cjMtamF3bE52Sk9oMzNERE9jbHFuWEJmbmhQNVE?oc=5",
+     "d": "2026-12-23T15:01:34.000Z"
+    },
+    {
+     "t": "[마감시황] 12/23 코스피 5,223.44, 원전·건설 순환매 반등",
+     "src": "네이버 프리미엄콘텐츠",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOM2Zqb1JGMzgxc0ZlbVZaY09XLVdlVmY0SW5td2c4VGo0QUl3MHlaNGY3MjJzTXpRejVBOV9EVm9TYmczcjFNemNJTnRoa2czSm5xS0JzaGpLUjZLOHpGa1c3MmpESzFFTnlHN3RvclA0NTk0ZW5rM2dUWmRNMnB1bzRfdVBocnRvSGQ3dnpFQWw?oc=5",
+     "d": "2026-12-23T08:55:00.000Z"
+    }
+   ],
+   "news": [
+    {
+     "t": "학생들 앞서고, 시민들 따르고... \"탄핵 규탄\" 8500명 국회 집결",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlBESjAteUYtRks0LW5QVi1tZ215eGlZWlRjTmFhbnljOEtJVl9hMHhOUXV5RkVwbnpoZ2hlMmpObVdSZG9nd1UyUHBZdWNFRjh0MmpITUJBcWxoeURIWnNVcUpld1lublhZUEZ0UjRrVFFtWGtFcmZtR0FGbzZ1eWR3a3cxaHBkNXdSSXJvNHk?oc=5",
+     "d": "2026-12-23T14:58:00.000Z"
+    },
+    {
+     "t": "조희대 탄핵 반대하는 이들에게 되묻는다 [왜냐면]",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWk5mMVdTSk1JbTY3MjFaY1MtTzZaeFlEVEpJTWFLU2c2TkJndUVCRG54OUZ5SUthZUk4dmlWcDFON19feGRUTVhjVVZyM3A0YUZBOHZLNVZ3X213cUNyT1NmT3YxcWs?oc=5",
+     "d": "2026-12-23T11:25:00.000Z"
+    },
+    {
+     "t": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5",
+     "d": "2026-12-23T13:18:00.000Z"
+    },
+    {
+     "t": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다”",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5",
+     "d": "2026-12-23T07:59:00.000Z"
+    },
+    {
+     "t": "헌재 첫 확정판결 취소…대법, 구체적 재판재개 절차·기준 마련 나서",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wSEFNOXhCVGktX2YzZzhCNmRmTlh2QXZfRjlHcXYwNnl3ZFJBNkZtbDZMZl9ORTdjb3cwVG1yMVlKanR1ZGQxMWRBZGc0eUtoSUJoRklQb2RCN25oQWtjYnk0ZmxGX3p0SWsxUl9oY0txZw?oc=5",
+     "d": "2026-12-23T13:17:00.000Z"
+    },
+    {
+     "t": "[날씨] 오늘부터 기온 점차 내림세...성탄절 한파·서쪽 눈",
+     "src": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50ckpSRFprMC1wcnhGQzR2YlJvRE5fT1phZEd0eVBsdk5Ib0szZzhMR0E1ZWZvY3Jaa2JHdDBxQUc3RVNRR2c2cVdWemJrSUpfeE5IUnBpVEhpOF9aSlE?oc=5",
+     "d": "2026-12-23T15:01:00.000Z"
+    }
+   ]
   }
  },
  "economy": [
   {
-   "t": "2차 공공기관 이전 확정, 재정·의료·문화 분야 보안관제-데이터 대이동",
-   "src": "보안뉴스",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oU2JYV0NPb2R2X1pKUDRkNzJjQTFKd2Fnd0cyeWtCaDIyak05MWFnbjhtdGh1NGVMN2pYNGxLOVJ1d25XUkpGN3NRYm40Qlh6Z25pOC1DTGpFemFPWXRjV0pVa3FHTkxTSDRB?oc=5",
-   "d": "2026-12-23T04:31:59.000Z"
-  },
-  {
-   "t": "코스피 0.97% 상승한 5,223.44 마감…코스닥은 약보합",
+   "t": "피치, 韓 국가신용등급 'AA-' 유지…전망 '안정적'(상보)",
    "src": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zS3RxQVRKcXd1cUpzWllHc0ZURHdsbXA4TzRZeGhRLWNXWTR4bzd2OEd0V1N3eWZ6ZmFxbHRBMG9fRmpyOURGTWprcW5jclpDV1drZ25JMUNDeUpEVXZvb21EODBVWTRDZWxHcVZkc03SAXRBVV95cUxPQ202RVdXZHNwaS1HNlRoemdCd3RrT1hwVVZhNEtSdjFDZkZhcjFULVp5MFRfd3FfVlZvTDFKeEdzY2tUR3pjQzJ4MG5BZHQ4UkxaSVBEMmJUeGxEendTczdnZmgxQkFpSkVUYjF0Q0xTdHI3LQ?oc=5",
-   "d": "2026-12-23T06:33:36.000Z"
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtbFp5RUtyMWY2TzluZFgxdzJUSE15ZmoyblNUa1BReTdPUjNwa0M2dnA1dEJEbEJNRDFXQjdnV2FGLWtXcTA1QVFtU1lFeDRYZEx4Zkt4d2N3dUNUemF2WnJNaXZFTnNuM0xRc1B1SzE?oc=5",
+   "d": "2026-12-23T11:28:00.000Z"
   },
   {
-   "t": "내년 실손의료보험 평균 9.2% ↑...1∼4세대 인상",
-   "src": "YTN",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZOHo4NGRCSnU3elVJemxHNm5za2lBcl9TdmtzeGMwRWJYRnRNTnJicm01NGlQS0dLWDE4a05uMUZEQ1BYVHl4eWhJMGxBa3RaVDN6aXNyOW5RdHE2anhoVFg4RUphTmhnMWQzdDdxaFBncURrbmc?oc=5",
-   "d": "2026-12-23T07:15:00.000Z"
-  },
-  {
-   "t": "한은 \"금리 0.75%p 인상 시 서울 아파트값 11.3% 하락 효과\"",
-   "src": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zWG5RcEVBYWFaWkF2dTJOQXlrNlRyM2dHLUEtRWk0WUpjQWU4WThNX05BdFhpUHhWbndZNnpXZU5kZHhqVndOeVhSbVl4UGpkSmpKRXRjWUQyZDDSAWBBVV95cUxNTmhWckZJZTE0ZnlKRWc1R0kwVWh1a1FJTzBkeDA4Rk83XzlFSXNfV01VaFQ4SDBvWFY4T3JjR0VZUUYtN1VTMFdETi1SN0lyZGdHRVRkOEtLQUxRRzN4Ym8?oc=5",
-   "d": "2026-12-23T02:00:05.000Z"
-  },
-  {
-   "t": "네덜란드 ASML, 美 반도체 수출 규제에 경고…\"공급망 혼란 우려\"",
-   "src": "한국무역협회-KITA.NET",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTlNvdnZzT3VSUXlOcmNjcDZ1RVZNWjRoNUh0cWlDc3g0ODhla3pJM2ViMFZUaGZmNW9wNmlLLXdLUkdNQ2ItamRNdFNXYUg5Qm9XTVJ0QnotdnhPOXlJLVdOMDNwRnJTSTZXMVBaNVQ4MC1tZzl4bWY1dUFWdUpQQlpPQmdEYmZiQ0lZNkMycnJ0bGZHekxFbFZzQm1oc2dRWDI5aVU2a185bzRySDBnZ3djQ25fMENJb3JocmJZLTdEdjFzZHQ4M2tWM3kweDdTc2pJb2tR?oc=5",
-   "d": "2026-12-23T05:21:17.000Z"
-  },
-  {
-   "t": "스타십 1·2단 모두 발사대로 돌아왔다…로켓 ‘완전 재사용’ 시대 눈앞",
+   "t": "가입자 3500만 실손보험…내년 평균 9.2% 오른다",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wdGlYZEYtdlNsalg0b0pEY0RHWUZVVUxiN01idklCc1BxUHRaTmhLN2N0dGF5MmVWS0lBLUh2UlRsU2haSm9yYzM3RnJkWDhwRVo3dkJxYjVTci1sRUE3emktWTNfSnUtWDFXOU8wUFVYdw?oc=5",
-   "d": "2026-12-23T01:36:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FZnVQd3cxaE1aeWJfRDJlTjRLMnpxbEVBRktuOERWV1laMUVPaW82cHJfQ1pNRjFqQmRMQ3AxQ0IxVzdMeWEtOFg4U3FoTlFWd05GcWJVa0l0N29UV0lnU3ktUzd2NlU?oc=5",
+   "d": "2026-12-23T06:29:00.000Z"
+  },
+  {
+   "t": "트럼프, 대중 반도체 수출 통제 반대…\"무역전쟁 촉발할 것\"",
+   "src": "연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfek1vY2swdHROMjYybnpqUFFHRDBHRXluSm51anRLc1ltcjY4S3R0N3VjY0NkMmxFdzJTbTNkNlJsb19NU2cwd2lkb1VLS1NxS1hqOFptWk5FRzFZMkp5X1BOenlFVjg?oc=5",
+   "d": "2026-12-23T10:31:00.000Z"
+  },
+  {
+   "t": "\"꿈꿔온 성배\" 중계진 울었다‥소닉붐 '쾅' 더블캐치 초유의 성공 순간",
+   "src": "MBC 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uVEphSy10Mzk5U2lVeG0yN25xLU1yZDFYTEdvQk94c25RWTRDQjlzQWZJQ3NzNTViQUR2NFVYQU00MzRDSWVEQ2RWckMyanRkLVpiMlZIaTcxWm5paEY5akUtUFgxbDN5M1cwUG5hcS1tSzNCbXfSAXZBVV95cUxOUWtUVHVJcWJqQ1N4WW02MXJIaXpDbFUtWkVzR0xkdmNYNkFYb084ck54WHJsZDhpSlpXNGl4NkpQX3llVGxmUGRYa0tCd0ZCM2xSeG5RTUZNUXhwMmJXVFRfa2o0bTNZa3dfUlhzTURReFI0ZjJR?oc=5",
+   "d": "2026-12-23T06:39:04.000Z"
+  },
+  {
+   "t": "\"새해 영업이익 580조\"… 삼전 최고실적 잇는다",
+   "src": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vZ1RlOG1ySVluZXY3RUdjS3M4NWowbnEyM0lMbmtGd0Rlc2ZsaFkwTVZXd09pNVFzdjg4dV9MMDNSb0pjOVlWbEdvcWdFdw?oc=5",
+   "d": "2026-12-23T07:30:00.000Z"
+  },
+  {
+   "t": "자율수술 로봇부터 AI 병원정보시스템까지…정부, 보건의료 대표유망기술 30개 선정",
+   "src": "MEDI:GATE NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWUXhXSzdDdDVRa2JOSC1FeWVGR3hjSFM5TUJkVWJZT1BqQUNGeWhfOHBvbmJjTG1mcHdCa2VnSXhhZ0FyS09xOWU1OHg3MloxRlFUbEZn?oc=5",
+   "d": "2026-12-23T17:02:00.000Z"
   }
  ],
  "news": [
   {
-   "t": "전남대생 \"우리는 부모와 의절할 각오\"...부산대생 \"함 해보입시더\" [이슈톺]",
-   "src": "YTN",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzSDBmWjdSMnhTMkxMeUFWTFBmUWkzak51QkppVDNzMmVJQVVkMVY2Ym1JdERVUUtTVElRTkZzYk9RdGRvS1l5NGJFSmlxUGhkSl9TRTBrcmUwbWMzMFRYZndfWQ?oc=5",
-   "d": "2026-12-23T08:20:00.000Z"
-  },
-  {
-   "t": "헌재, ‘대통령의 대법관 재제청 요구’ 관련 국힘 권한쟁의 각하",
-   "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fQ0ZBMlJQakpGX3NRU0Z5S0llQ3dOdWVUTmg0V1MwNWUzT0o5NGstR3BUYUo4VkZVc1BGZzR2X2FZamtzMnBkaVRPcjZ4d1JCTTd3SEVkWTdmMzNGUmZnTnZHMXpaN0I2a2laMlY5Q2tLZw?oc=5",
-   "d": "2026-12-23T09:22:00.000Z"
-  },
-  {
-   "t": "대학가 '탄핵 반대' 확산에‥민주당 의총서 \"가볍게 봐선 안 돼\"",
-   "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5HeDZjdjBpYURPUWNNaEhnT3pOdG1mQktIUm5hdXVMQWoteUVST245WFY0SjNBU1I3anlkcGhDUHU2QlM4dklDeGRicHJsR1pFUzdaTTVTdUE3ZjFzRy0zOVhqdmcyS0tOSVBoSk1EWWpUU0M2aFg4eFR30gF6QVVfeXFMT2xpWlAxSnBWRllIYVdMQUlDS3dvNi1YVGZvRzVpNThEclJITmZPbmIwUmhrZXlrWEsyQ1lYTG1MTUxmYXBad3ZTUEpiellpRHlVa3Zrek52UWYwcXhHeU5GSkRJZ2VKcS05WU16Q0JkMnQ4UFBDWnlUMGc?oc=5",
-   "d": "2026-12-23T07:23:05.000Z"
-  },
-  {
-   "t": "헌재, 국회·조희대 측에 “상대 주장에 대한 의견 28일까지 제출하라”",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wS2xoZDBUM3dCMkluNEl5UjlVYVMxMW5DeHduZ09YeVVJUUpkRDNIdFlzZzlXV3l3WVdsdmI2dFJMcW45NUxLUVpSMGdnanpYYjZ6QS1jdXN6d9IBX0FVX3lxTE10ZW82YnVadE9zU2xseFF4UnhvUk04OGtjLUdTYkc1M2l5dHZoNlkwM1pyQ3Z0UmFhZElaQnFlTy12M1FFRF9pcWZ4Y2NTZWljbW9kUTRaOGtQYm9kcGVN?oc=5",
-   "d": "2026-12-23T02:36:00.000Z"
-  },
-  {
-   "t": "교수·연구자 674명 \"조희대, 정년 전에 파면하라\"",
+   "t": "학생들 앞서고, 시민들 따르고... \"탄핵 규탄\" 8500명 국회 집결",
    "src": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeDh1MDBSV3BVb1F2cFlMWmlwb3VYQ09ISzRLMGJ1M1VzSXptVzZHNkZtREJZNF96NVdheXp2Vi1adWlUT0ViaGRPVkZnS2d5UUhtV3VaS2NlQXMxcm1XTFR4SzhISk12UkVlRmhwMXM0MTRYeWFVd0NDNUxKSndIYzBtWFhMaWM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORlBESjAteUYtRks0LW5QVi1tZ215eGlZWlRjTmFhbnljOEtJVl9hMHhOUXV5RkVwbnpoZ2hlMmpObVdSZG9nd1UyUHBZdWNFRjh0MmpITUJBcWxoeURIWnNVcUpld1lublhZUEZ0UjRrVFFtWGtFcmZtR0FGbzZ1eWR3a3cxaHBkNXdSSXJvNHk?oc=5",
+   "d": "2026-12-23T14:58:00.000Z"
+  },
+  {
+   "t": "조희대 탄핵 반대하는 이들에게 되묻는다 [왜냐면]",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWk5mMVdTSk1JbTY3MjFaY1MtTzZaeFlEVEpJTWFLU2c2TkJndUVCRG54OUZ5SUthZUk4dmlWcDFON19feGRUTVhjVVZyM3A0YUZBOHZLNVZ3X213cUNyT1NmT3YxcWs?oc=5",
+   "d": "2026-12-23T11:25:00.000Z"
+  },
+  {
+   "t": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5",
+   "d": "2026-12-23T13:18:00.000Z"
+  },
+  {
+   "t": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다”",
+   "src": "경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5",
    "d": "2026-12-23T07:59:00.000Z"
   },
   {
-   "t": "[속보] 한준호, 본인 사건 직무회피…경찰 수사 종결까지 관련 직무중지",
-   "src": "매일경제",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QdlFaNzNPSUp5QzJpanVuZkhfRnlqdzhCNWxkQnlnRUZ3c2FpQUlBdTR4T0VURHc5MEtTdk9FRV9jVGJhLWRqYzMxQlpINjEweEQzNE5R?oc=5",
-   "d": "2026-12-23T06:03:30.000Z"
+   "t": "헌재 첫 확정판결 취소…대법, 구체적 재판재개 절차·기준 마련 나서",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wSEFNOXhCVGktX2YzZzhCNmRmTlh2QXZfRjlHcXYwNnl3ZFJBNkZtbDZMZl9ORTdjb3cwVG1yMVlKanR1ZGQxMWRBZGc0eUtoSUJoRklQb2RCN25oQWtjYnk0ZmxGX3p0SWsxUl9oY0txZw?oc=5",
+   "d": "2026-12-23T13:17:00.000Z"
+  },
+  {
+   "t": "[날씨] 오늘부터 기온 점차 내림세...성탄절 한파·서쪽 눈",
+   "src": "YTN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50ckpSRFprMC1wcnhGQzR2YlJvRE5fT1phZEd0eVBsdk5Ib0szZzhMR0E1ZWZvY3Jaa2JHdDBxQUc3RVNRR2c2cVdWemJrSUpfeE5IUnBpVEhpOF9aSlE?oc=5",
+   "d": "2026-12-23T15:01:00.000Z"
   }
  ],
  "week": [
