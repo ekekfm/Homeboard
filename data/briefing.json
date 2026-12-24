@@ -1,7 +1,7 @@
 {
  "date": "2026-12-24",
- "slot": "afternoon",
- "updatedAt": "2026-12-24T10:45:20.127Z",
+ "slot": "night",
+ "updatedAt": "2026-12-24T17:52:37.900Z",
  "slots": {
   "morning": {
    "at": "2026-12-24T03:34:21.351Z",
@@ -236,82 +236,199 @@
      "d": "2026-12-24T09:03:00.000Z"
     }
    ]
+  },
+  "night": {
+   "at": "2026-12-24T17:52:37.900Z",
+   "economy": [
+    {
+     "t": "농협중앙회 지방 이전 추진에 농업계 반발… “이전 계획 철회하라”",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RdDRwUnpXa204N000emE5bW9PTVl2Y200UWhQMGVvMlRpWEF6VlYtT3dLRmVwUVdfcEZ5Ym1pTXdHS216a2JSck5UNkptWFdiX0JoNDhMTHNkZW8?oc=5",
+     "d": "2026-12-24T09:15:00.000Z"
+    },
+    {
+     "t": "'피같은 내 노후자금'…108조 날아간 국민연금 결단 내렸다",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS0dGWXVUNVRzelV4TFpyYVFBYnZJb0ZkdWFRekJwZTh3eUNCQ29WNkIzQ2dLdGUxUmUzQkRkaUp6UmdPOFI3Y2dmd0V3Y3NqaTExbmxvZlpnQQ?oc=5",
+     "d": "2026-12-24T13:36:54.000Z"
+    },
+    {
+     "t": "전기차·반도체·방산에 다 쓰이는데… 中 희토류 수출 통제 검토에 韓 산업계 ‘전전긍긍’",
+     "src": "Chosunbiz",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSHV3emtpUDlYel9nZ3ZxX01idFZSUUNrT0Y2X3J3OXZSamhGd0t4cXFvSDAzRjFQcFo4Yy1iX0FsZWZoRjdETmp6d1VTZlNmcXZhZENydTJwMnR4Z1Z2SFVOdDZLRW92eHRHTzRxcjJpVXJKTHhGTjU3LXZOMmRHSGZoY0rSAZgBQVVfeXFMUHRoNmFfWXFtYV94b2JVTWp1N05sU3FJT2IwTGJ2RlA4UXI4dUNIWDYyUDhfS0JMdlVNY25vOG83Nng5RFJ4M1F4NXBud2c1N19jWEgzbnBSU2tDT0hMZzZ2SldrNERiNWZzLVlKeS0wNVhQS05nVXo2R290SFdXSzRtZ2piVmZaYnR2ZmtzT1BMUHZwbV9tTTY?oc=5",
+     "d": "2026-12-24T07:25:00.000Z"
+    },
+    {
+     "t": "최태원, 노소영에 9440억 전액 지급…'크리스마스 이브' 세기의 이혼 마침표",
+     "src": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1N2doUUZwWk9CcnZNZk1uRzN1emJDRFdkbHBtdkYzTEpleW5DYUcwNFF0enBKUGtjRFRjN2R4QURCaUU3OEFjUXpGZld0Tm0zWmF0UmlHb1ZoRjFDamcxbWNxSllVV2VwVHFr0gFwQVVfeXFMT2JuSG5Ndm1scDJ4MlJ2M1JrMnp5bGQwNXcyekk0Zl9xWnJaeVEwc052blVrMXZ4WWNPYU1NT2dPa1BoTUFqNEZzREIzdFFwMFdTazEtQjJULVRWdFVVQ3JQQ1dsbFptTlZXMUlkNEUtTA?oc=5",
+     "d": "2026-12-24T06:44:32.000Z"
+    },
+    {
+     "t": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발",
+     "src": "연합인포맥스",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByU1NiTXVSNEpRaEF5WHRNVTRtTnBBZ0pHcEY4b3NOWV9obkNGdlBTZmNsMUY1T2p0SmJ4dklOdEoxZ0ZPekY4SWxuVV9GUXpxQnhGa0ZxRVUyX3RVdG9OTDBtVzRTcjBQbmcyV2lYYUY?oc=5",
+     "d": "2026-12-24T14:44:45.000Z"
+    },
+    {
+     "t": "대웅제약 '2026년 혁신형 제약기업' 인증 획득",
+     "src": "MEDI:GATE NEWS",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtNlhTMGtWUUJ2ZlhURzhERHIxRmJDVVNEcmhBUUdKN3dWbTJLVk5Ca1ktYzVQRmhWT0RwYzJjQWZZaWpqUUtJeVNTWG5Yek9JdjF4dTd3?oc=5",
+     "d": "2026-12-24T10:58:00.000Z"
+    }
+   ],
+   "stock": [
+    {
+     "t": "코스닥 승강제에 사이드카 손질…달라지는 내년 증시",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DdDRzU0g2bzVOaGh5QjFRd2s5VDlCNkFMdFgzWmdtbGU0ZWtGVE9LVG9jbFdiaVVoUVlkNFRxY3VKOEZ4bVBoeFJXT3lCUW9hNU56d2JPY19NYWplbktpdk9Ta1E2a3c?oc=5",
+     "d": "2026-12-24T15:39:00.000Z"
+    },
+    {
+     "t": "'낯선 사람들의 불친절'에 코스피 출렁…급락도 급등도 외인과 함께",
+     "src": "한국경제",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wUkd4eGZ0am9mSTl4R2pMQzJKZkk4MmhOYnk0TjZ2QmJsTy1xaXBZcHVsUW8xZ3NSSmxJcHZ0elJVanM1M1plTHNhQmNHVVdKSDQxbFJ0eUk4UQ?oc=5",
+     "d": "2026-12-24T07:33:35.000Z"
+    },
+    {
+     "t": "성공투자 오후증시",
+     "src": "한국경제TV",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMXZKSUFnZmkydEFoTGhZRWZVY3lTM0RZY0oxakpRS1RfVE41cTN4eHpjNWxkbDZjcUtFcmFJeDM5VlY2V2FUZWZERGktcUNNUUVOejZLQmN2dUFjazRiYW91RUJmZFZCN1ZBbVhVV2lpbFN6MTY2QzJtYzFFMHg1TkV3eWFBSnlVWTU2MUt0MEFETW1MMkJhcnNHUU1pSmRuSUJr?oc=5",
+     "d": "2026-12-24T12:02:37.000Z"
+    },
+    {
+     "t": "코스피, 미·중 무역휴전 연장에 이틀째 상승…코스닥은 하락",
+     "src": "강원도민일보",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ONUdWZ0c2aGlRcXZPc3hoTW13V3liTDNGVG1ZcUpZMjVJTmozZ3NfOVhtdUQ3NERObkYtbUgzR3RobWctMW5JLXJXU1N0VjFjcW4zTGVOczJwbDBzb1pIeG1ELVdQZEE?oc=5",
+     "d": "2026-12-24T11:08:52.000Z"
+    },
+    {
+     "t": "[마감시황] 코스피, 기관 매수에 0.44% 상승...코스닥은 0.45% 하락",
+     "src": "한양경제",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pUjBXc2IwX0ZFakdzN1RSQmd0NXF4dC1vRlFBUGg0M21hNnVKcUhtNy1jTGxPekYtSUQ3MmE2YkhVQjdNYkFMY09FSlhCVS1McmZLMW9YdGVzTzhHVzFYRm12a2ZHWmFZYzMwZEIxX0ViQQ?oc=5",
+     "d": "2026-12-24T08:04:33.000Z"
+    },
+    {
+     "t": "금리 뛰고 주가는 ‘뚝’… 소비심리 더 얼어붙었다",
+     "src": "동아일보",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xZWlFMGQtVUFZTEhNZmhmY3FrTXNGM2VQbWZ2MFMzbWE4bGVJLWtsMjh4OGdRUnFCTmlHYkVyaG8wZkM4dC1kMVlWaTZYdHJpV1R3cVBLQVo2UXRrNmhLLUg0Q3A2QXp4WkZkb1RaS3ItYm1YQ1HSAWZBVV95cUxNZGFBV2tPQWs1Z1JRUVEtSWV3cnFRT2s0Z0U1VDdMajIzemFnVExoMkJ4a2s4TjAxaUFEUl8wSnk2QTVYZEVtVXhYZjRIemdFU3RiMWU0OFZGX2I1dEx2bWlmNEZFWEE?oc=5",
+     "d": "2026-12-24T16:40:00.000Z"
+    }
+   ],
+   "news": [
+    {
+     "t": "“찬성도 반대도 미워 말자”…‘성숙한 광장’ 외신도 주목",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5id3FDNThyekxmakdkUkdMTnZfSTZKM1UwbzF6a0Z2SlNDb2t6T3hxTzRrcFJkZlRsWl91ZGtXa0ZQZ3VmejRtR0JrMGN6cGkxTDNFLUc1N1A3bVU?oc=5",
+     "d": "2026-12-24T12:05:00.000Z"
+    },
+    {
+     "t": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것”",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+     "d": "2026-12-24T13:14:00.000Z"
+    },
+    {
+     "t": "조희대 측, 헌법재판관 기피신청 보류…“변론 전 각하해야” 주장",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DQ3Vfc0FNOEpJS2VPYV9SNFFmRzhLVzdDVExxTjhvdll0VWp1OGk2WTZTbU5TOFZhU3d5YWdVNzVhcEVpUkNvNUdpU1pjZFhKc1RLb1FuUlQ1UdIBX0FVX3lxTE80a0hHTkt1d3FLNFNhaHNmRGR3SjBDUnVwVHdqUVBkLVZ1ZmtkcUtSTE0wX0NSSkJFU19iT01URHR0Njk3cXZtT3UwSWlqV1JscG05YXZJckllMHh3aFJZ?oc=5",
+     "d": "2026-12-24T12:24:00.000Z"
+    },
+    {
+     "t": "여당서도 “공공기관 이전, 군사작전하듯 밀어붙여선 안 돼”",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kWTJDRlRqVGkySk15V29XanR2TlZhUUdZY0NZcURWaEx4SHR3cnBHblVUc2JwMi14VGN1amFFS3BYWFBTX1FMUmF6UnZ6V3MzNWpURGt2REJoZ9IBX0FVX3lxTE5PZkV1WVRXcFVjcDV0QkdTUHYyLTI5NW9IMEQ2Z1I0cmludFMtUi14LXIzY093cEcxVEpQT3NOYXdta05kNUlNZlRKenZBR3BoMkNPM1NVX0hnYi1YVnZJ?oc=5",
+     "d": "2026-12-24T12:22:00.000Z"
+    },
+    {
+     "t": "멀어지는 민심…대통령의 ‘위태로운 침묵’",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
+     "d": "2026-12-24T13:13:00.000Z"
+    },
+    {
+     "t": "[단독] 경찰, ‘조석래 생존 치료 중단’ 혐의로 서울대병원 의사 압수수색",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91WUhPRlFLbVdza1g4U1F6VkN5aGctZllLNnd5aUV0aTZicmpFYTVEVFZueFNQS0pUTWVtcUZjX0JqLVYxd0lmUnBPYXB6Snh6aEIzOWEySlRWc2RGbEk3dmpTOGNXMFd3aFhLLUZwTFFtdw?oc=5",
+     "d": "2026-12-24T13:14:00.000Z"
+    }
+   ]
   }
  },
  "economy": [
   {
-   "t": "한은 노조, 세종 이전 추진 과정 국정조사 요구",
-   "src": "연합뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FbTBvcG5pZ25rT3lvSjFUUjZWaHlRZ2pVellyQTZOdkpFVjI0dGd2Mm5acjJvWTJpM0tqR2xVbnp2dHE0TkJuS3VoR3VnZk1YcWFSZmprWm5DQ2vSAWBBVV95cUxNZWFFTlZndlVUYVhnS1dFdmw1WEFmbTBmakxLTV91M0Jmb0tLUG03bW9vM3BDdG8xd0lIWUUwYlhOdTZRM3FINlBTY3k2VU9hNXlYRlg3TmN1QlNNVS1VSkE?oc=5",
-   "d": "2026-12-24T04:57:12.000Z"
+   "t": "농협중앙회 지방 이전 추진에 농업계 반발… “이전 계획 철회하라”",
+   "src": "KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RdDRwUnpXa204N000emE5bW9PTVl2Y200UWhQMGVvMlRpWEF6VlYtT3dLRmVwUVdfcEZ5Ym1pTXdHS216a2JSck5UNkptWFdiX0JoNDhMTHNkZW8?oc=5",
+   "d": "2026-12-24T09:15:00.000Z"
   },
   {
-   "t": "[증시-마감] 코스피, 0.44% 상승한 5,246.43 마감…미래대응기금 호재",
+   "t": "'피같은 내 노후자금'…108조 날아간 국민연금 결단 내렸다",
+   "src": "한국경제",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS0dGWXVUNVRzelV4TFpyYVFBYnZJb0ZkdWFRekJwZTh3eUNCQ29WNkIzQ2dLdGUxUmUzQkRkaUp6UmdPOFI3Y2dmd0V3Y3NqaTExbmxvZlpnQQ?oc=5",
+   "d": "2026-12-24T13:36:54.000Z"
+  },
+  {
+   "t": "전기차·반도체·방산에 다 쓰이는데… 中 희토류 수출 통제 검토에 韓 산업계 ‘전전긍긍’",
+   "src": "Chosunbiz",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSHV3emtpUDlYel9nZ3ZxX01idFZSUUNrT0Y2X3J3OXZSamhGd0t4cXFvSDAzRjFQcFo4Yy1iX0FsZWZoRjdETmp6d1VTZlNmcXZhZENydTJwMnR4Z1Z2SFVOdDZLRW92eHRHTzRxcjJpVXJKTHhGTjU3LXZOMmRHSGZoY0rSAZgBQVVfeXFMUHRoNmFfWXFtYV94b2JVTWp1N05sU3FJT2IwTGJ2RlA4UXI4dUNIWDYyUDhfS0JMdlVNY25vOG83Nng5RFJ4M1F4NXBud2c1N19jWEgzbnBSU2tDT0hMZzZ2SldrNERiNWZzLVlKeS0wNVhQS05nVXo2R290SFdXSzRtZ2piVmZaYnR2ZmtzT1BMUHZwbV9tTTY?oc=5",
+   "d": "2026-12-24T07:25:00.000Z"
+  },
+  {
+   "t": "최태원, 노소영에 9440억 전액 지급…'크리스마스 이브' 세기의 이혼 마침표",
+   "src": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1N2doUUZwWk9CcnZNZk1uRzN1emJDRFdkbHBtdkYzTEpleW5DYUcwNFF0enBKUGtjRFRjN2R4QURCaUU3OEFjUXpGZld0Tm0zWmF0UmlHb1ZoRjFDamcxbWNxSllVV2VwVHFr0gFwQVVfeXFMT2JuSG5Ndm1scDJ4MlJ2M1JrMnp5bGQwNXcyekk0Zl9xWnJaeVEwc052blVrMXZ4WWNPYU1NT2dPa1BoTUFqNEZzREIzdFFwMFdTazEtQjJULVRWdFVVQ3JQQ1dsbFptTlZXMUlkNEUtTA?oc=5",
+   "d": "2026-12-24T06:44:32.000Z"
+  },
+  {
+   "t": "뉴욕증시, 미-중 무역휴전 연장에 상승 출발",
    "src": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zNXV6WU1PYnB4NEVRY1dxUmxhY0N5T25YTnlBWUo5ZU1ESzdfMWhRdGZaVlpqeFhueW0xenJqYmQ3cjI4dkUzUTFNZktZa0ZNdVhFX0NCZEZtMGpvWDlsYUlFREdGYVFXNThIejJYdlA?oc=5",
-   "d": "2026-12-24T07:08:11.000Z"
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByU1NiTXVSNEpRaEF5WHRNVTRtTnBBZ0pHcEY4b3NOWV9obkNGdlBTZmNsMUY1T2p0SmJ4dklOdEoxZ0ZPekY4SWxuVV9GUXpxQnhGa0ZxRVUyX3RVdG9OTDBtVzRTcjBQbmcyV2lYYUY?oc=5",
+   "d": "2026-12-24T14:44:45.000Z"
   },
   {
-   "t": "서울 아파트값 4주 연속 하락…강남 내림세 지속",
-   "src": "연합뉴스TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhM2VDMkE4bExyREk3b3ByYmFuVEh3Nmh4NXFJOW5Cb1JIZDI3MkNicno4X2t5Q0NpYmo5ZFlveE5iQ0FTTFJpUng3Zk5VVlNwczRrUk9mSnlqeGVTcDluaFR1MkhJM28?oc=5",
-   "d": "2026-12-24T08:25:00.000Z"
-  },
-  {
-   "t": "소비심리 지수 석 달 연속 하락세",
-   "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UdjFEVHFNODZyZ3NlTVhEVUJ5U2hDNWJlcWloWUVYOU1nbW9xRV9lOUJDbENqQndoazNaaS1RZ0I4eUpsWDNEQllJUUVLbm9pTWRGWHRCNVAzM2g2Y0pDdlZlOWxYZTluTzloQVZmVXlwMHhlOWfSAXZBVV95cUxNeEJGX05IS3Vqa3EydUNxMEtIdnpkb3FCNEVEc093aW5qLUVpRUtLYlVyNFNZOW1yZGlWeVNZZWtVbzQ0Z25GQl9IcUxxWTFFazdBSzA3bE9FZDRMeG5KRjZEaE5URmdISFBzbUpIZnlISzJfV2Fn?oc=5",
-   "d": "2026-12-24T06:06:00.000Z"
-  },
-  {
-   "t": "‘불금에 심야 소집 갑질 논란’ 이해욱 DL 회장, 25일 만에 이사회서 사과",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5obEJsRkhoRmZrOW5GSHJQWU5GYWVjQU1HR2lyLU9SUFdMcWtxeWk4Qy1UT0ZyMkRlRWFsRFlnWEhicDl0U3ItWmtJOXhqRjA3UjctYXBnZzdoZ9IBX0FVX3lxTFAzaVhUMjFEd1pwcUlEbTVYZER3bkdROUNLY3RnYmlZUUl4TGFrY1BKaGRZRDQ1QUU5Q3ZpcGstQUtvdVVrcnNBV2xyY2k2TW51akxTWENVOTdGM09NOUhV?oc=5",
-   "d": "2026-12-24T05:44:00.000Z"
-  },
-  {
-   "t": "수도권 부동산 가격 상승에 지난해 자산불평등 2012년 이후 가장 심해...가장 큰 기여요인 '부동산'",
-   "src": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ01lTG15VmNJQlZ3bi1LYVllY21pRUdhZzVxRnZnZXh2aFhFUVMyWEVidTJrTHRCam5KVy1pVE9oYl9RekUzeWYyT0tnVnJ2VFd0cm1ZUERJUS1yMERNckM3dkltbk00ZXVFWEE4M090S01JMGFsN25GVHhCVzY1SXVlZjhXTjdlNTE4d2h3?oc=5",
-   "d": "2026-12-24T03:51:57.000Z"
+   "t": "대웅제약 '2026년 혁신형 제약기업' 인증 획득",
+   "src": "MEDI:GATE NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtNlhTMGtWUUJ2ZlhURzhERHIxRmJDVVNEcmhBUUdKN3dWbTJLVk5Ca1ktYzVQRmhWT0RwYzJjQWZZaWpqUUtJeVNTWG5Yek9JdjF4dTd3?oc=5",
+   "d": "2026-12-24T10:58:00.000Z"
   }
  ],
  "news": [
   {
-   "t": "대학생 공동행동 숨 고르기…‘탄핵 규탄’ 학생총회는 계속",
+   "t": "“찬성도 반대도 미워 말자”…‘성숙한 광장’ 외신도 주목",
+   "src": "KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5id3FDNThyekxmakdkUkdMTnZfSTZKM1UwbzF6a0Z2SlNDb2t6T3hxTzRrcFJkZlRsWl91ZGtXa0ZQZ3VmejRtR0JrMGN6cGkxTDNFLUc1N1A3bVU?oc=5",
+   "d": "2026-12-24T12:05:00.000Z"
+  },
+  {
+   "t": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것”",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBBRE1GSXFidm1oZVB0OHFaalJXRFc1aHBldDBoQnJDR0JUZXVnNUZtN3BkR1NzdGFzQmNYWHMwQ1Y1U0l3X0JaS0VfTUcwLVRTNlNTV2dVdV9yUHQ4ZkI4MnhvQ3dseUhmTk9qRGQ4MTA0Zw?oc=5",
-   "d": "2026-12-24T08:38:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5",
+   "d": "2026-12-24T13:14:00.000Z"
   },
   {
-   "t": "李대통령 “공공기관, 국민 봉사·공익 위해 존재” 지방 이전 반발 겨냥",
-   "src": "미디어오늘",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GT3QzcnlqRWpsX0RqWjByblg4RW01QnhTSzQ3ajZaZzVxdGc4N0daT2w2SXNmTWtxN1hiMkNtS2JMdTJxTUlUM2pTejZhejdHaEwteUVwTktPamZxekxtUWpNR3NDSlZKc0R5YzZwS18?oc=5",
-   "d": "2026-12-24T05:33:49.000Z"
-  },
-  {
-   "t": "탄핵소추단, 조희대 측 '재판관 기피' 보류에 \"애초에 무리\"",
-   "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jVTJ3WDRfUDJHaHdRTkJDVEhMWEF2NFJyd3Z1TnI4R1Q3VXdhSGl5cW5Say1WanVkOW9qNFFSVk9KMDYxZUE1UkRWMnVjQ3ZkMGVvWUV1QUhSR0Jnd2dfOEl4cGIxUm9KcUFqbnRfVnkzbVh4M21zY0xR0gF6QVVfeXFMTjdQSnVBbWNTVHktaUFuNHhPU09zQUc3cVZ1RS1ZaVc1ZlFlU2lJQ3phZ0JQM1dCSTFRaWo2Vy0yMWFJR1BLNVRzUmg0ZklOVUYtUXpoMFVZbGJOd28yTmVSTGtuXy1OWmE2VEZvOUpQNzY4OWdxSmF5MUE?oc=5",
-   "d": "2026-12-24T06:05:08.000Z"
-  },
-  {
-   "t": "이 대통령 “기득권 저항에 주저말고 꿋꿋하게”…대학생 시위 침묵했지만 ‘조희대·한준호 블랙홀’ 답해야",
+   "t": "조희대 측, 헌법재판관 기피신청 보류…“변론 전 각하해야” 주장",
    "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMSTN6dmpnX1lGMUx1dWRrT2dsUC1XYV84SDd3OGh6MVloaHA2U3FscHpkclR0TENXQ21OQWx3VkFiLXVCNjFMZTZpZlRjYXYzcW12UEtabmlQZ9IBX0FVX3lxTE05b09iMFpUaHVMUEt1bHZNU1RjbTZwdnlSMElHajVCbk93SjZDeVNIQ2EtZlNaNjZIQ3FwcHd4Sk1sVUtxUWtSR2xFbWgzN1lrVjFOVHBwN05jaWR3Y0NR?oc=5",
-   "d": "2026-12-24T07:00:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DQ3Vfc0FNOEpJS2VPYV9SNFFmRzhLVzdDVExxTjhvdll0VWp1OGk2WTZTbU5TOFZhU3d5YWdVNzVhcEVpUkNvNUdpU1pjZFhKc1RLb1FuUlQ1UdIBX0FVX3lxTE80a0hHTkt1d3FLNFNhaHNmRGR3SjBDUnVwVHdqUVBkLVZ1ZmtkcUtSTE0wX0NSSkJFU19iT01URHR0Njk3cXZtT3UwSWlqV1JscG05YXZJckllMHh3aFJZ?oc=5",
+   "d": "2026-12-24T12:24:00.000Z"
   },
   {
-   "t": "중국 전문가 “반도체 수출통제 시행하면 휴전 깨고 반격”",
+   "t": "여당서도 “공공기관 이전, 군사작전하듯 밀어붙여선 안 돼”",
    "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mYjJpN2ZRVWZhNkQ2U2ZGNk1wVGRGZ3RkemhUY21nd2tSclJGblkteVVQVVVWbjBJV2JkRXdhb0daM251TVdjRWxtSGtpem5HT216M1lsVXZUd9IBX0FVX3lxTE1uMDJNaklVbEdlejZESTZDeHVSSzF4LVE1VGRVWHNncHpXY0szeDlfa1AzRW5lX1BIUXJKZkdGcWdlRHNLQTNsS2RXQXRSUnE2SmdvMGtzaXF1eHg2VG9R?oc=5",
-   "d": "2026-12-24T08:07:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kWTJDRlRqVGkySk15V29XanR2TlZhUUdZY0NZcURWaEx4SHR3cnBHblVUc2JwMi14VGN1amFFS3BYWFBTX1FMUmF6UnZ6V3MzNWpURGt2REJoZ9IBX0FVX3lxTE5PZkV1WVRXcFVjcDV0QkdTUHYyLTI5NW9IMEQ2Z1I0cmludFMtUi14LXIzY093cEcxVEpQT3NOYXdta05kNUlNZlRKenZBR3BoMkNPM1NVX0hnYi1YVnZJ?oc=5",
+   "d": "2026-12-24T12:22:00.000Z"
   },
   {
-   "t": "[뉴스초점] 효성 조석래 명예회장 사망 관련 의료진 입건",
-   "src": "연합뉴스TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4T21kMFlCVnk3NEN6T2hkQ215cURZMUxqSFg3R0R4ZVREdFdBR2lwLWF2M2tySU9fcDluRW5GR043VlVrTkNjM3pBZThJcElEdnVueDR1QzBuX1ZvT1dVOHZlZlVEXzg?oc=5",
-   "d": "2026-12-24T09:03:00.000Z"
+   "t": "멀어지는 민심…대통령의 ‘위태로운 침묵’",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5",
+   "d": "2026-12-24T13:13:00.000Z"
+  },
+  {
+   "t": "[단독] 경찰, ‘조석래 생존 치료 중단’ 혐의로 서울대병원 의사 압수수색",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91WUhPRlFLbVdza1g4U1F6VkN5aGctZllLNnd5aUV0aTZicmpFYTVEVFZueFNQS0pUTWVtcUZjX0JqLVYxd0lmUnBPYXB6Snh6aEIzOWEySlRWc2RGbEk3dmpTOGNXMFd3aFhLLUZwTFFtdw?oc=5",
+   "d": "2026-12-24T13:14:00.000Z"
   }
  ],
  "week": [
