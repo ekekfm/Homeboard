@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
- "slot": "morning",
- "updatedAt": "2026-12-27T02:42:54.021Z",
+ "slot": "afternoon",
+ "updatedAt": "2026-12-27T10:34:44.652Z",
  "slots": {
   "morning": {
    "at": "2026-12-27T02:42:54.021Z",
@@ -119,82 +119,199 @@
      "d": "2026-12-27T00:56:00.000Z"
     }
    ]
+  },
+  "afternoon": {
+   "at": "2026-12-27T10:34:44.652Z",
+   "economy": [
+    {
+     "t": "이 대통령 “집값 경착륙해도 실질가치 이하로 떨어질 때까지 개입 안 할 것”",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BbExLQVZOUXZRdGR6Z05rMjJRVXZVUE44cG85WjdSXzJvS2ZqTW1RcTJpS2NzQXdyeVRhR2hFb3J5emVCRy1XNUVmaHRlQ25uek1ET21sTjFQUEplcWxhcllEQkdkbUV4UHBF?oc=5",
+     "d": "2026-12-27T09:16:00.000Z"
+    },
+    {
+     "t": "SK하이닉스, 8단 HBM4E 조기 양산…삼성 대비 성능 우위 강조",
+     "src": "디일렉",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xdmxWR2ZyNmJqUDRZSXZCMGV2N2lBekRsZlROUGk0Vk1meGo5Z2pSV1dFcHh5c1hJU3Q3NUUtN2xqX2lnNExtZ3JXaDQ0U0dnRk52VFhxa1BENVZIRzhiZ3NVOHJEZw?oc=5",
+     "d": "2026-12-27T03:44:20.000Z"
+    },
+    {
+     "t": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81V1d3UDNMdGhHdWVSWGFybDNPanlZenlSNVB0dS1kUkxScG01NXZDUVhYYk81WTVtMGx0ZENGazdSdEg0Zm14M2toYTZiZVQyMVpTM25BUTJLb0nSAWBBVV95cUxQRkVnSUgwdWxXTElsM3BOeUpqc3ozSGsxRF92TUh4OHlTandIeUMwOEFVcU1mY25VTXc2VVJMWlBjeTJSYzNwWEhRVGxURmpHRENZT3BOYklQT1hEX3BGdzg?oc=5",
+     "d": "2026-12-27T03:00:01.000Z"
+    },
+    {
+     "t": "[연말기획/2026 증시] 코스피 9000 환호…반도체 호황에도 급락",
+     "src": "자본시장뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rMWJGMHlzSnhEeE9OVHV2U1FHLUZsUWRqWE1IcXRRZnBBNjRlLTVUYkxPZXVNU1VxMUFrcFhwczdDSHM0UkQ1REc1ZG9vYUJSZHR0TjNHVXVlLVY5OGFuSS1LVW43bElD?oc=5",
+     "d": "2026-12-26T23:00:00.000Z"
+    },
+    {
+     "t": "50m 거리 세차장 걸어가라던 ‘모두의 AI’…“오류 개선”",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ScmROdDAtdTBDQUF4WmlpcXN6X0tZWTVabnk5aF9JajFKUGtlSXNqeElEV0lKTjJ2M1JpamVmVnM5N2ZqLUg4dmZnLTRzY1VQMS1pcjBKeUxtRkE?oc=5",
+     "d": "2026-12-27T09:51:00.000Z"
+    },
+    {
+     "t": "내년 1인당 GDP 5만 달러 '눈앞'...민생 체감은 미흡",
+     "src": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZExWZkpveXR2WXc4NVZFYUlSbjBVeWdiWmRWVWtsWUZDU3ZuaDhNRGRIRE41VVFDMFA0bzVKTjhQdzR6TVpYenJObkd6VGxfeVQydTFCRkVOYVVPMnc?oc=5",
+     "d": "2026-12-26T19:11:00.000Z"
+    }
+   ],
+   "stock": [
+    {
+     "t": "[2026 결산-금융] 9000선 찍은 증시부터 금융권 해킹까지…격랑 속 금융시장",
+     "src": "한양경제",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IMUVUTjJzRnNtWmVmUkN1TmlGTndZQVI3M1JyUk5LX1Q0UnJZMjRCNlJhMkQ3VDB2bldPUzJObXlqSkdpOENfbDhQOUVSWDFkNWJzWW5KR0NkRlhZaEpRRnczTGZaeEdMVDJrQUJJT1FBdw?oc=5",
+     "d": "2026-12-27T09:13:06.000Z"
+    },
+    {
+     "t": "반도체에 울고 웃은 개미들...외신도 주목한 ‘롤러코스피’",
+     "src": "아시아투데이",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PWE1EbHNpVmtUZUpkM1lSV2xpYzRWWFlKTmFTZGpYLURUN2hnb0VmcDZFUWpOVkNxRUFpa3I5cWNvNnZ2NUN5Q3FuSkd4UlkyWk1LZklxdmFqUnJyTk9aOE1Ddk9UWGI3ZXFEU21B?oc=5",
+     "d": "2026-12-27T08:08:49.000Z"
+    },
+    {
+     "t": "[동여의도 위클리] 삼전發 역대급 배당락 … 연말 증시 최대 변수로",
+     "src": "매일경제 마켓",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LYTJKbXJpRjRpWnpmR3BCZzE4amRIeGlBZnJKcXdqQ1Rhd0s2TVNtMVMwdzRabC1RcnBjQmR2NUtNM283YkEtZFlaLWNTYl9rM2c?oc=5",
+     "d": "2026-12-27T07:41:47.000Z"
+    },
+    {
+     "t": "연말 반등 발판…코스피 다시 날개 펼까",
+     "src": "인천일보",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sODNnci1vYUlMdF9HSk5sMzN3dVZyTjVQNjRkclNpWDUzZ014LWRnR0ZoUzB3Q05CdGZZbzV6Qy1vMG1CeFdLanNoa1VpYTMtN211bGdacHNvTUJpUkEtbGg1U0lsYlFRTjlEb3M2RDY?oc=5",
+     "d": "2026-12-27T07:56:00.000Z"
+    },
+    {
+     "t": "상반기엔 자녀 주식계좌 '열풍'…하반기 증시 꺾이자 개설 66.5% 급감",
+     "src": "전남일보|진일보",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IMUs1WHItZVZWZEt5ZFB2UGEyeC1zTkFrZjFrUjZ5c1YxcnlwWGRFQVFpUHV1Z00tem9KVmN2RzdBN1o5OVhENHkzcnJoR2d5MlJiOThNVXpiUmhucDhNTlViUmNteW9rQ3p1TV9DZw?oc=5",
+     "d": "2026-12-27T06:31:39.000Z"
+    },
+    {
+     "t": "상폐 유예됐지만 ‘생존 험로’…주가 최대 11배 올라야",
+     "src": "서울경제",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9CdjF6MU5fQzZ1ODBSRDQ4amdmYWZ0T09EUjg0ZmVnamllQllncnZVNW0zVVpjb20xOHNrWTRzTVhqb0Jyc2MyYnFDaGtPZzJaQUHSAVNBVV95cUxNQWZMejM4bDVKd2ttZ2JmNzRILXJFM0tvRXZBT2NlWFpCSnp5Vm41Q04zNlU2OWNRZFgxMG8wMVl3ZVZBUUtlekt6azFPN2ZRZUxkVQ?oc=5",
+     "d": "2026-12-27T08:39:53.000Z"
+    }
+   ],
+   "news": [
+    {
+     "t": "“교과서 속 삼권분립 지키자”…중고생 국회 앞 교복행진",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uM3l4WS01bEd3b2NVQ3RWS1g3T1JhbmtjNWYxbkxJRzF0eFJvQW9SR2o4R1czNFR5LWVHTU9IWlRHeVhXeEZqR1JLNjV0dUQ4ekFkVDlTUENwNG9rVG40b1FCQ0NYSGc2eXkyREx6d3ZYdw?oc=5",
+     "d": "2026-12-27T09:11:00.000Z"
+    },
+    {
+     "t": "曺 탄핵소추단 \"조희대 대법원장 파면 마땅...헌재 내년 3월 선고 가능\"",
+     "src": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMzhoWnRfU3pKWmhmdnVranFRSHhuSnFYZlhGSHRpMndQNVNGUk1wN0RmZHZZdl9xNWw4VzRuX1IwUENKZG9ET2J1SGd3YzJhWC13MnZyaWpua3Q2N2M1S3o0WHhmRmVNV3ZoLUdQT0thYlFqNjJMYTUtU2NUUWZyODZLZUpweGM?oc=5",
+     "d": "2026-12-27T08:08:37.000Z"
+    },
+    {
+     "t": "영정사진 앞 나란히 놓인 장난감 3개···온 마을이 슬픔에 잠겼다",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOGR0YlRkR3AtOEVVd3dtQXNnSXBJTFRNLUVSVGJxTzNuWW5ReE5YM1pEUkxtNWF5OVVoSkw3SWhZdkY4aUNWcHFuMTg0cVI3clVtSnIzeXUxd9IBX0FVX3lxTE1iOGZULVFRZW9Tb0NidlBTS1ptOUtqMGtBM1lDb2p1TURHR3VFbGFTR0p1Ym8zT0ctem1ac3o5VXFCRmt3VmdFQ3dDMWhyTkJpUVdYZG1vdlJHUXA1WkRj?oc=5",
+     "d": "2026-12-27T07:34:00.000Z"
+    },
+    {
+     "t": "‘폭풍 엑스’ 이 대통령 “권한은 강제할 수 있는 힘”…온데간데 없이 사라진 소통·협치·통합",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hNkNSdFpRbGdHMXRZTEo2ZnVfNWFKUENGcUZpWElyNmJjcVlfSUFZXzlibW1OYUYzVWU4S3VLVmNvMnNZdlJUUm95X2ZoVlJkN1hfMWJ6aVAyZ9IBX0FVX3lxTE1jOTh1V0tqdkxMSm9Rc01zU2NWbmhQdTFoelZHa2FnaGMzYkl6S2lqTjVlRF9MZ0JqZHJUakNLblgwTU90SHk0VHR5MFZxeDBaNlFNcXFQRzJscklOSktF?oc=5",
+     "d": "2026-12-27T08:17:00.000Z"
+    },
+    {
+     "t": "김민석 “조 탄핵은 시대적 책무” 여론전 강화하며 전열 정비",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqSU5JLV9XcnBWRWVqbHZURDQ0QmlOdkhNb2g0Vm9zSTJzTm5wSnc1Mnh4SnVFZ2g1c0FHa3pWb0FGVG5yQlNrclRnRkhrQjA0b3JoQkFNcHRLSjBQVlVpU3gtZTd3YXhOZnd1dmY3ZHMtanZE?oc=5",
+     "d": "2026-12-27T10:17:00.000Z"
+    },
+    {
+     "t": "장동혁·한동훈·오세훈 따로따로…‘조희대 탄핵 반대’ 주도권 다툼",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tNHM0MDQ4S2IzblRzdVdjVzhqYlFpc3lZaHo5SGtmdGNEajgzcnNaOW4xOGJ3ZGtkaElvc19HZTZzSjh6aDljUlFxeW5uZVo0WWU0YnpzQlBsZW1sOHpYbzk0Si1SZVRMT1daOU1ReUxwV1Q1?oc=5",
+     "d": "2026-12-27T08:36:00.000Z"
+    }
+   ]
   }
  },
  "economy": [
   {
-   "t": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
-   "src": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FdkdIQm1ZR2paTjBfcGE3bUhyZDRKWVdIclZIRWY3SW9VUUlRZzN0VjBnWGxSazQyY1lKS28xZkl0c05BalVBOFJZMWF0RHdnalFTaHRZRGZ4QQ?oc=5",
-   "d": "2026-12-27T00:00:02.000Z"
+   "t": "이 대통령 “집값 경착륙해도 실질가치 이하로 떨어질 때까지 개입 안 할 것”",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BbExLQVZOUXZRdGR6Z05rMjJRVXZVUE44cG85WjdSXzJvS2ZqTW1RcTJpS2NzQXdyeVRhR2hFb3J5emVCRy1XNUVmaHRlQ25uek1ET21sTjFQUEplcWxhcllEQkdkbUV4UHBF?oc=5",
+   "d": "2026-12-27T09:16:00.000Z"
   },
   {
-   "t": "부동산 상위 1% 컷은 34억, 중위가격은 1.7억···갈수록 심화하는 부동산 양극화",
-   "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZT3pVeWowMDZSRWl5QUlUVElOeWVncUZHZnFzN3Blc3NBZmNPTHdWVkwxVjlXTlU0dUx6RHgzU0VibVFZb2Z5SDRlX2lpd0V5al9Ta3VmTHh3Z9IBX0FVX3lxTE9YYVdiTTJUb1JHYnlOUzQ4Z3AxbmNnaXY3RHdMWWw0emxqOFNFWWxjQlJVUTR1MExIMlh6VzQya0ZKVzZxbmhsSV9LQlp4Wkp2SkhvaEd3Mms0UWlZeEtV?oc=5",
-   "d": "2026-12-27T01:54:00.000Z"
+   "t": "SK하이닉스, 8단 HBM4E 조기 양산…삼성 대비 성능 우위 강조",
+   "src": "디일렉",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xdmxWR2ZyNmJqUDRZSXZCMGV2N2lBekRsZlROUGk0Vk1meGo5Z2pSV1dFcHh5c1hJU3Q3NUUtN2xqX2lnNExtZ3JXaDQ0U0dnRk52VFhxa1BENVZIRzhiZ3NVOHJEZw?oc=5",
+   "d": "2026-12-27T03:44:20.000Z"
   },
   {
-   "t": "매물 늘었다는데...세입자는 왜 \"전세 없다\" 할까",
+   "t": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\"",
+   "src": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81V1d3UDNMdGhHdWVSWGFybDNPanlZenlSNVB0dS1kUkxScG01NXZDUVhYYk81WTVtMGx0ZENGazdSdEg0Zm14M2toYTZiZVQyMVpTM25BUTJLb0nSAWBBVV95cUxQRkVnSUgwdWxXTElsM3BOeUpqc3ozSGsxRF92TUh4OHlTandIeUMwOEFVcU1mY25VTXc2VVJMWlBjeTJSYzNwWEhRVGxURmpHRENZT3BOYklQT1hEX3BGdzg?oc=5",
+   "d": "2026-12-27T03:00:01.000Z"
+  },
+  {
+   "t": "[연말기획/2026 증시] 코스피 9000 환호…반도체 호황에도 급락",
+   "src": "자본시장뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1rMWJGMHlzSnhEeE9OVHV2U1FHLUZsUWRqWE1IcXRRZnBBNjRlLTVUYkxPZXVNU1VxMUFrcFhwczdDSHM0UkQ1REc1ZG9vYUJSZHR0TjNHVXVlLVY5OGFuSS1LVW43bElD?oc=5",
+   "d": "2026-12-26T23:00:00.000Z"
+  },
+  {
+   "t": "50m 거리 세차장 걸어가라던 ‘모두의 AI’…“오류 개선”",
+   "src": "KBS 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ScmROdDAtdTBDQUF4WmlpcXN6X0tZWTVabnk5aF9JajFKUGtlSXNqeElEV0lKTjJ2M1JpamVmVnM5N2ZqLUg4dmZnLTRzY1VQMS1pcjBKeUxtRkE?oc=5",
+   "d": "2026-12-27T09:51:00.000Z"
+  },
+  {
+   "t": "내년 1인당 GDP 5만 달러 '눈앞'...민생 체감은 미흡",
    "src": "YTN",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Ybzd5cDUwWnRsNW9LNDJmbzVadHl0S2F4MHZDUExjc3hNOVFlRWFiMlB6ZTZpMHY5ZENRSE02WG4wX092ZTcxYkNOUVhOUEtnb2twSXpiRU5CS3lBWVE?oc=5",
-   "d": "2026-12-26T20:20:00.000Z"
-  },
-  {
-   "t": "10대 건설사, 올해 분양 8만5344가구… 목표 물량의 65% 그쳐",
-   "src": "Chosunbiz",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdDFqZDFDOFdOTnI0TWxMMDJOYVFPS0FTLVRsTU1DNEtoOUVDOHI2S1B3RDhzWUk5MVlrMFFlZ2xDZkV1cDNEdWU0V2VEWXVTNkVGVmVOTV9OejZVVmNQd2ktSkhBQkFRak85SXpYSDc4RmZKalJHT01OV1dYSTZRdXVIM3FEUm9kSEcyZHRpUkM2ZjdQd1BQTtIBrAFBVV95cUxPYVItWERKOVVtNUNXY0JyWml6c2lqYWU3d3dodWs5MTBQV1UzNEFjcVdsajV6bVBkWkdSVmV0SXBkb1BWTGhrclc0RGJ0bnRpSUtaZl80TEIwUUpyMjd2VjZYRGVsdTdEa0JJTzAwUHhEa3I1Y1FrZ0czV0lyWkUyeHhmSURzdTlhZjZhQ3pRNWNsOHBzRGJoTUdhQzhqbjV6c1hyR1VxT0l1RXdR?oc=5",
-   "d": "2026-12-27T00:41:00.000Z"
-  },
-  {
-   "t": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
-   "src": "전자신문",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kd1M1eXBBTXVEYmtxWU1FbUROM20tRjVyajBkUWZsTDR2aUxIOEdpMVhnd2l3VFFjeElJWTZkUVVrekNCV29Qekc0MjhsUQ?oc=5",
-   "d": "2026-12-26T07:43:31.000Z"
-  },
-  {
-   "t": "SK하이닉스, ‘HBM4E 8단’ 세계 최초 양산…처리 속도 최고 수준·전력 효율 20%↑",
-   "src": "JTBC",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iekQ4LTAwelN4WU84OTFuWDJLY2RzbFc1RlpOcHJrZldkdnY2UllHUHZ0LURmazRocWsxWXJVOUc5TFFjMHo0bkJUeE9NQ2J5cGcwdg?oc=5",
-   "d": "2026-12-27T00:58:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZExWZkpveXR2WXc4NVZFYUlSbjBVeWdiWmRWVWtsWUZDU3ZuaDhNRGRIRE41VVFDMFA0bzVKTjhQdzR6TVpYenJObkd6VGxfeVQydTFCRkVOYVVPMnc?oc=5",
+   "d": "2026-12-26T19:11:00.000Z"
   }
  ],
  "news": [
   {
-   "t": "은박담요 덮고 ‘탄핵 규탄’ 대학 22곳으로…오늘 중·고생 국회 앞 집회",
+   "t": "“교과서 속 삼권분립 지키자”…중고생 국회 앞 교복행진",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zcUdYS05vcll5ZTVxUlBkNGVYSW1OZ1p1ejJZZjBYNWdqU1lSTG0ydWhhRTVlZUgwRkFFVi03TFdxejVrc2JfN01xQXFHQ1ZwZlhpZHRreHdXZTNxMWtkMDFxc0xvSGtqNXJoTDBjVGhPdw?oc=5",
-   "d": "2026-12-27T01:55:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uM3l4WS01bEd3b2NVQ3RWS1g3T1JhbmtjNWYxbkxJRzF0eFJvQW9SR2o4R1czNFR5LWVHTU9IWlRHeVhXeEZqR1JLNjV0dUQ4ekFkVDlTUENwNG9rVG40b1FCQ0NYSGc2eXkyREx6d3ZYdw?oc=5",
+   "d": "2026-12-27T09:11:00.000Z"
   },
   {
-   "t": "이 대통령, 한은 이전 반발 속 “비난하고 반발해도 해야 할 일 꼭 해내야”",
-   "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5",
-   "d": "2026-12-26T21:42:00.000Z"
-  },
-  {
-   "t": "일요일 최대 7㎝ 눈 예보…서울시, 제설 비상근무 1단계 돌입",
-   "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83RmhnMW4tQkdaYVdWS29DYU9EVmkyaWhrSWh4NzQxb19JdXlidS13bkpXQkEtZ21RWVM1dUpVVzJ1R3VvcFhuZkJhdDQ1TkQ1eF9GNXE0UUdVdGY1c2FKN0FoRQ?oc=5",
-   "d": "2026-12-27T01:34:00.000Z"
-  },
-  {
-   "t": "김민석 \"曺 탄핵은 내란 청산 위한 시대적 책무...흔들림없이 나아가겠다\"",
+   "t": "曺 탄핵소추단 \"조희대 대법원장 파면 마땅...헌재 내년 3월 선고 가능\"",
    "src": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTXp3X0pCd1FBOHJmYnJaTGt0Ni1fY2lvUV9Wd09vRm9KU2pFRkZub3FLM2lxY0JHb2RCRjdZTDUxeXFIMjZOS2tFc2YwM3VCWTRsM1hIbmJLU0hCMzZnUmg2R1paTTl3T1ZKYW9JeTgxWkt5SHVTNzhsRExOeTZBOHBDUGlLLTBFRWRtRXRocHE?oc=5",
-   "d": "2026-12-27T02:04:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMzhoWnRfU3pKWmhmdnVranFRSHhuSnFYZlhGSHRpMndQNVNGUk1wN0RmZHZZdl9xNWw4VzRuX1IwUENKZG9ET2J1SGd3YzJhWC13MnZyaWpua3Q2N2M1S3o0WHhmRmVNV3ZoLUdQT0thYlFqNjJMYTUtU2NUUWZyODZLZUpweGM?oc=5",
+   "d": "2026-12-27T08:08:37.000Z"
   },
   {
-   "t": "[웁스구라] 조희대 외치며 한동훈 생각…장동혁이 걷는 이유",
+   "t": "영정사진 앞 나란히 놓인 장난감 3개···온 마을이 슬픔에 잠겼다",
+   "src": "경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOGR0YlRkR3AtOEVVd3dtQXNnSXBJTFRNLUVSVGJxTzNuWW5ReE5YM1pEUkxtNWF5OVVoSkw3SWhZdkY4aUNWcHFuMTg0cVI3clVtSnIzeXUxd9IBX0FVX3lxTE1iOGZULVFRZW9Tb0NidlBTS1ptOUtqMGtBM1lDb2p1TURHR3VFbGFTR0p1Ym8zT0ctem1ac3o5VXFCRmt3VmdFQ3dDMWhyTkJpUVdYZG1vdlJHUXA1WkRj?oc=5",
+   "d": "2026-12-27T07:34:00.000Z"
+  },
+  {
+   "t": "‘폭풍 엑스’ 이 대통령 “권한은 강제할 수 있는 힘”…온데간데 없이 사라진 소통·협치·통합",
+   "src": "경향신문",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hNkNSdFpRbGdHMXRZTEo2ZnVfNWFKUENGcUZpWElyNmJjcVlfSUFZXzlibW1OYUYzVWU4S3VLVmNvMnNZdlJUUm95X2ZoVlJkN1hfMWJ6aVAyZ9IBX0FVX3lxTE1jOTh1V0tqdkxMSm9Rc01zU2NWbmhQdTFoelZHa2FnaGMzYkl6S2lqTjVlRF9MZ0JqZHJUakNLblgwTU90SHk0VHR5MFZxeDBaNlFNcXFQRzJscklOSktF?oc=5",
+   "d": "2026-12-27T08:17:00.000Z"
+  },
+  {
+   "t": "김민석 “조 탄핵은 시대적 책무” 여론전 강화하며 전열 정비",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0OGtkRnpqTzVkX056ZmxRdnY1TUtwVFpreTlFQUw5NzB5dFlFN3BhOTJfb0R4aGtuckRXUVVyOEt5Sk9kYVdROHBNOVRObFdDNktFTEJfc3BZSDhZNEVtQk5CX2RqUmFkaXc?oc=5",
-   "d": "2026-12-27T00:25:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqSU5JLV9XcnBWRWVqbHZURDQ0QmlOdkhNb2g0Vm9zSTJzTm5wSnc1Mnh4SnVFZ2g1c0FHa3pWb0FGVG5yQlNrclRnRkhrQjA0b3JoQkFNcHRLSjBQVlVpU3gtZTd3YXhOZnd1dmY3ZHMtanZE?oc=5",
+   "d": "2026-12-27T10:17:00.000Z"
   },
   {
-   "t": "장동혁 “이 대통령 ’권한 발언’, 하고 싶은 대로 다 하겠다는 ‘독재 선언’“",
-   "src": "연합뉴스TV",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NOElrWmtwMnJGM0lKOWlzMlhYd0VtbHJLSHpfbmxlblVoV3ZrZW1KNGVZa0w0RE5UbGE2NTJFNllJdHBLd01JXzdQZWloTVVlZ01tZGZTNEkwbGRiN21SLUI0QTd0ekU?oc=5",
-   "d": "2026-12-27T00:56:00.000Z"
+   "t": "장동혁·한동훈·오세훈 따로따로…‘조희대 탄핵 반대’ 주도권 다툼",
+   "src": "한겨레",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tNHM0MDQ4S2IzblRzdVdjVzhqYlFpc3lZaHo5SGtmdGNEajgzcnNaOW4xOGJ3ZGtkaElvc19HZTZzSjh6aDljUlFxeW5uZVo0WWU0YnpzQlBsZW1sOHpYbzk0Si1SZVRMT1daOU1ReUxwV1Q1?oc=5",
+   "d": "2026-12-27T08:36:00.000Z"
   }
  ],
  "week": [
