@@ -1,7 +1,7 @@
 {
  "date": "2027-01-02",
- "slot": "morning",
- "updatedAt": "2027-01-02T03:36:07.691Z",
+ "slot": "afternoon",
+ "updatedAt": "2027-01-02T10:39:16.128Z",
  "slots": {
   "morning": {
    "at": "2027-01-02T03:36:07.691Z",
@@ -119,82 +119,199 @@
      "d": "2027-01-02T01:52:43.000Z"
     }
    ]
+  },
+  "afternoon": {
+   "at": "2027-01-02T10:39:16.128Z",
+   "economy": [
+    {
+     "t": "[속보] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+     "src": "연합뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53dld1YWVjYXRMeTBDZWozbHAxWnk2aDJMQV9CTjRPTGxKU0pKdFNzS19GT3V2OWZWdms5b3hwcVN2VjNSaHdpT3l3aDV3WTg0Q0FvTU9PSkNUQTjSAWBBVV95cUxNTzFRMHRIcFRueDRJZzRubmtPOWZwWHFCQWlfbzc5b0F2eFFRaVhGalk0d2pmdHYxTVBYWWNrTkxmLWhKMUM0ZWkzeVFzb3lrRmxqQmlwV3BEMUlQS0FTcHA?oc=5",
+     "d": "2027-01-02T07:18:18.000Z"
+    },
+    {
+     "t": "이란 공습발 유가 급등에 고금리 장기화 전망…국내 채권·여신시장 불안↑",
+     "src": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lMGJuNnRfdjNWMGlQczdQLU85US05V0lrUUUtUmcxZ2x5U0ZCdTRmWC01dXZFMnBpOTlrMTNncmhYRTliLWE3eVQ0ekpuY1ZNeXNrUmNXaXR2MThZ?oc=5",
+     "d": "2027-01-02T03:28:00.000Z"
+    },
+    {
+     "t": "서울서 1만원으로 먹을 외식 메뉴 3개뿐…김밥, 자장면, 김치찌개",
+     "src": "문화일보",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YWU9nTUJyV1h3X2RXY1RRV1AxZmZwVTd0VFAtdkRGaVpFWVMtUUgySnpTUDFpRU54NnhEWEdJRGoxZEV5SUtDR0NuS0VmbS1s?oc=5",
+     "d": "2027-01-01T12:23:33.000Z"
+    },
+    {
+     "t": "\"그런 곳엔 돈 안 쓸래요\"...한국인 소비 형태, 이렇게 바뀌었다 [자막뉴스]",
+     "src": "YTN",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tYlRHLWRHS3hSRDY3eW1MVHlnaEpTemVmRUIxRHVCaHZaVTVZX3BFN216V0Q4aDFFRXZMeV80ejh0WmNxazJhRkEzNlEwWU9vaE5KVFZtNDkwX3pnOGc?oc=5",
+     "d": "2027-01-02T07:09:00.000Z"
+    },
+    {
+     "t": "AI 해킹에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입",
+     "src": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wdlBEMmpqbDVKaFNrLW1BYTJlbmdra2o5dDVGU05yU255aWNlOXJSVjBXY3MwTzBtNHNBNXdwYlRyRUtKUTlTWlo3aTFsenY5SzJKaDFpSXVRMnVyVW5ZbWFqaE1NdENK0gFuQVVfeXFMTTNCaWpoUWFDTTlNbVBud21RQ21LcWU0cjhvNlEzdUtjOEFjV0xqbXhNM2cxUGtKclEtZXFZRDdnSUFtYnYwaFJqbmFsMldYSm5ETHpVZVZMVHhzRmJ5V0FFZWdyeUpXeXV1TTdEa1E?oc=5",
+     "d": "2027-01-01T22:02:17.000Z"
+    },
+    {
+     "t": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JWnB5NXYyY21YWXVDZzVCS05QeFFHZmh5cHNCX2NLXzk3WTBfSklZR1doODlXaXBURlFPV1BvcFhtNVhrc3RGTVRJWTk4UQ?oc=5",
+     "d": "2027-01-01T11:18:29.000Z"
+    }
+   ],
+   "stock": [
+    {
+     "t": "잇단 공습 경보로 인접국도 비상…유가·증시 직격탄",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jYm9LaTl3eDNHUWxQSk94b3hZTUxYcFpqVjRNV1BTX3dGZDNJbzB4QU1YTkRhQkxucWZaSk1UT09sVWhyWUQ3SEtwaU5scEJ0YkQ3RmFHd2ZPei03cENjQ3hrOE93Sk0?oc=5",
+     "d": "2027-01-02T06:14:00.000Z"
+    },
+    {
+     "t": "[기획]①2026 TK 상장사 증시성적표: TK 상장사 시총 4조 증발…대구·경북 희비",
+     "src": "경북매일",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtN3F2TENxYUllVkVCWkE0NFMtclQzRTQ4ZVQ5Y2R3ekgwQ09aeVhHaERqUmpHU2N1NnI0WkdBemw2Mk10ZVF0b1U5QlVtaVloUGRBRVU4U0s0UQ?oc=5",
+     "d": "2027-01-02T06:34:00.000Z"
+    },
+    {
+     "t": "이란 공습에 이틀 새 18% 폭락했던 코스피…지난해 악몽 되풀이?",
+     "src": "뉴스핌",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qbEp4SmJsVGdnOHFzMFlvbXJ5MU9lZHQ4ejE3U3RtMm11WHZCOEN6V0VFY3o3S3RLNGRnRmV4NURFM3JvTm1wZS1rR3lVWGRJMVhmeDJObHZZSnZQ?oc=5",
+     "d": "2027-01-02T04:35:00.000Z"
+    },
+    {
+     "t": "올해 코스피 전망 4,300~9,000선…반도체 실적·美 금리 변수",
+     "src": "영남일보",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RYUd6LWRsQnJLMEJYcXJWYS1YUHJ6bWNQMDlSTDJKLUlGTmg2X2Jya29FaXdfT3VsekpHUWpsb09lVkNlX1pUQ0piQVZmTS10VDMtcmNSaklEeW1VQWU3STZjSkRrRkdvbWdN?oc=5",
+     "d": "2027-01-02T04:16:01.000Z"
+    },
+    {
+     "t": "코스피 4000에서 9300까지…증권사 16곳 전망 제각각",
+     "src": "자본시장뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zSXBuOVRSTDhHVVI4ZDdCM2pld2d4cVl5OENmaEg2VzFKN2NvNEh0TXkwWWlaaS0zd3pFOTBNbVBMVVJpU0ZpMWFWQWZSNklnZ1VxQW9oZHYtMzk2SkRpZmNtNGxYX0dz?oc=5",
+     "d": "2027-01-02T08:30:00.000Z"
+    },
+    {
+     "t": "주가 44% 빠졌는데 “그래도 엔비디아”…월가, 10명 중 7명 '그래도 사라\" 근거 있는 배짱?",
+     "src": "전자신문",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tX0lBazZqSUxqdE1rVExiSkc5MGFaRURiWjdmOTNCd3pPN1RKV3JUTm1lcVF4QVhhUllQVEpmZ1h4Wk1vblRyUjB2ejY2Zw?oc=5",
+     "d": "2027-01-02T02:40:00.000Z"
+    }
+   ],
+   "news": [
+    {
+     "t": "정부 “중동 상황 다시 엄중…유가·금융시장 경계, 필요시 모든 조치”",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0UkJiMk1uSHNFajNKV3RNdFFFSVM5QnZSWElOdk4wRVV1eGM3ckdBdHphOTBLMDNiQnV1OWZvb2RTdG9mdEVUNmlyYkpKNDZ3N09yM19BakVJY1hLaThYQ2I4RklRN3luSGZrN0dwbjlEdw?oc=5",
+     "d": "2027-01-02T09:55:00.000Z"
+    },
+    {
+     "t": "이란 혁수대 “페르시아만·오만해 유조선 접안 전면 금지”[미, 이란 공습 재개]",
+     "src": "경향신문",
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xbDJJUTRqQzJHaUFPU3MzSkVhRFlUWjNCS1pWQVYxYTBSVUNCcV80NUROa3VBUkpzX254bUNBTzVYQkJQdXJOV2pHTGVVUjRSNG9iai1vVW9HZw?oc=5",
+     "d": "2027-01-02T08:44:00.000Z"
+    },
+    {
+     "t": "한준호, 새해 첫 행보로 제주 기름유출 피해 현장 긴급 방문",
+     "src": "KBS 뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JeDFJLW1UX0s5MjNaRWlBTndtQXQ1dTdmWFFKUWthUXdWeGVxdXRISTZXQTdNUlVMX0plWnNuQ1pzeC1SRWRiMkpIV2lqTDJzaUF3d1lSa1h0WGs?oc=5",
+     "d": "2027-01-02T07:51:00.000Z"
+    },
+    {
+     "t": "강한 바람에 얼어붙은 새해 연휴…오늘 밤사이 전국 빙판길·살얼음 비상",
+     "src": "한겨레",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ycU94VUNnOEFYOU90OEhJY3MwWlAtMlJ0NmJBNnpRLWN0M09fRnJFaWRuU2JwMnpvYTI4bG1xaVM2NUJuQWZpXzFmVTA4TjJMNGNBNDFSVHpENl9nLWxNbTg2T2dNbFA1ZTREbEIySENVQQ?oc=5",
+     "d": "2027-01-02T06:56:00.000Z"
+    },
+    {
+     "t": "설악산서 동상·낙상 사고 잇따라…산행 자제 당부",
+     "src": "연합뉴스TV",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oNjdnblh1MWVuX3dwY1JyRVBVN3JPTVF1VVZ3N0hwZEVXMDRfMVBzOTIzalJ0OV9KdUNQMDg1SWpqX0lxc2JRYzZ1UTY1a1BId0M5Qk5MMkl5Qkw1YVd2OFNHWWNiS1U?oc=5",
+     "d": "2027-01-02T07:38:00.000Z"
+    },
+    {
+     "t": "서울역 진입하던 KTX, 선로 무단 진입자와 충돌…20대 남성 다리 절단 중상",
+     "src": "KBC광주방송",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kb1RibFJ4RG95aS0yaG9uWHlGa01vV2NNd29vM1JyWHFRSVhGcHBiaDRPaVNTRXhvVVF0b1U0MHNYSlJSWTRqNHE1eEJQNWNSbG4zWTdtXzVEYXNKR0tJeQ?oc=5",
+     "d": "2027-01-01T14:10:57.000Z"
+    }
+   ]
   }
  },
  "economy": [
   {
-   "t": "‘최고가격제’ 해제 하루 만에 ‘대규모 공습’…“기름값 어쩌나” [지금뉴스]",
-   "src": "KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hR0JSSU5LV1BZVHJleEY2RW5vOGNmaFNUaXJDVXIwMnNxQnhJNkNQSkFmc2xWakhLeFZzaTFNOTMyeTR4SHFFbU16UkN5d3FneHp4YUxvMWFLQjg?oc=5",
-   "d": "2027-01-02T02:12:00.000Z"
+   "t": "[속보] 정부 \"국제유가 급등시 휘발유 최고가격제 재도입 검토\"",
+   "src": "연합뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53dld1YWVjYXRMeTBDZWozbHAxWnk2aDJMQV9CTjRPTGxKU0pKdFNzS19GT3V2OWZWdms5b3hwcVN2VjNSaHdpT3l3aDV3WTg0Q0FvTU9PSkNUQTjSAWBBVV95cUxNTzFRMHRIcFRueDRJZzRubmtPOWZwWHFCQWlfbzc5b0F2eFFRaVhGalk0d2pmdHYxTVBYWWNrTkxmLWhKMUM0ZWkzeVFzb3lrRmxqQmlwV3BEMUlQS0FTcHA?oc=5",
+   "d": "2027-01-02T07:18:18.000Z"
   },
   {
-   "t": "[2027 신년사] SK하이닉스 곽노정 \"AI가 세상 바꾸는 속도보다 빨리 변해야\"",
-   "src": "연합인포맥스",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95Rk1KTHdRSjVzLVJlb2NVUTlWZ2xub0Zicnh0dktJUW42VmxZUzEtYVNzeHJoLXVudEJuZUxKQlZnOEUtMDlPY3Q1NmNSRXRreHNiMEw0YjBxN2Y3RE1QbDZhOFlPLXVFWHlQNktyajg?oc=5",
-   "d": "2027-01-02T02:02:27.000Z"
+   "t": "이란 공습발 유가 급등에 고금리 장기화 전망…국내 채권·여신시장 불안↑",
+   "src": "뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lMGJuNnRfdjNWMGlQczdQLU85US05V0lrUUUtUmcxZ2x5U0ZCdTRmWC01dXZFMnBpOTlrMTNncmhYRTliLWE3eVQ0ekpuY1ZNeXNrUmNXaXR2MThZ?oc=5",
+   "d": "2027-01-02T03:28:00.000Z"
   },
   {
-   "t": "반도체 수출 3배 뛰더니…한국, 사상 첫 '세계 4위' 눈앞",
-   "src": "한국경제",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dzVab2ZrbWNEdUdyY3BkV3ZUX1owYmppZjBXZ3VIcl9zVUpISmJwQmRsOEdoY0xlZWFWSFUySWRqSDVjVlREdnVMNXI3bkZRcWRKZWl1R2x6QQ?oc=5",
-   "d": "2027-01-01T08:43:19.000Z"
+   "t": "서울서 1만원으로 먹을 외식 메뉴 3개뿐…김밥, 자장면, 김치찌개",
+   "src": "문화일보",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9YWU9nTUJyV1h3X2RXY1RRV1AxZmZwVTd0VFAtdkRGaVpFWVMtUUgySnpTUDFpRU54NnhEWEdJRGoxZEV5SUtDR0NuS0VmbS1s?oc=5",
+   "d": "2027-01-01T12:23:33.000Z"
   },
   {
-   "t": "새해에도 이어지는 지방이전 반발…\"공동투쟁 지속\"",
-   "src": "딜사이트",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ncHhOMDBUSDh6X1hJTmNuNEMwVWxXNlNiNVd5bTNZYlJVdm9qLWp5NlN2cHNtNXI4bHprbnE5NlJsVkIxSmFSMmlfOTJ3UnM?oc=5",
-   "d": "2027-01-01T22:00:00.000Z"
-  },
-  {
-   "t": "서울 아파트값 5주 연속 하락…전셋값도 99주 만에 상승 멈췄다",
-   "src": "KBC광주방송",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jcV9GU0xCZ3hlRHZDNDdHakpuSnhPNl9TUXRLY2M0bEJVbFdXcmplWjZ1c25BYkhDWkFXYl9wNFJGZThHWVVRVk4wQWxfUzVCdkp5NDV1MThaaVNDUmsteWJB?oc=5",
-   "d": "2026-12-31T11:40:02.000Z"
-  },
-  {
-   "t": "혼자 드리블 가능 '테슬라 3세대 로봇'...몸싸움보다 인상적인 이 장면",
+   "t": "\"그런 곳엔 돈 안 쓸래요\"...한국인 소비 형태, 이렇게 바뀌었다 [자막뉴스]",
    "src": "YTN",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rTTNUeFNjR0FOZzJqYnJwWDJrTzRLV3FhdDR2dnc0MkVOUlNiZXNjSjBjcUVyYV9kRDVWa1I2bklJQ0trRTFVZnRDVmFUTjRVRzdFY1c5VFQ3VGZNbmc?oc=5",
-   "d": "2027-01-01T14:23:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1tYlRHLWRHS3hSRDY3eW1MVHlnaEpTemVmRUIxRHVCaHZaVTVZX3BFN216V0Q4aDFFRXZMeV80ejh0WmNxazJhRkEzNlEwWU9vaE5KVFZtNDkwX3pnOGc?oc=5",
+   "d": "2027-01-02T07:09:00.000Z"
+  },
+  {
+   "t": "AI 해킹에 뚫린 美…5개 주 '비상사태' 선포, 주방위군 투입",
+   "src": "머니투데이",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wdlBEMmpqbDVKaFNrLW1BYTJlbmdra2o5dDVGU05yU255aWNlOXJSVjBXY3MwTzBtNHNBNXdwYlRyRUtKUTlTWlo3aTFsenY5SzJKaDFpSXVRMnVyVW5ZbWFqaE1NdENK0gFuQVVfeXFMTTNCaWpoUWFDTTlNbVBud21RQ21LcWU0cjhvNlEzdUtjOEFjV0xqbXhNM2cxUGtKclEtZXFZRDdnSUFtYnYwaFJqbmFsMldYSm5ETHpVZVZMVHhzRmJ5V0FFZWdyeUpXeXV1TTdEa1E?oc=5",
+   "d": "2027-01-01T22:02:17.000Z"
+  },
+  {
+   "t": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
+   "src": "전자신문",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JWnB5NXYyY21YWXVDZzVCS05QeFFHZmh5cHNCX2NLXzk3WTBfSklZR1doODlXaXBURlFPV1BvcFhtNVhrc3RGTVRJWTk4UQ?oc=5",
+   "d": "2027-01-01T11:18:29.000Z"
   }
  ],
  "news": [
   {
-   "t": "[속보] 트럼프 “이란 최고지도자·혁수대 수장 겨냥…사망 가능성 50~70%”",
+   "t": "정부 “중동 상황 다시 엄중…유가·금융시장 경계, 필요시 모든 조치”",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42b2RCdklKdTlhbGhXSHRDNi1IOWtkV1RlUjNTV0liaVNGMFNiYnE1cmtPS3A5b0s2cnhzczIwa0kyV1dMNUNnV2pmVVhjYnZJbnNwa2REbVk1VGlsZTZ1QnZfZTBnUmZzemxQcWIwSHdrSkk?oc=5",
-   "d": "2027-01-02T03:02:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0UkJiMk1uSHNFajNKV3RNdFFFSVM5QnZSWElOdk4wRVV1eGM3ckdBdHphOTBLMDNiQnV1OWZvb2RTdG9mdEVUNmlyYkpKNDZ3N09yM19BakVJY1hLaThYQ2I4RklRN3luSGZrN0dwbjlEdw?oc=5",
+   "d": "2027-01-02T09:55:00.000Z"
   },
   {
-   "t": "[단독]계절노동자 인신매매 묵인해왔나···“한국 가려면 땅문서 맡겨야”",
+   "t": "이란 혁수대 “페르시아만·오만해 유조선 접안 전면 금지”[미, 이란 공습 재개]",
    "src": "경향신문",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fUHI5bkNzM3Y3Rkd3SU5wWGw3WTBOelBsSUR4REVNTGhxeDQxSmRoRFFiSFpTSnNxY0NHV0hTb2NlaGhWWEFsYms4VnBNbkpXX0c1TmNLUF9TQdIBX0FVX3lxTE9tOFYtR1JrdFBIQlZHWGFOUk1OQzI3WnEwMzc2UzVlV2hzM2JLeldFT1F6NTF6S01qeW92cWZ5ektmYW96WXpzaEdmVUh2UVRBT1dhY01DRFRsZE9CaFU0?oc=5",
-   "d": "2027-01-01T21:00:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xbDJJUTRqQzJHaUFPU3MzSkVhRFlUWjNCS1pWQVYxYTBSVUNCcV80NUROa3VBUkpzX254bUNBTzVYQkJQdXJOV2pHTGVVUjRSNG9iai1vVW9HZw?oc=5",
+   "d": "2027-01-02T08:44:00.000Z"
   },
   {
-   "t": "중부 한파특보·호남 대설특보…서해안 최대 10cm",
+   "t": "한준호, 새해 첫 행보로 제주 기름유출 피해 현장 긴급 방문",
    "src": "KBS 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wVkRYc3A5TE5jWXM4UWx0XzJWdU9kUGNFMkowWUt5ZzRXbDhqLVVFV0FESDU1b2twRnBTZHMxN3NZY0RUMEFhZjRCT0RFRS1sUGdjbi1qVUQ1RkE?oc=5",
-   "d": "2027-01-02T00:46:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JeDFJLW1UX0s5MjNaRWlBTndtQXQ1dTdmWFFKUWthUXdWeGVxdXRISTZXQTdNUlVMX0plWnNuQ1pzeC1SRWRiMkpIV2lqTDJzaUF3d1lSa1h0WGs?oc=5",
+   "d": "2027-01-02T07:51:00.000Z"
   },
   {
-   "t": "이 대통령 신년사에 ‘양극화’ 9번…집권 3년 차, 국정 동력 회복할까",
+   "t": "강한 바람에 얼어붙은 새해 연휴…오늘 밤사이 전국 빙판길·살얼음 비상",
    "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94RVJ2SWdtOGpRUmtmOHQ2SUpsUnVYZUw1dmRrZnZGR3d5U1liZ0I1OFU0QW5MelBFSklJbGNTUjlDYkljM0JMazh1UUdfbkJaaDg0NlN0ZUgzSFJrX1lpd19sTFBiT2o3RC0wU1VDSzVxSWZ4?oc=5",
-   "d": "2027-01-02T00:13:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ycU94VUNnOEFYOU90OEhJY3MwWlAtMlJ0NmJBNnpRLWN0M09fRnJFaWRuU2JwMnpvYTI4bG1xaVM2NUJuQWZpXzFmVTA4TjJMNGNBNDFSVHpENl9nLWxNbTg2T2dNbFA1ZTREbEIySENVQQ?oc=5",
+   "d": "2027-01-02T06:56:00.000Z"
   },
   {
-   "t": "쿠바 “공중드론 30대, 숯불난로 4000개”…미 공습 생산시설 공개",
-   "src": "한겨레",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hY1N1eGh0WnlKdXBxWkFGWUVfNHhCUUtzaEw5UWRpUzlNWFRudHFkLXN4dTB6T3RfMUdhdmpyNDJYSUdoeUwyNklfeGJhRnFOeGRzSEFvSFloNjFRNXo2UTZKWlNwNjZGQTVPWWVpMA?oc=5",
-   "d": "2027-01-02T01:32:00.000Z"
+   "t": "설악산서 동상·낙상 사고 잇따라…산행 자제 당부",
+   "src": "연합뉴스TV",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oNjdnblh1MWVuX3dwY1JyRVBVN3JPTVF1VVZ3N0hwZEVXMDRfMVBzOTIzalJ0OV9KdUNQMDg1SWpqX0lxc2JRYzZ1UTY1a1BId0M5Qk5MMkl5Qkw1YVd2OFNHWWNiS1U?oc=5",
+   "d": "2027-01-02T07:38:00.000Z"
   },
   {
-   "t": "국회 소추단 \"조희대 측, 가처분 만지작‥파면 가능성만 높일 것\"",
-   "src": "MBC 뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WSGROTnpWd0tnUVM4WHQxVnZaN25MODNUR1FxU0ltOFNGXzh5MnFFUkFwSWU1OTBBNmNTT3dMdWc3NkJZMXZackFUOURpbHc5LXlvODZUVU82WW4wd0lqbTF5Ri1VcVJsM2dieVJVLWdxbS1wcktmR1pR0gF6QVVfeXFMTUZCemtEbVZXUmVrVEFwRjdmSmRxelY0YlM4VG5xcUhxX01DZmptcTh1Q0hVclA0Z0tlQllrUXZOWHRMVWNmbmpyRjRLbWRpbENSNFlGVUNUdlZCbGN6b3NzeUVZSGdKdGt0Vmc0M2hzYVhPQWo3dmtLTmc?oc=5",
-   "d": "2027-01-02T01:52:43.000Z"
+   "t": "서울역 진입하던 KTX, 선로 무단 진입자와 충돌…20대 남성 다리 절단 중상",
+   "src": "KBC광주방송",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kb1RibFJ4RG95aS0yaG9uWHlGa01vV2NNd29vM1JyWHFRSVhGcHBiaDRPaVNTRXhvVVF0b1U0MHNYSlJSWTRqNHE1eEJQNWNSbG4zWTdtXzVEYXNKR0tJeQ?oc=5",
+   "d": "2027-01-01T14:10:57.000Z"
   }
  ],
  "week": [
